@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '2452'
+source-wordcount: '2449'
 ht-degree: 2%
 ---
 # Advertising 搜索、社交和 Commerce 指南 {#search-social-commerce}
@@ -27,10 +27,10 @@ ht-degree: 2%
   + [支持的清单](/help/search-social-commerce/introduction/supported-inventory.md)
   + 与Adobe CX Enterprise集成 {#integrations}
     + [与Adobe CX Enterprise解决方案和服务集成](/help/search-social-commerce/introduction/integrations.md)
-    + [Adobe [!DNL Analytics for Advertising] （链接）](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=zh-Hans){target="_blank"}
-    + [与Adobe Audience Manager集成（链接）](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html?lang=zh-Hans){target="_blank"}
-  + [消费者隐私支持（链接）](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=zh-Hans){target="_blank"}
-  + [策略和指南（链接）](https://experienceleague.adobe.com/zh-hans/docs/advertising/policies/ad-requirements-policy){target="_blank"}
+    + [Adobe [!DNL Analytics for Advertising] （链接）](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html){target="_blank"}
+    + [与Adobe Audience Manager集成（链接）](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html){target="_blank"}
+  + [消费者隐私支持（链接）](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
+  + [策略和指南（链接）](https://experienceleague.adobe.com/en/docs/advertising/policies/ad-requirements-policy){target="_blank"}
 + 快速入门 {#getting-started}
   + [实施概述](/help/search-social-commerce/getting-started/implemention-overview.md)
   + [设置广告网络帐户和营销活动](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)
@@ -64,7 +64,7 @@ ht-degree: 2%
     + [删除自定义量度](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-delete.md)
     + [自定义量度设置](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-settings.md)
   + 常用导航、编辑和选择任务 {#navigation-editing-selection}
-    + [选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
+    + [Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
     + [使用日历指定日期](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md)
     + [显示和隐藏趋势图](/help/search-social-commerce/common-tasks/navigation-editing-selection/trend-chard-show-hide.md)
     + [刷新管理视图中的数据](/help/search-social-commerce/common-tasks/navigation-editing-selection/refresh.md)
@@ -256,6 +256,8 @@ ht-degree: 2%
     + [用于管理转化量度的可用功能](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [生成并实施Adobe Advertising转化跟踪标记](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [管理广告商的转化量度](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [创建 [!DNL ChatGPT Ads] 像素](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [创建 [!DNL ChatGPT Ads] 转化事件](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + 增强的转化 {#enhanced-conversions}
       + [为潜在客户的 [!DNL Google Ads] 增强型转化创建转化操作](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [上载离线转化数据以增强转化](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -264,8 +266,8 @@ ht-degree: 2%
 + 定位 {#targeting}
   + 受众 {#audiences-new-ui}
     + [管理受众](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [管理营销活动和广告组的受众目标](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [管理营销活动和广告组的受众排除](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]的受众目标](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]的受众排除](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [管理 [!DNL Google Ads] 动态搜索目标](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [管理投放位置](/help/search-social-commerce/targeting/placement-manage.md)
 + 库 {#library}
@@ -282,15 +284,15 @@ ht-degree: 2%
     + 点击跟踪URL的组件 {#click-tracking-components}
       + 点击跟踪URL的标准格式 {#click-tracking-formats}
         + [关于点击跟踪URL格式](/help/search-social-commerce/tracking/formats-click-tracking-about.md)
-        + [&#x200B; [!DNL Baidu]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-baidu.md)
-        + [&#x200B; [!DNL Google Ads]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-google.md)
-        + [&#x200B; [!DNL LY Ads]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-japan.md)
-        + [&#x200B; [!DNL Microsoft Advertising]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-microsoft.md)
-        + [&#x200B; [!DNL Naver]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-naver.md)
-        + [&#x200B; [!DNL Yahoo DSP]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
-        + [&#x200B; [!DNL Yandex]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
+        + [ [!DNL Baidu]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-baidu.md)
+        + [ [!DNL Google Ads]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-google.md)
+        + [ [!DNL LY Ads]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-japan.md)
+        + [ [!DNL Microsoft Advertising]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-microsoft.md)
+        + [ [!DNL Naver]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-naver.md)
+        + [ [!DNL Yahoo DSP]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
+        + [ [!DNL Yandex]的点击跟踪格式](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
       + [点击跟踪URL的可选跟踪参数](/help/search-social-commerce/tracking/click-tracking-urls-optional-parameters.md)
-    + [Adobe Advertising Cookie（链接）](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html?lang=zh-Hans){target="_blank"}
+    + [Adobe Advertising Cookie（链接）](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html){target="_blank"}
     + [AMO ID (s_kwcid)跟踪参数](/help/search-social-commerce/tracking/amo-id-tracking-parameter.md)
   + 转化跟踪 {#conversion-tracking}
     + [转化跟踪选项](/help/search-social-commerce/tracking/conversion-tracking-about.md)
@@ -421,13 +423,13 @@ ht-degree: 2%
         + 批量处理工作表中的必需/包含数据{#bulksheet-data-formats}
           + [支持的批量处理工作表文件格式](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-file-formats.md)
           + [可在批量处理工作表中执行的操作](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-operations.md)
-          + [&#x200B; [!DNL Baidu] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-baidu.md)
-          + [&#x200B; [!DNL Google Ads] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)
-          + [&#x200B; [!DNL LY Ads] 帐户的批量工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-japan.md)
-          + [&#x200B; [!DNL Microsoft Advertising] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)
-          + [&#x200B; [!DNL Naver] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-naver.md)
-          + [&#x200B; [!DNL Yahoo DSP] 帐户的批量工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-display-network.md)
-          + [&#x200B; [!DNL Yandex] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yandex.md)
+          + [ [!DNL Baidu] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-baidu.md)
+          + [ [!DNL Google Ads] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)
+          + [ [!DNL LY Ads] 帐户的批量工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-japan.md)
+          + [ [!DNL Microsoft Advertising] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)
+          + [ [!DNL Naver] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-naver.md)
+          + [ [!DNL Yahoo DSP] 帐户的批量工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-display-network.md)
+          + [ [!DNL Yandex] 帐户所需的批量处理工作表数据](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yandex.md)
       + 使用库存信息源自动生成Campaign数据 {#inventory-feeds}
         + [关于使用库存信息源自动化广告管理](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/inventory-feeds-about.md)
         + [清单信息源何时会创建或删除帐户组件？](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/when-are-components-created-deleted.md)
@@ -601,7 +603,7 @@ ht-degree: 2%
       + [允许将目标上传到广告网络](/help/search-social-commerce/legacy-ui/tools/objective-upload-to-networks.md)
     + 正在上传[!DNL Naver]个仅跟踪帐户的量度 {#generic-tracking}
       + [上载 [!DNL Naver] 仅跟踪帐户的流量和转化指标](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-upload-metrics.md)
-      + [&#x200B; [!DNL Naver] 仅跟踪帐户的量度数据要求](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-data-requirements.md)
+      + [ [!DNL Naver] 仅跟踪帐户的量度数据要求](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-data-requirements.md)
     + [启用其他库存同步](/help/search-social-commerce/legacy-ui/tools/sync-inventory.md)
     + [复制 [!DNL Microsoft Advertising]中的 [!DNL Google Ads] 营销活动](/help/search-social-commerce/legacy-ui/tools/google-campaign-replication-in-microsoft.md)
   + 管理 {#admin}

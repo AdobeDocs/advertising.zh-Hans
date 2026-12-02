@@ -13,14 +13,18 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '114'
+source-wordcount: '149'
 ht-degree: 0%
 ---
 # （新UI）可用于管理转化量度的功能
 
-从[!UICONTROL Goals] > [!UICONTROL Conversions]视图中，您可以执行以下操作：
+[!UICONTROL Goals] > [!UICONTROL Conversions]视图具有独立的[!UICONTROL Other Networks]和[!UICONTROL ChatGPT Ads]选项卡。
+
+## [!UICONTROL Other Networks]选项卡
+
+在此选项卡中，您可以执行以下操作：
 
 * [生成Adobe Advertising转化跟踪标记](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
 
@@ -37,3 +41,11 @@ ht-degree: 0%
 * [为要针对单个[!DNL Google Ads]帐户跟踪的潜在客户](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)创建 [!DNL Google Ads] 增强型转化转化的转化操作。
 
 * [上载第一方离线转化数据](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)以映射到潜在客户的现有[!DNL Google Ads]增强型转化和[[!DNL Microsoft Advertising] 增强型转化](https://help.ads.microsoft.com/#apex/ads/en/60178)。
+
+## [!UICONTROL ChatGPT Ads]选项卡
+
+从该选项卡中，您可以为选定的[!DNL ChatGPT Ads]帐户执行以下操作：
+
+* [创建一个像素并复制其代码](conversion-pixel-chatgpt-create.md)。
+
+* [创建转化事件](conversion-event-chatgpt-create.md)以关联营销活动。

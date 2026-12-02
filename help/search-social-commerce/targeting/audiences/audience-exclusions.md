@@ -1,5 +1,5 @@
 ---
-title: 管理营销活动和广告组的受众排除
+title: 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的受众排除
 description: 了解Google Ads和Microsoft Advertising受众排除项，包括如何删除Google Ads排除项。
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# 管理营销活动和广告组的受众排除
+# 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的受众排除
 
 仅&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帐户*
+
+>[!NOTE]
+>
+>此页面上的过程不适用于[!DNL ChatGPT Ads]。 要从[!DNL ChatGPT Ads]营销活动中排除自定义受众，请在[营销活动设置](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)的“[!UICONTROL Exclude audience]”设置中选择它们，而不是[!UICONTROL Exclusions]视图中。
 
 受众排除可阻止向特定[受众](audience-manage.md)中的用户显示促销活动或广告组中的广告。
 
@@ -95,7 +99,7 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
 1. Select要删除的每个[!DNL Google Ads]排除项旁边的复选框。 请勿在所选内容中包含来自其他广告网络的排除项。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Delete]**。
 
@@ -105,11 +109,11 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
 根据应用的筛选条件和视图中可见的列，复制选定行中的可见信息。 信息将另存为制表符分隔值(TSV)。
 
-1. 选中要复制其数据的每一行旁边的复选框。
+1. Select要复制其数据的每一行旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Copy]**。
 
 >[!MORELIKETHIS]
 >
 >* [管理受众](audience-manage.md)
->* [管理营销活动和广告组的受众目标](audience-targets-manage.md)
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-targets-manage.md)的受众目标

@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # （新UI）生成并实施Adobe Advertising转化跟踪标记
@@ -28,6 +28,8 @@ ht-degree: 0%
 >此功能不会将图像标记或[!DNL JavaScript]标记添加到广告商的网页。 向广告商或代理机构提供要在其上插入每个标签的网页列表。 必须按照广告商更新网页的正常过程添加标记。
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 单击&#x200B;**[!UICONTROL Other Networks]**&#x200B;选项卡。
 
 1. 在主工具栏中，单击&#x200B;**[!UICONTROL Conversion Tag]**。
 
@@ -77,13 +79,13 @@ ht-degree: 0%
 
 您可以使用Adobe Experience Platform中的标记为“搜索”、“社交”和“Commerce”设置转化跟踪。 Adobe CX Enterprise客户可以使用标记作为随附的增值功能来获取这些标记。
 
-从Experience Platform用户界面或Experience Platform数据收集用户界面为Search、Social和Commerce配置转化跟踪标记时，需要执行以下任务。 有关配置标记的完整信息和说明，请参阅Experience Platform标记指南，从“[标记概述](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/home)”和“[快速入门指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/get-started/quick-start)”开始。
+从Experience Platform用户界面或Experience Platform数据收集用户界面为Search、Social和Commerce配置转化跟踪标记时，需要执行以下任务。 有关配置标记的完整信息和说明，请参阅Experience Platform标记指南，从“[标记概述](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)”和“[快速入门指南](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start)”开始。
 
 >[!PREREQUISITES]
 >
 >要安装所需的标记扩展，请让您的组织管理员访问UI中的数据收集功能，包括`manage_properties`权限。
 
-1. 从[数据收集UI](https://experience.adobe.com/#/data-collection/)，安装Adobe Advertising [扩展](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/ui/extensions/overview)：
+1. 从[数据收集UI](https://experience.adobe.com/#/data-collection/)，安装Adobe Advertising [扩展](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview)：
 
    1. 从适用的属性中，打开扩展目录并选择&#x200B;**Adobe Advertising**。
 
@@ -99,7 +101,7 @@ ht-degree: 0%
 
    1. 在Event Configuration部分：
 
-      1. 选择以下值：
+      1. Select的以下值：
 
          **扩展名：**`Core`
 
@@ -131,7 +133,7 @@ ht-degree: 0%
 
          **转换属性名称：**&#x200B;转换属性的名称（例如，`form_completes`）。
 
-         **值：**&#x200B;转换属性的数值（例如`1`跟踪form_completes），或选择现有的[数据元素](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/ui/data-elements)。
+         **值：**&#x200B;转换属性的数值（例如`1`跟踪form_completes），或选择现有的[数据元素](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements)。
 
       1. 单击&#x200B;**保留更改**。
 

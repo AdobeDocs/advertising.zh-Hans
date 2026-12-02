@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '515'
 ht-degree: 0%
 ---
 # （新UI）为潜在客户的[!DNL Google Ads]增强型转化创建转化操作
@@ -34,13 +34,15 @@ ht-degree: 0%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
 
+1. 单击&#x200B;**[!UICONTROL Other Networks]**&#x200B;选项卡。
+
 1. 在数据表上方，单击&#x200B;**[!UICONTROL Set up Conversion]**。
 
 1. 指定[转换操作设置](#conversion-action-settings-google)。
 
-   1. 选择[!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*。
+   1. Select[!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*。
 
-   1. 选择帐户，然后选择转换类型： *[!UICONTROL Import conversion]*。
+   1. Select帐户，然后选择转换类型： *[!UICONTROL Import conversion]*。
 
    1. 单击&#x200B;**[!UICONTROL Next]**。
 
@@ -70,7 +72,7 @@ ht-degree: 0%
 
 **[!UICONTROL Select Account]：**&#x200B;适用的[!DNL Google Ads]帐户。
 
-**[!UICONTROL Type of conversions]：**&#x200B;要跟踪的转换类型：选择&#x200B;*[!UICONTROL Import conversion]*。 所有其他类型均可用于为其他类型的转化创建转化跟踪标记（而非转化操作）。
+**[!UICONTROL Type of conversions]：**&#x200B;要跟踪的转换类型： Select *[!UICONTROL Import conversion]*。 所有其他类型均可用于为其他类型的转化创建转化跟踪标记（而非转化操作）。
 
 ### “转换设置”部分
 
@@ -90,9 +92,9 @@ ht-degree: 0%
 
 **[!UICONTROL Count]：** [每次点击或交互要计数的转化数](https://support.google.com/google-ads/answer/3438531)： *[!UICONTROL Every (Recommended for every purchases because every purchase is valuable)]*&#x200B;或&#x200B;*[!UICONTROL One (Recommended for leads, sign-ups and other conversions for which only the first interaction is valuable)]*。
 
-**[!UICONTROL Click-Through Conversion Window]：**&#x200B;记录转化的广告交互后的最大天数。 对于搜索、展示和购物营销活动，此窗口可以为1到90天。 选择一个数字或选择&#x200B;**[!UICONTROL Custom]**&#x200B;并输入一个数字。
+**[!UICONTROL Click-Through Conversion Window]：**&#x200B;记录转化的广告交互后的最大天数。 对于搜索、展示和购物营销活动，此窗口可以为1到90天。 Select输入一个数字，或选择&#x200B;**[!UICONTROL Custom]**&#x200B;并输入一个数字。
 
-**[!UICONTROL View-Through Conversion Window]：**&#x200B;用户查看您的广告后记录浏览转化的最大天数。 对于搜索、展示和购物营销活动，此窗口可以为1到90天。 选择一个数字或选择&#x200B;**[!UICONTROL Custom]**&#x200B;并输入一个数字。
+**[!UICONTROL View-Through Conversion Window]：**&#x200B;用户查看您的广告后记录浏览转化的最大天数。 对于搜索、展示和购物营销活动，此窗口可以为1到90天。 Select输入一个数字，或选择&#x200B;**[!UICONTROL Custom]**&#x200B;并输入一个数字。
 
 **[!UICONTROL Attribution Model]：** [确定每个广告交互获得多少点数的归因模型](https://support.google.com/google-ads/answer/6259715?sjid=8211249329930775138)： *[!UICONTROL Data driven]*&#x200B;或&#x200B;*[!UICONTROL Last click]*。
 
