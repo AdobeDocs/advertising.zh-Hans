@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '2855'
+source-wordcount: '2881'
 ht-degree: 0%
 ---
 # 支持的清单
@@ -36,7 +36,7 @@ ht-degree: 0%
 | Source | 网络 | 营销活动类型 | 广告类型 | 同步并查看 | 创建/编辑 | 曲目[^1] | 优化[^2] | 报表 | Adobe Analytics支持[^3] |
 |----|----|----|----|----|----|----|----|----|----|
 | [!DNL Baidu]：*仅支持Search、Social和Commerce中的现有帐户* | 搜索网络 | 手动 | 文本广告 | 通过API自动同步 | 使用[营销活动管理视图](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-management-options.md)和[批量处理工作表](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)创建/编辑 | 是 | 仅具有手动CPC竞价策略的促销活动 | 广告级别的数据 | [!DNL Analytics]要搜索、社交和Commerce的数据<br><br>从搜索、社交和Commerce到[!DNL Analytics]的广告级数据 |
-| [!DNL ChatGPT Ads] | ChatGPT | 标准 | 聊天卡 | 通过API自动同步 | 使用[营销活动管理视图](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-management-options.md)创建/编辑 | — | — | 营销活动管理视图中的广告级别数据（仅展示次数、点击量和成本） | — |
+| [!DNL ChatGPT Ads] | ChatGPT | 标准 | 聊天卡 | 通过API自动同步 | 使用[营销活动管理视图](/help/search-social-commerce/manage/campaigns/campaign-manage.md)创建/编辑 | [基于登陆页面后缀的跟踪](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details)；[!DNL ChatGPT Ads] [像素](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)和[转化事件](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md) | — | 营销活动管理视图中的广告级别展示次数、点击量和成本；[[!UICONTROL Campaigns]视图](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-view-about)中跟踪的[!DNL ChatGPT Ads]转化、点进转化和显示转化 | [促销活动数据从Search、Social和Commerce转至 [!DNL Analytics]](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics) |
 | [!DNL Google Ads] | 所有[!DNL Google]信息源 | 需求源 | Demand Gen轮播广告（多图像广告）<br><br>Demand Gen图像广告<br><br>Demand Gen产品广告<br><br>Demand Gen视频广告 | 通过API自动同步 | 无创建/编辑选项 | 是 | 仅限轮播广告和图像广告；仅限混合项目组合<br><br>在营销活动级别设置竞价和竞价策略目标以及营销活动预算（适用于优化类型）。 | 广告级别的数据 | 使用升级的AMO ID跟踪代码[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/dimensions/amo-id#dimension-items) [^4]<br><br>将广告级别数据从Search、Social和Commerce升级到[!DNL Analytics]，将其添加到Search、Social和Commerce  |
 | [!DNL Google Ads] | 所有网络 | 最高标准性能 | 所有广告类型 | 通过API自动同步 | 在[!UICONTROL Campaigns] > [!UICONTROL Campaigns]<br><br>的促销活动设置中创建/编辑促销活动并上传广告资源。只有必需的设置可用。 对于可选设置和列表组，请登录到[!DNL [!DNL Google Ads]广告]编辑器。 | 是 | 在混合项目组合中，仅在营销活动级别设置竞价策略目标以及营销活动预算<br><br>。 | 营销活动级别的数据<br><br>列表组的数据不可用，并且广告网络不提供广告级别的数据。 | [!DNL Analytics]数据到Search、Social和Commerce<br><br>促销活动级别的数据从Search、Social和Commerce到Analytics。 需要升级的[AMO ID跟踪代码](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/dimensions/amo-id#dimension-items)。 |
 | [!DNL Google Ads] | 搜索、[!DNL Google Play]、[!DNL YouTube]、[!DNL Discover on Google Search]和[!DNL Google Display Network] | 应用程序促销活动、应用程序参与促销活动和应用程序预注册促销活动 | 应用程序广告、应用程序参与度广告和应用程序预注册广告 | 通过API自动同步 | — | 是，当您手动将点击跟踪标记添加到广告网络中的跟踪模板时 | — | 广告级别的数据 | 从[!DNL Analytics]到Search、Social和Commerce<br><br>的广告级别数据从Search、Social和Commerce到Analytics的广告级别标准量度（但不是应用程序安装广告的Google广告跟踪转化）。 |

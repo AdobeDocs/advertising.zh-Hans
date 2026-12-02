@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3377'
 ht-degree: 0%
 ---
 # （新用户界面）通过API连接管理广告网络帐户
@@ -122,9 +122,9 @@ ht-degree: 0%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]** \> **[!UICONTROL Accounts]**。
 
-1. 通过以下任一方式选择帐户：
+1. 通过以下任一方式Select帐户：
 
-   * 选中帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Edit]**。
+   * Select帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Edit]**。
 
    * 将光标放在帐户名称上，单击&#x200B;**...**，然后单击&#x200B;**[!UICONTROL Edit]**。
 
@@ -172,17 +172,17 @@ ht-degree: 0%
 
    * （从[!UICONTROL Accounts]视图）：
 
-     * （要启用帐户）选中帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Enable]**。
+     * （要启用该帐户）在Select中选中帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Enable]**。
 
-     * （要禁用帐户）选中帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Disable]**。
+     * （要禁用帐户）Select帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Disable]**。
 
    * （从帐户设置）：
 
-     1. 通过以下任一方式选择帐户：
+     1. 通过以下任一方式Select帐户：
 
         * 将光标放在帐户名称上，单击&#x200B;**...**，然后单击&#x200B;**[!UICONTROL Edit]**。
 
-        * 选中帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Edit]**。
+        * Select帐户名称旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Edit]**。
 
      1. 在&#x200B;**[!UICONTROL Account Details]**&#x200B;选项卡上，打开&#x200B;**[!UICONTROL Account Enabled]**&#x200B;以启用帐户，或关闭它以禁用帐户。
 
@@ -262,7 +262,9 @@ ht-degree: 0%
 
 （在创建使用弹出身份验证的帐户时可见）使用广告商的凭据连接到广告网络。 该选项卡显示连接状态，并包括用于重新打开登录弹出窗口的&#x200B;**[!UICONTROL Open login again]**。
 
-### [!UICONTROL Select Accounts]/[!UICONTROL Account Details]选项卡
+### [!UICONTROL Select Accounts]/[!UICONTROL Account Details]选项卡 {#account-details}
+
+对于[!DNL ChatGPT Ads]帐户，该选项卡名为&#x200B;**[!UICONTROL Enter Account Details]**。
 
 **[!UICONTROL Account Name]：**&#x200B;要在Search、Social和Commerce中为帐户显示的名称。
 
@@ -271,6 +273,16 @@ ht-degree: 0%
 >如果您集成了“搜索”、“Social”和“Commerce-Adobe Analytics”，并更改了搜索帐户的名称，请让您的Adobe帐户团队更新映射。
 
 **[!UICONTROL Linked Ad Accounts]：** （在创建使用弹出身份验证的帐户时可见）要同步的广告网络帐户。 从链接到网络登录的广告帐户中进行选择。
+
+**[!UICONTROL Access Key]：** （仅限[!DNL ChatGPT Ads]帐户；必需）用于连接到ad帐户的访问密钥。 [!DNL ChatGPT Ads]帐户不使用弹出身份验证。
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking]：** （仅限[!DNL ChatGPT Ads]帐户）是否启用基于登陆页面后缀的跟踪。 默认情况下，新帐户的跟踪处于关闭状态。 您还可以在[营销活动的[!UICONTROL Campaign Tracking]选项卡](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)上为各个营销活动配置跟踪。
+
+要指定其他登陆页面URL参数，请使用[营销活动级别[!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)或[广告组级别[!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)。
+
+>[!NOTE]
+>
+>对于[!DNL ChatGPT Ads]，此跟踪设置与创建[像素](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)和[转化事件](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)是分开的。 要将营销活动数据发送到[!DNL Adobe Analytics]，请在[[!UICONTROL Set up Adobe Analytics]选项卡](#adobe-analytics)上选择报表包。
 
 **[登录详细信息]：** （仅限[!DNL Yandex]帐户）要使用的帐户凭据：
 
@@ -297,6 +309,8 @@ ht-degree: 0%
 **[!UICONTROL Account Authentication]> [!UICONTROL Re authenticate]：** （在您编辑使用弹出身份验证的帐户时可见）刷新连接或更新帐户权限。 当重新身份验证成功时，将自动保存新的访问令牌。
 
 ## [!UICONTROL Setup Tracking]选项卡
+
+*不适用于[!DNL ChatGPT Ads]帐户。 改为在[[!UICONTROL Enter Account Details]选项卡](#account-details)上配置跟踪。*
 
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
@@ -365,11 +379,13 @@ ht-degree: 0%
 >* 最细粒度级别的跟踪模板将覆盖所有更高级别的值。 例如，如果帐户设置和关键字设置都包含一个值，则应用关键字值。
 >* 如果您在广告、站点链接或关键词级别更新跟踪模板，则会重新提交相关广告以供审阅。 您可以在帐户、营销活动或广告组级别更新跟踪模板，而无需重新提交广告以供审批。
 
-## [!UICONTROL Set up Adobe Analytics]选项卡
+## [!UICONTROL Set up Adobe Analytics]选项卡 {#adobe-analytics}
 
 这些设置适用于具有[[!DNL Adobe Analytics for Advertising] 集成](/help/integrations/analytics/overview.md)的广告商。
 
 **[!UICONTROL Adobe Analytics Report Suite]：**（可选）一个或多个Analytics报表包，Search、Social和Commerce会向其发送从广告网络收集的数据，包括帐户实体分类和点击数据。 此功能仅适用于受支持的广告网络。<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+对于[!DNL ChatGPT Ads]帐户，选择要接收营销活动数据的报表包，并在[[!UICONTROL Enter Account Details]选项卡](#account-details)上打开&#x200B;**[!UICONTROL Enable Tracking]**。
 
 对于要显示在报表包中的数据，必须(a)为帐户配置服务器端AMO ID功能，或者(b)启用设置为“[!UICONTROL Enable Advertising reporting in Analytics]”的广告商级别设置。 此外，必须将广告商的[!DNL Analytics]帐户配置为从Search、Social和Commerce接收数据。 有关更多信息，请与您的Adobe客户团队联系。
 

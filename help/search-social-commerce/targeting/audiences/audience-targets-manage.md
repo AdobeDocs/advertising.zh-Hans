@@ -1,5 +1,5 @@
 ---
-title: 管理营销活动和广告组的受众目标
+title: 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的受众目标
 description: 了解如何管理Google广告和Microsoft Advertising的受众目标及其竞价调整。
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# 管理营销活动和广告组的受众目标
+# 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的受众目标
 
 仅&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帐户*
+
+>[!NOTE]
+>
+>此页面上的过程不适用于[!DNL ChatGPT Ads]。 要在[!DNL ChatGPT Ads]营销活动中定位自定义受众，请在[营销活动设置](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)的“[!UICONTROL Include audience]”设置中选择它们，而不是[!UICONTROL Targets]视图中。
 
 [!DNL Google Ads]营销活动和广告组以及[!DNL Microsoft Advertising]广告组可以定位来自同一广告网络的特定[受众](audience-manage.md)。 广告网络决定了受众必须有多大才能成为目标。
 
@@ -99,9 +103,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Targets]**&#x200B;选项卡。
 
-1. 选中要编辑的每个目标旁边的复选框。
+1. Select每个要编辑的目标旁边的复选框。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Edit]**。
 
@@ -139,7 +143,7 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 根据应用的筛选条件和视图中可见的列，复制选定行中的可见信息。 信息将另存为制表符分隔值(TSV)。
 
-1. 选中要复制其数据的每一行旁边的复选框。
+1. Select要复制其数据的每一行旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Copy]**。
 
@@ -162,4 +166,4 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 >[!MORELIKETHIS]
 >
 >* [管理受众](audience-manage.md)
->* [管理营销活动和广告组的受众排除](audience-exclusions.md)
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-exclusions.md)的受众排除

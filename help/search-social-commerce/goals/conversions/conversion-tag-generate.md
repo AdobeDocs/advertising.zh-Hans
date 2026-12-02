@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # （新UI）生成并实施Adobe Advertising转化跟踪标记
@@ -28,6 +28,8 @@ ht-degree: 0%
 >此功能不会将图像标记或[!DNL JavaScript]标记添加到广告商的网页。 向广告商或代理机构提供要在其上插入每个标签的网页列表。 必须按照广告商更新网页的正常过程添加标记。
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 单击&#x200B;**[!UICONTROL Other Networks]**&#x200B;选项卡。
 
 1. 在主工具栏中，单击&#x200B;**[!UICONTROL Conversion Tag]**。
 
@@ -99,7 +101,7 @@ ht-degree: 0%
 
    1. 在Event Configuration部分：
 
-      1. 选择以下值：
+      1. Select的以下值：
 
          **扩展名：**`Core`
 

@@ -1,6 +1,6 @@
 ---
 title: 管理受众
-description: 了解受众库以及如何管理Google Ads和Microsoft Advertising支持的受众。
+description: 了解受众库以及如何管理[!DNL Google Ads]、[!DNL Microsoft Advertising]和[!DNL ChatGPT Ads]支持的受众。
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # 管理受众
 
-仅&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帐户*
+仅&#x200B;*[!DNL Google Ads]、[!DNL Microsoft Advertising]和[!DNL ChatGPT Ads]帐户*
 
 受众是一组用户，您可以将其用作[target](audience-targets-manage.md)或同一广告网络中受支持营销活动和广告组的[排除项](audience-exclusions.md)。 广告网络决定了受众必须有多大才能成为目标。
 
+对于[!DNL ChatGPT Ads]，在[营销活动设置](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)中选择要包含或排除的受众，而不是在[!UICONTROL Targets]和[!UICONTROL Exclusions]视图中。
+
 ## 关于[!UICONTROL Library]视图 {#audience-view-about}
 
-[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library]视图列出了选定广告商的受众。 要查看[!DNL Google Ads]和[!DNL Microsoft Advertising]受众，请从&#x200B;**[!UICONTROL Network]**&#x200B;菜单中选择&#x200B;**[!UICONTROL All Other Network]**。
+[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library]视图列出了选定广告商的受众。
 
-该库包括[!DNL Google Ads]个基于客户数据的市场内和类似受众以及[!DNL Microsoft Advertising]再营销、动态再营销、自定义、客户匹配、市场内和类似受众。
+### 按网络划分的受众
 
-查看数据需要[!UICONTROL View Audiences]权限。 选择行并删除受支持的受众需要[!UICONTROL Edit Audience Library]权限。
+使用&#x200B;**[!UICONTROL Network]**&#x200B;菜单选择要查看的受众：
+
+* **[!UICONTROL All Other Network]：** [!DNL Google Ads]和[!DNL Microsoft Advertising]受众，包括：
+
+  * **[!DNL Google Ads]：**&#x200B;基于客户数据、市场内和类似受众。
+
+  * **[!DNL Microsoft Advertising]：**&#x200B;再营销、动态再营销、自定义、客户匹配、市场内和类似受众。
+
+* **[!UICONTROL ChatGPT Ads]：**&#x200B;客户列表受众属于单个[!DNL ChatGPT Ads]帐户。
+
+### 所需权限
+
+* **[!UICONTROL View Audiences]：**&#x200B;查看受众数据。
+
+* **[!UICONTROL Edit Audience Library]：**&#x200B;创建受众、选择行并删除支持的受众。
 
 ### 可用操作
+
+* [从客户列表创建 [!DNL ChatGPT Ads] 自定义受众](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -74,7 +92,7 @@ Restricted to internal beta users:
 
 * **Adobe Campaign电子邮件列表：**&#x200B;您的Adobe客户团队可帮助您设置工作流，以从[!DNL Campaign]中的电子邮件列表创建和更新[!DNL Google Ads]客户匹配受众。 工作流是在[!DNL Campaign]中配置的，而不是在受众库中配置的。 请参阅“从Adobe Campaign电子邮件列表[&#128279;](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)创建客户匹配受众”。
 
-* **客户数据列表：**&#x200B;具有合格[!DNL Google Ads]或[!DNL Microsoft Advertising]帐户的广告商可以使用基于包含来自其客户关系管理(CRM)系统的主要标识符的CSV文件的客户匹配受众。
+* **客户数据列表：**&#x200B;具有合格[!DNL Google Ads]或[!DNL Microsoft Advertising]帐户的广告商可以使用基于包含来自其客户关系管理(CRM)系统的主要标识符的CSV文件的客户匹配受众。 [!DNL ChatGPT Ads]帐户支持[从CSV或TXT客户列表创建的自定义受众](#audience-chatgpt-create)。
 
 * **动态再营销列表：**&#x200B;拥有[!DNL Microsoft Advertising]帐户的广告商可以使用基于最近与其产品交互的用户的受众，如产品查看者或过去的购买者。 这些受众需要相关网页上的广告网络的JavaScript转化和受众跟踪标记。
 
@@ -86,7 +104,53 @@ Restricted to internal beta users:
 
 >[!NOTE]
 >
->Search、Social和Commerce不会存储您上传的客户数据或用于创建或编辑受众的[!DNL Adobe]区段中的客户数据。
+>对于[!DNL Google Ads]和[!DNL Microsoft Advertising]受众，Search、Social和Commerce不存储您上传的客户数据或用于创建或编辑受众的[!DNL Adobe]区段中的客户数据。
+
+## 从客户列表创建[!DNL ChatGPT Ads]自定义受众 {#audience-chatgpt-create}
+
+[!DNL ChatGPT]中的&#x200B;*广告是[!DNL OpenAI]*&#x200B;的试点功能
+
+从客户列表中创建自定义受众，以在[!DNL ChatGPT Ads]营销活动中定位或排除人员。 创建受众需要[!UICONTROL Edit Audience Library]权限。
+
+创建[!DNL ChatGPT Ads]受众后，您无法对其进行编辑。 若要使用其他客户列表，请创建新受众并更新[促销活动设置](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)。
+
+### 准备受众文件
+
+使用大小不超过500 MB的CSV或TXT文件。 支持的标识符包括原始或SHA-256哈希处理的电子邮件地址和电话号码，以及原始Android广告ID (GAID)。
+
+* **CSV：**&#x200B;包含标识每列数据的标头。 支持的标头为`email`、`phone_number`、`phone`、`email_sha256`、`phone_number_sha256`和`gaid`。
+
+* **TXT：**&#x200B;每行包括一个标识符，没有标题行。 上传文件时将选择标识符类型。
+
+### 上传列表并创建受众
+
+1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Library]**&#x200B;选项卡。
+
+1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单访问Select **[!UICONTROL ChatGPT Ads]**。
+
+1. 单击&#x200B;**[!UICONTROL Create Audience]**。
+
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，选择[!DNL ChatGPT Ads]和帐户。
+
+1. 在&#x200B;**[!UICONTROL Audience Details]**&#x200B;中，输入&#x200B;**[!UICONTROL Audience Name]**&#x200B;和可选的&#x200B;**[!UICONTROL Description]**。
+
+1. 阅读链接的[!DNL Adobe]和[!DNL ChatGPT]隐私策略，然后选中此复选框以表示您同意其条款。
+
+1. 对于&#x200B;**[!UICONTROL Audience file]**，从设备或网络中选择文件。
+
+1. （仅限TXT文件）Select **[!UICONTROL Identifier type]**： *[!UICONTROL Email]*、*[!UICONTROL Phone]*、*[!UICONTROL Android advertising ID (GAID)]*、*[!UICONTROL Hashed Email (SHA-256)]*&#x200B;或&#x200B;*[!UICONTROL Hashed Phone (SHA-256)]*。
+
+1. 单击&#x200B;**[!UICONTROL Upload File]**&#x200B;并等待上传完成。
+
+1. 单击&#x200B;**[!UICONTROL Review and Save]**。
+
+1. 查看设置。 要更改设置，请单击适用部分中的&#x200B;**[!UICONTROL Edit]**。
+
+1. 单击&#x200B;**[!UICONTROL Create]**。
+
+处理可能需要一些时间。 在[!UICONTROL Library]视图中，单击&#x200B;**[!UICONTROL Refresh]**&#x200B;以更新受众数据。
+
+处理后，在[营销活动设置](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)的&#x200B;**[!UICONTROL Include audience]**&#x200B;或&#x200B;**[!UICONTROL Exclude audience]**&#x200B;中选择受众。 受众必须属于与营销活动相同的帐户，并符合包含或排除的资格要求。
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -270,7 +334,7 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Library]**&#x200B;选项卡。
 
-1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单中选择&#x200B;**[!UICONTROL All Other Network]**。
+1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单访问Select **[!UICONTROL All Other Network]**。
 
 1. Select一个动态再营销受众旁边的复选框。
 
@@ -282,11 +346,11 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 根据应用的筛选条件和视图中可见的列，复制选定行中的可见信息。 信息将另存为制表符分隔值(TSV)。
 
-1. 选中要复制其数据的每一行旁边的复选框。
+1. Select要复制其数据的每一行旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Copy]**。
 
 >[!MORELIKETHIS]
 >
->* [管理营销活动和广告组的受众目标](audience-targets-manage.md)
->* [管理营销活动和广告组的受众排除](audience-exclusions.md)
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-targets-manage.md)的受众目标
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-exclusions.md)的受众排除

@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP 指南
 user-guide-description: 了解使用 Advertising DSP 管理、优化和汇报展示广告策略所需的主要功能、任务、设置和其他资源。
 breadcrumb-title: DSP 指南
 index: true
-source-git-commit: bb51f0b99f757eb01d3132c1c998479600f3f487
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1116'
+source-wordcount: '1135'
 ht-degree: 3%
 ---
 
@@ -112,6 +112,10 @@ ht-degree: 3%
 + 对话式广告(Beta) {#conversational-ads}
   + [管理 [!DNL ChatGPT] 对话式广告帐户](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [管理 [!DNL ChatGPT] 对话式广告促销活动、广告组和广告](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [为 [!DNL ChatGPT Ads]创建跟踪像素](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
+  + [为 [!DNL ChatGPT Ads]创建转化事件](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)
+  + [管理 [!DNL ChatGPT Ads]的自定义受众](/help/dsp/campaign-management/conversational-ads/audience-manage.md)
+  + [查看 [!DNL ChatGPT Ads]的更改历史记录](/help/dsp/campaign-management/conversational-ads/change-history-view.md)
 + 优化 {#optimization}
   + [Advertising DSP如何优化您的活动](/help/dsp/optimization/optimization-how-dsp-optimizes-campaigns.md)
   + [优化目标以及如何使用它们](/help/dsp/optimization/optimization-goals.md)

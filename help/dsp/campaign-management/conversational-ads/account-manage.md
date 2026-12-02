@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '1062'
 ht-degree: 0%
 ---
 # 管理[!DNL ChatGPT Ads]对话广告帐户
@@ -23,13 +23,15 @@ ht-degree: 0%
 
 您将独立于结构不同的常规DSP促销活动管理[!DNL ChatGPT Ads]对话广告帐户，包括其促销活动、广告组和广告。 您还将与您的DSP促销活动分开[查看 [!DNL ChatGPT Ads] 促销活动、广告组和广告](campaign-manage.md#campaign-views-about)的效果数据。
 
+在[!UICONTROL Conversational Ads]内，您还可以[创建跟踪像素](conversion-pixel-create.md)和[转化事件](conversion-event-create.md)、[管理自定义受众](audience-manage.md)和[查看帐户的更改历史记录](change-history-view.md)。
+
 ## 资格
 
 以下内容确定此功能是否适用：
 
 * **现有[!DNL Search, Social, & Commerce]客户：**&#x200B;如果您的广告商已使用[!DNL Search, Social, & Commerce]，则[在Search、Social和Commerce](/help/search-social-commerce/manage/campaigns/campaign-manage.md)中而不是在DSP中创建和管理其 [!DNL ChatGPT Ads] 促销活动。
 
-* **受限行业：**&#x200B;受限类别（例如，金融或医疗保健）中的广告商无法创建对话式广告帐户或营销活动。
+* **受限制的行业：**&#x200B;所有类别的广告商都可以创建对话式广告帐户。 受限制的类别（如金融服务和医疗保健）需要额外的[!DNL OpenAI]审核，并逐个审批。 帐户创建不能保证广告投放。
 
 如果所选广告商不合格，则[!UICONTROL Accounts]和[!UICONTROL Campaigns]选项卡将指明原因。 您仍然可以使用广告商选择器切换到其他广告商。
 
@@ -49,7 +51,11 @@ ht-degree: 0%
 
 **[!UICONTROL Active campaigns]：**&#x200B;帐户中当前活动的营销活动数。
 
-**[!UICONTROL Cost]：**&#x200B;帐户的总支出。
+**[!UICONTROL Media Cost]：**&#x200B;帐户的媒体支出。
+
+**[!UICONTROL Total Cost]：**&#x200B;帐户的媒体支出加上[!DNL Adobe]技术费用和预计税费。
+
+**[!UICONTROL Conversions]：**&#x200B;为帐户报告的转换次数。
 
 ### 可用操作
 
@@ -85,7 +91,7 @@ ht-degree: 0%
 
 **[!UICONTROL Status]：** *活动*、*即将推出*&#x200B;或&#x200B;*已完成*。
 
-**[!UICONTROL Spent]：**&#x200B;限制期内到目前为止的花费金额。
+**[!UICONTROL Media Cost]：**&#x200B;限制期内到目前为止的花费金额。
 
 >[!NOTE]
 >
@@ -105,7 +111,7 @@ ht-degree: 0%
 
 1. 指定[帐户设置](#account-settings)。
 
-1. 选中&#x200B;**[!UICONTROL I agree to the Terms and Conditions]**&#x200B;复选框。
+1. Select **[!UICONTROL I agree to these terms and conditions.]**&#x200B;复选框。
 
 1. 单击&#x200B;**[!UICONTROL Create account]**。
 
@@ -113,19 +119,19 @@ ht-degree: 0%
 
 ### 编辑[!DNL ChatGPT Ads]对话式广告帐户 {#account-edit}
 
-在创建帐户后，您可以编辑该帐户的合法企业名称和网站。
+在创建帐户后，您可以编辑帐户的帐户名、合法企业名、品牌名、网站和图标。
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Conversational Ads Beta]**。
 
 1. 在&#x200B;**[!UICONTROL Accounts]**&#x200B;视图中，将光标悬停在帐户行上并单击&#x200B;**[!UICONTROL ...]>[!UICONTROL Edit account]**。
 
-1. 编辑&#x200B;**[!UICONTROL Legal Business Name]**&#x200B;和/或&#x200B;**[!UICONTROL Advertiser Website]**。 有关这些字段的详细信息，请参阅“[帐户设置](#account-settings)”。
+1. 编辑[帐户设置](#account-settings)。
 
 1. 单击&#x200B;**[!UICONTROL Save changes]**。
 
 >[!IMPORTANT]
 >
->保存更改将重新启动[!DNL OpenAI]的帐户审核。 在重新批准帐户之前，该帐户将不再提供广告。
+>更改合法的商业名称、品牌名称、网站或Favicon会重新启动[!DNL OpenAI]对帐户的审核。 在重新批准帐户之前，该帐户将不再提供广告。
 
 ### 刷新帐户列表 {#account-refresh}
 
@@ -141,7 +147,15 @@ ht-degree: 0%
 
 ### [!DNL ChatGPT Ads]对话广告帐户设置 {#account-settings}
 
-**[!UICONTROL Legal Business Name]：**&#x200B;组织的注册业务名称。
+**[!UICONTROL Account name]：**&#x200B;管理广告帐户时用于标识该帐户的名称。
+
+**[!UICONTROL Use this as your brand and legal business name]：**&#x200B;将帐户名用作品牌名和合法业务名。 默认情况下，该选项处于选中状态。 清除此复选框可输入单独的名称。
+
+**[!UICONTROL Legal business name]：**（当您使用单独名称时）组织的注册企业名称，如正式文档中所示。 [!DNL OpenAI]使用此名称进行验证和计费。
+
+**[!UICONTROL Brand name]：** （当您使用不同的名称时）在[!DNL ChatGPT]中看到您广告的用户所看到的名称。
+
+帐户、合法业务和品牌名称必须每个包含2-1000个字符，不能包含`<`或`>`。
 
 **[!UICONTROL Advertiser Website]：**&#x200B;广告商网站的URL，以`http://`或`https://`开头。
 
@@ -151,11 +165,15 @@ ht-degree: 0%
 
 **[!UICONTROL Timezone]：** （只读）您的Adobe帐户团队为[!DNL ChatGPT Ads]帐户设置的时区。 这可能与DSP帐户使用的时区不同，该时区在DSP中的其他位置可见。 **注意：**&#x200B;无论此值如何，所有使用帐单都将表示用于DSP帐户的&#x200B;*计费时区*。
 
-**[!UICONTROL Favicon]：**&#x200B;用作帐户网站favicon的图像文件。<!-- How is this used within this context? --> 浏览器会在不同位置显示图标，例如地址栏、选项卡或书签。 文件必须是JPG、PNG或WEBP格式，并且至少为256x256像素。
+**[!UICONTROL Favicon]：**&#x200B;广告中显示的图像带有品牌名称。 文件必须是JPG、PNG或WEBP格式，并且至少为256x256像素。
 
-要上传图标，请单击&#x200B;**[!UICONTROL Upload favicon]**，然后在您的设备或网络上查找并选择文件。
+要上传图标，请单击&#x200B;**[!UICONTROL Upload favicon]** （新帐户）或&#x200B;**[!UICONTROL Replace favicon]** （现有帐户），然后在您的设备或网络上查找并选择文件。
 
-**[!UICONTROL I agree to the Terms and Conditions]：**&#x200B;一个复选框，表示您同意所有法律条款。 选中Select以创建帐户或更新帐户设置的复选框。
+**[!UICONTROL Enable Tracking]：**&#x200B;是否为新营销活动默认启用跟踪。 默认情况下，该设置处于关闭状态。 新营销活动均以此设置开头。
+
+基于像素的转化测量需要一个单独的[跟踪像素](conversion-pixel-create.md)和[转化事件](conversion-event-create.md)。
+
+**[!UICONTROL I agree to these terms and conditions.]：** （仅限新帐户）用于指示您同意法律条款的复选框。 Select用于创建帐户的复选框。
 
 >[!MORELIKETHIS]
 >

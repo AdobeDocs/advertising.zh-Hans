@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '2452'
+source-wordcount: '2449'
 ht-degree: 2%
 ---
 # Advertising 搜索、社交和 Commerce 指南 {#search-social-commerce}
@@ -64,7 +64,7 @@ ht-degree: 2%
     + [删除自定义量度](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-delete.md)
     + [自定义量度设置](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-settings.md)
   + 常用导航、编辑和选择任务 {#navigation-editing-selection}
-    + [选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
+    + [Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
     + [使用日历指定日期](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md)
     + [显示和隐藏趋势图](/help/search-social-commerce/common-tasks/navigation-editing-selection/trend-chard-show-hide.md)
     + [刷新管理视图中的数据](/help/search-social-commerce/common-tasks/navigation-editing-selection/refresh.md)
@@ -256,6 +256,8 @@ ht-degree: 2%
     + [用于管理转化量度的可用功能](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [生成并实施Adobe Advertising转化跟踪标记](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [管理广告商的转化量度](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [创建 [!DNL ChatGPT Ads] 像素](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [创建 [!DNL ChatGPT Ads] 转化事件](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + 增强的转化 {#enhanced-conversions}
       + [为潜在客户的 [!DNL Google Ads] 增强型转化创建转化操作](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [上载离线转化数据以增强转化](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -264,8 +266,8 @@ ht-degree: 2%
 + 定位 {#targeting}
   + 受众 {#audiences-new-ui}
     + [管理受众](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [管理营销活动和广告组的受众目标](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [管理营销活动和广告组的受众排除](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]的受众目标](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]的受众排除](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [管理 [!DNL Google Ads] 动态搜索目标](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [管理投放位置](/help/search-social-commerce/targeting/placement-manage.md)
 + 库 {#library}

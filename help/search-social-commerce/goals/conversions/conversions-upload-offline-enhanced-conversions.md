@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # 上载离线转化数据以增强转化
@@ -30,15 +30,17 @@ ht-degree: 0%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
 
+1. 单击&#x200B;**[!UICONTROL Other Networks]**&#x200B;选项卡。
+
 1. 在数据表上方，单击&#x200B;**[!UICONTROL Set up Conversion]**。
 
 1. 指定数据上载设置：
 
    1. 在[!UICONTROL Basic Details]选项卡上：
 
-      1. 选择[!UICONTROL Setup Method] *[!UICONTROL Data Upload]*。
+      1. Select[!UICONTROL Setup Method] *[!UICONTROL Data Upload]*。
 
-      1. 选择[!UICONTROL Platform]： *[!UICONTROL Google]*&#x200B;或&#x200B;*[!UICONTROL Microsoft]*。
+      1. Select[!UICONTROL Platform]： *[!UICONTROL Google]*&#x200B;或&#x200B;*[!UICONTROL Microsoft]*。
 
       1. 单击&#x200B;**[!UICONTROL Next]**。
 
@@ -48,7 +50,7 @@ ht-degree: 0%
 
          您可以编辑文件以包含数据并保存更改，然后将该文件上传到指定的广告网络帐户。
 
-      1. 选择要将数据上传到的广告网络帐户。
+      1. Select要将数据上传到的广告网络帐户。
 
       1. 在[!UICONTROL Upload Conversion File]框中，执行以下任一操作：
 
@@ -64,7 +66,7 @@ ht-degree: 0%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]**，然后单击&#x200B;**[!UICONTROL Upload]**&#x200B;选项卡。
 
-1. 选择广告网络，然后选择帐户。
+1. Select广告网络，然后是帐户。
 
 1. （可选）若要下载包含[!DNL Microsoft Excel]格式的所有[必需数据字段](#enhanced-conversions-leads-data)的模板，请单击&#x200B;**[!UICONTROL View Template]**，然后按照浏览器的正常程序下载该文件。
 
