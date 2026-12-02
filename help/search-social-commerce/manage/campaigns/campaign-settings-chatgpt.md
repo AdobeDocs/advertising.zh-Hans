@@ -89,7 +89,7 @@ ht-degree: 0%
 
 **[!UICONTROL Enable Tracking]：**&#x200B;是否从[!UICONTROL Search, Social, & Commerce Tracking]为营销活动启用基于登陆页面后缀的跟踪。 新营销活动最初使用帐户的跟踪设置。 您可以更改单个营销策划的设置。
 
-若要将营销活动数据发送到[!DNL Adobe Analytics]，请在帐户设置](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)的[[!UICONTROL Set up Adobe Analytics]选项卡上选择报表包。
+若要将营销活动数据发送到[!DNL Adobe Analytics]，请在帐户设置[&#128279;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)的[!UICONTROL Set up Adobe Analytics]选项卡上选择报表包。
 
 >[!MORELIKETHIS]
 >
