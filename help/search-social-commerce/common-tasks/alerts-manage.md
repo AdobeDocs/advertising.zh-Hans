@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 9be24f1fec8843d43a2e55c22d00957fae0c9a3a
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # （新UI）管理自定义警报
@@ -77,11 +77,9 @@ ht-degree: 0%
 
    * 在任意页面的右上角，单击![自定义警报](/help/search-social-commerce/assets/custom-alert.png "自定义警报") > **[!UICONTROL View Custom Alerts]**，这将打开到[!UICONTROL Alert Templates]选项卡。 单击&#x200B;**[!UICONTROL Create Alert]**。
 
-1. 在&#x200B;**[!UICONTROL Entity]**、**[!UICONTROL Date Range]**、**[!UICONTROL Filters]**&#x200B;和&#x200B;**[!UICONTROL Scheduling and Delivery]**&#x200B;选项卡上指定[警报设置](#alert-template-settings)。
+1. 在[!UICONTROL Create Custom Alert]表单中，指定[警报设置](#alert-template-settings)： **[!UICONTROL Alert name]**、**[!UICONTROL What entity to monitor?]**、**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**&#x200B;和&#x200B;**[!UICONTROL Notify me]**。
 
-   您可以通过单击选项卡名称（如“筛选器”）或单击右下角的&#x200B;**[!UICONTROL Next]**&#x200B;在选项卡之间移动。
-
-1. 在[!UICONTROL Summary]选项卡上，单击&#x200B;**[!UICONTROL Create Alert]**。
+1. 单击&#x200B;**[!UICONTROL Create Alert]**。
 
 ## 编辑自定义警报模板 {#alert-template-edit}
 
@@ -91,11 +89,11 @@ ht-degree: 0%
 
 1. 单击模板名称旁边的![编辑](/help/search-social-commerce/assets/edit-new.png "编辑")。
 
-1. 在[!UICONTROL Edit Custom Alert]窗口中，编辑&#x200B;**[!UICONTROL Date Range]**、**[!UICONTROL Filters]**&#x200B;和&#x200B;**[!UICONTROL Scheduling and Delivery]**&#x200B;选项卡上的[警报设置](#alert-template-settings)。
+1. 在[!UICONTROL Edit Custom Alert]表单中，编辑[警报设置](#alert-template-settings)，包括&#x200B;**[!UICONTROL Alert name]**&#x200B;以及&#x200B;**[!UICONTROL Alert me when]**、**[!UICONTROL Data Window]**&#x200B;和&#x200B;**[!UICONTROL Notify me]**&#x200B;下的设置。
 
-   您可以通过单击选项卡名称（如“筛选器”）或单击右下角的&#x200B;**[!UICONTROL Next]**&#x200B;在选项卡之间移动。
+   编辑警报模板时无法更改受监视的实体类型。
 
-1. 在[!UICONTROL Summary]选项卡上，单击&#x200B;**[!UICONTROL Update Alert]**。
+1. 单击&#x200B;**[!UICONTROL Update Alert]**。
 
 ## 暂停自定义警报模板 {#alert-template-pause}
 
@@ -127,15 +125,19 @@ ht-degree: 0%
 
 ## 自定义警报模板设置 {#alert-template-settings}
 
-| 选项卡 | 参数 | 描述 |
+| 部分 | 参数 | 描述 |
 |--- |--- |--- |
-|  | [!UICONTROL Name] | 警报名称。 必须至少包含五个字符。 |
-| [!UICONTROL Date Range] | [!UICONTROL Select Entity] | 要计算的实体类型： <i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>或<i>[!UICONTROL Ad Group]</i>。 |
-| [!UICONTROL Date Range] | [!UICONTROL Period] | 评估警报条件的日期范围。 将在日期范围内对指标进行汇总评估。 选项范围从&#x200B;*[!UICONTROL Yesterday]*&#x200B;到&#x200B;*[!UICONTROL Last 180 Days]*。<br><br>对于使用[!UICONTROL increases by]或[!UICONTROL decreases by]的筛选器，Search、Social和Commerce会自动选择前一个比较时段。 例如，它将[!UICONTROL Last 7 Days]与[!UICONTROL Previous 7 Days]进行比较。 [!UICONTROL Filters]选项卡上的[!UICONTROL Comparing:]文本标识两个句点。 |
-| [!UICONTROL Filters] | \[定义的筛选器\] | 在[!UICONTROL Scheduling and Delivery]选项卡上指定的时间触发警报的条件。 可用列因图元类型而异。 所有过滤器都使用布尔函数AND进行连接，这意味着必须满足所有指定的条件。<ul><li><p>要添加过滤器，请执行以下操作：<p><ol><li><p>（可选）要按文本字符串筛选列名，请在[!UICONTROL ADD FILTER]输入字段中输入搜索字符串。</p></li><li><p>在列列表中，选择一个列名。</p></li><li><p>在列上定义过滤器：</p></li><ul><li><p>（不带输入字段的筛选器）单击第二个菜单旁边的![向下箭头](/help/search-social-commerce/assets/arrow-down-expand.png "向下箭头")，然后选中要包含的每个值旁边的复选框。</p></li><li><p>（具有输入字段的所有其他筛选器）从第二个菜单中选择运算符，然后输入适用的值。</p><p>例如，如果您选择了“点击量”列并且只想返回点击量超过100次的行，请选择“大于”并在输入字段中输入100。</p><p>根据数据类型，可用运算符可能包括<i>大于</i>、<i>小于</i>、<i>等于</i>、<i>包含</i>、<i>不包含</i>、<i>开头为</i>、<i>结尾为</i>、<i>无值</i>、<i>具有值</i>、<i>在</i>之前、<i>在</i>之后，或<i>无日期</i>。</p><p>对于支持的数字量度，您还可以选择[!UICONTROL increases by]或[!UICONTROL decreases by]以比较跨日期范围的性能。 这些运算符不可用于[!UICONTROL Budget]之类的属性。 输入一个正数以标识至少该数量的增加或减少，然后选择下面描述的[!UICONTROL Date comparison format]。</p><p>**注意：**&#x200B;文本值不区分大小写。 例如，如果按名称中包含“loan”的促销活动进行过滤，则结果可能包括“Consumer Loans”和“loan application”。</p></li></ol><li><p>要删除筛选器，请单击筛选器定义旁边的![删除](/help/search-social-commerce/assets/delete.png "删除")。</p></li></ul> |
-| [!UICONTROL Filters] | [!UICONTROL Date comparison format] | （当至少一个筛选器使用[!UICONTROL increases by]或[!UICONTROL decreases by]时）如何表示选定时段与比较时段之间的更改：<ul><li><i>[!UICONTROL Variance(#)]</i>（默认）：将更改表示为数字值。 比较筛选器值显示#个后缀。</li><li><i>[!UICONTROL Percentage(%)]</i>：以百分比表示更改。 比较筛选器值显示%后缀。</li></ul>所选格式适用于使用警报中日期比较的所有量度。 它不会影响其他过滤器。 更改格式不会转换您输入的值；请根据需要查看和调整比较筛选器值。 |
-| [!UICONTROL Scheduling and Delivery] | [!UICONTROL Trigger this Alert] \[when\] | 警报检查指定条件过滤器的频率，并在满足所有条件时发送电子邮件通知：<ul><li><p>[!UICONTROL Daily at <*NN*> `[AM\|PM]`]</p></li><li><p>[!UICONTROL Weekly on <*每周时间*> &lt;*NN*> `[AM\|PM]`]</p></li><li><p>[!UICONTROL Every month on <*第NN*>天&lt;*NN*> `[AM\|PM]`]</p></li></ul>**注意：**&#x200B;此值不会影响评估期。 |
-|  | [!UICONTROL Email Recipients] | （仅警报模板的创建者可编辑；其他每个人仅可编辑）触发警报时要向其发送通知的已注册Search、Social和Commerce用户。 默认情况下，会选择用户帐户的名称。 （可选）添加或删除有权访问广告商数据的用户。<br><br>当警报包含最多1000条记录时，会将CSV版本的警报附加到电子邮件中。 |
+|  | [!UICONTROL Alert name] | 警报的唯一名称。 必须至少包含五个字符。 |
+|  | [!UICONTROL What entity to monitor?] | （仅限新警报模板）要计算的实体类型： <i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>、<i>[!UICONTROL Ad Group]</i>、<i>[!UICONTROL Keyword]</i>、<i>[!UICONTROL Ad]</i>、<i>[!UICONTROL Account]</i>或<i>[!UICONTROL Product Group]</i>。 |
+| [!UICONTROL Alert me when] | \[定义的条件\] | 在[!UICONTROL Notify me]下指定的时间触发警报的条件。 可用列因图元类型而异。 所有条件都使用布尔函数AND进行连接，这意味着必须满足所有指定的条件。<ul><li><p>要定义条件，请执行以下操作：</p><ol><li><p>在[!UICONTROL Select Condition]菜单中，选择列名称。 （可选）键入文本字符串以筛选列名。</p></li><li><p>定义列的条件：</p><ul><li><p>（没有输入字段的条件）单击第二个菜单旁边的![向下箭头](/help/search-social-commerce/assets/arrow-down-expand.png "向下箭头")，然后选中要包含的每个值旁边的复选框。</p></li><li><p>（包含输入字段的所有其他条件）从第二个菜单中Select一个运算符，然后输入适用的值。</p><p>例如，如果已选择[!UICONTROL Clicks]列并且只想返回点击次数超过100次的行，请选择[!UICONTROL greater than]并在输入字段中输入100。</p><p>根据数据类型，可用运算符可能包括<i>[!UICONTROL greater than]</i>、<i>[!UICONTROL less than]</i>、<i>[!UICONTROL equals]</i>、<i>[!UICONTROL contains]</i>、<i>[!UICONTROL doesn't contain]</i>、<i>[!UICONTROL starts with]</i>、<i>[!UICONTROL ends with]</i>、<i>[!UICONTROL no value]</i>、<i>[!UICONTROL has value]</i>、<i>[!UICONTROL before]</i>、<i>[!UICONTROL after]</i>或<i>[!UICONTROL no date]</i>。</p><p>对于支持的数字量度，您还可以选择[!UICONTROL increases by]或[!UICONTROL decreases by]以比较跨日期范围的性能。 这些运算符不可用于[!UICONTROL Budget]之类的属性。 输入一个正数以标识至少该数量的增加或减少，然后选择下面描述的[!UICONTROL Date comparison format]。</p><p>**注意：**&#x200B;文本值不区分大小写。 例如，如果按名称中包含“loan”的促销活动进行过滤，则结果可能包括“Consumer Loans”和“loan application”。</p></li></ul></li></ol></li><li><p>要添加另一个条件，请单击[!UICONTROL Add Condition]并在新行中定义该条件。</p></li><li><p>要删除条件，请单击该条件旁边的![删除](/help/search-social-commerce/assets/delete.png "删除")。</p></li></ul> |
+| [!UICONTROL Alert me when] | [!UICONTROL Date comparison format] | （当至少一个条件使用[!UICONTROL increases by]或[!UICONTROL decreases by]时）如何表示选定时段与比较时段之间的更改：<ul><li><i>[!UICONTROL Variance(#)]</i>（默认）：将更改表示为数字值。 比较条件值显示#后缀。</li><li><i>[!UICONTROL Percentage(%)]</i>：以百分比表示更改。 比较条件值显示%后缀。</li></ul>所选格式适用于使用警报中日期比较的所有量度。 它不会影响其他条件。 更改格式不会转换您输入的值；请根据需要查看和调整比较条件值。 |
+| [!UICONTROL Data Window] | [!UICONTROL Select date range] | 评估警报条件的滚动日期范围。 将在日期范围内对指标进行汇总评估。 Select一个从&#x200B;*[!UICONTROL Yesterday]*&#x200B;到&#x200B;*[!UICONTROL Last 180 Days]*&#x200B;的预设，或选择&#x200B;*[!UICONTROL Custom]*&#x200B;以指定[!UICONTROL Window length]和[!UICONTROL Starting from]偏移。 自定义窗口是相对的时间间隔，而不是固定的日历日期，并在警报运行时向前移动。<br><br>对于使用[!UICONTROL increases by]或[!UICONTROL decreases by]的条件，Search、Social和Commerce会自动选择紧接在前的相同长度的比较时段。 例如，它将[!UICONTROL Last 7 Days]与[!UICONTROL Previous 7 Days]进行比较。 一个七天的定制窗口会与紧接该窗口之前的七天进行比较。 |
+| [!UICONTROL Data Window] | [!UICONTROL Window length] | （选择[!UICONTROL Custom]时）滚动间隔中的天数。 输入至少1的整数。 初始值为7天。 |
+| [!UICONTROL Data Window] | [!UICONTROL Starting from] | （选择[!UICONTROL Custom]时）用于定位滚动间隔的偏移（以天为单位）。 输入至少1的整数。 初始值为1天。 查看自定义窗口字段下方显示的计算间隔。 编辑警报模板时会恢复保存的值。 |
+| [!UICONTROL Notify me] | [!UICONTROL Trigger frequency] | 警报检查指定条件的频率，并在满足所有条件时发送电子邮件通知。 Select [!UICONTROL Daily]、[!UICONTROL Weekly]或[!UICONTROL Every month]，然后选择适用的日期和时间。 **注意：**&#x200B;此值不会影响评估期。 |
+| [!UICONTROL Notify me] | [!UICONTROL Email Recipients] | （仅警报模板的创建者可编辑；其他每个人仅可编辑）触发警报时要向其发送通知的已注册Search、Social和Commerce用户。 默认情况下，会选择用户帐户的名称。 （可选）添加或删除有权访问广告商数据的用户。<br><br>当警报包含最多1000条记录时，会将CSV版本的警报附加到电子邮件中。 |
+
+<!-- Confirm the intended Starting from offset before adding a dated example. The current UI derives the window start by adding Window length and Starting from, rather than treating Starting from as the window's ending date. -->
 
 <!--
 
