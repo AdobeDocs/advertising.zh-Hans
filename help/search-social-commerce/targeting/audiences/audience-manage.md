@@ -212,7 +212,7 @@ ht-degree: 0%
 
    1. 请咨询[!DNL Adobe]管理员或客户经理以启用广告商的客户匹配受众。
 
-   1. 实施[Adobe Experience Platform Identity服务](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"}版本2.0或更高版本。
+   1. 实施[Adobe Experience Platform Identity服务](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=zh-Hans){target="_blank"}版本2.0或更高版本。
 
    1. 在广告商的网页上尽可能高地部署以下标记，应从中跟踪受众：
 
