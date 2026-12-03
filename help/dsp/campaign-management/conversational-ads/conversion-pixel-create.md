@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '193'
+source-wordcount: '195'
 ht-degree: 0%
 ---
 # 为[!DNL ChatGPT Ads]创建跟踪像素
@@ -51,5 +51,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* DSP中的[关于 [!DNL ChatGPT Ads] &#x200B;](about.md)
 >* [创建转化事件](conversion-event-create.md)
 >* [管理对话式广告营销活动](campaign-manage.md)

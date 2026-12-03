@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1539'
+source-wordcount: '1660'
 ht-degree: 0%
 ---
 # 管理[!DNL ChatGPT Ads]对话式广告营销活动、广告组和广告
@@ -120,6 +120,14 @@ ht-degree: 0%
 * 具有[!UICONTROL Conversions]目标的营销活动需要一个要优化的事件。 创建营销活动后，便无法更改事件。
 
 * 目标为[!UICONTROL Reach]或[!UICONTROL Clicks]的营销活动可以选择跟踪多个事件。 您可以稍后更改所选的事件。
+
+**[!UICONTROL Enable Tracking]：**&#x200B;是否为该营销活动启用基于登陆页面后缀的跟踪。 默认情况下，新营销活动使用[帐户的跟踪设置](account-manage.md#account-settings)。 您可以更改单个营销活动的跟踪设置。
+
+启用跟踪后，DSP会管理其发送到[!DNL OpenAI]的登陆页面后缀中的`ef_id`跟踪参数。 对于具有Adobe Analytics集成的帐户，DSP还管理AMO ID (`s_kwcid`)参数。 对于Adobe Analytics测量，您可以确认在[帐户设置](account-manage.md#account-settings)中将[!DNL ChatGPT Ads]帐户数据发送到的[!DNL Analytics]报表包。
+
+[!UICONTROL Enable Tracking]设置与[!DNL OpenAI]跟踪像素和转化事件不同。
+
+**[!UICONTROL Landing page suffix]：**（可选）要附加到登陆页面URL的其他参数，如`utm_source=chatgpt&utm_medium=cpc`。 输入参数为`key=value`对，以`&`分隔，不带前导`?`或`&`，不带空格。
 
 **[!UICONTROL Locations]：**（可选）要定位的一个或多个国家/地区、州或城市。 要将目标定位到除任何排除项之外的所有受支持位置，请将此设置留空。 要查找位置，请在名称中输入至少两个字符，然后在搜索结果中选择该位置。
 
@@ -285,6 +293,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* DSP中的[关于 [!DNL ChatGPT Ads] &#x200B;](about.md)
 >* [管理对话式广告帐户](account-manage.md)
 >* [创建转化事件](conversion-event-create.md)
 >* [管理自定义受众](audience-manage.md)

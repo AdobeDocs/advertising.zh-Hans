@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP 指南
 user-guide-description: 了解使用 Advertising DSP 管理、优化和汇报展示广告策略所需的主要功能、任务、设置和其他资源。
 breadcrumb-title: DSP 指南
 index: true
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '1135'
+source-wordcount: '1137'
 ht-degree: 3%
 ---
 
@@ -110,6 +110,7 @@ ht-degree: 3%
   + [有关营销活动管理的常见问题解答](/help/dsp/campaign-management/faq-campaign-management.md)
   + [关于通用视频的常见问题解答](/help/dsp/campaign-management/faq-universal-video.md)
 + 对话式广告(Beta) {#conversational-ads}
+  + [关于DSP中的 [!DNL ChatGPT Ads] &#x200B;](/help/dsp/campaign-management/conversational-ads/about.md)
   + [管理 [!DNL ChatGPT] 对话式广告帐户](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [管理 [!DNL ChatGPT] 对话式广告促销活动、广告组和广告](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
   + [为 [!DNL ChatGPT Ads]创建跟踪像素](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)

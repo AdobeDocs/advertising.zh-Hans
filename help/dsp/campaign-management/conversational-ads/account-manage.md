@@ -1,6 +1,6 @@
 ---
 title: 管理[!DNL ChatGPT Ads]对话广告帐户
-description: 了解如何为[!DNL ChatGPT Ads]聊天卡广告创建和管理帐户，这是一项Beta版功能，可在AI助理对话中放置广告。
+description: 了解如何在DSP中创建和管理ChatGPT广告对话广告帐户以及配置帐户设置。
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
     internal-label: Advertising
@@ -10,36 +10,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1062'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # 管理[!DNL ChatGPT Ads]对话广告帐户
 
 *Beta功能*
 
-通过Adobe DSP与[!DNL OpenAI Ads]的集成，您可以运行[!DNL ChatGPT Ads]聊天卡广告，这些广告显示在[!DNL ChatGPT]对话中。 对于此功能，DSP会创建一个对话式广告帐户，并代表贵组织购买媒体。 您将无法从ads.openai.com访问广告帐户。 使用此功能测试AI媒体，而不与[!DNL ChatGPT Ads]建立直接关系。
-
-您将独立于结构不同的常规DSP促销活动管理[!DNL ChatGPT Ads]对话广告帐户，包括其促销活动、广告组和广告。 您还将与您的DSP促销活动分开[查看 [!DNL ChatGPT Ads] 促销活动、广告组和广告](campaign-manage.md#campaign-views-about)的效果数据。
-
-在[!UICONTROL Conversational Ads]内，您还可以[创建跟踪像素](conversion-pixel-create.md)和[转化事件](conversion-event-create.md)、[管理自定义受众](audience-manage.md)和[查看帐户的更改历史记录](change-history-view.md)。
-
-## 资格
-
-以下内容确定此功能是否适用：
-
-* **现有[!DNL Search, Social, & Commerce]客户：**&#x200B;如果您的广告商已使用[!DNL Search, Social, & Commerce]，则[在Search、Social和Commerce](/help/search-social-commerce/manage/campaigns/campaign-manage.md)中而不是在DSP中创建和管理其 [!DNL ChatGPT Ads] 促销活动。
-
-* **受限制的行业：**&#x200B;所有类别的广告商都可以创建对话式广告帐户。 受限制的类别（如金融服务和医疗保健）需要额外的[!DNL OpenAI]审核，并逐个审批。 帐户创建不能保证广告投放。
-
-如果所选广告商不合格，则[!UICONTROL Accounts]和[!UICONTROL Campaigns]选项卡将指明原因。 您仍然可以使用广告商选择器切换到其他广告商。
-
-要使用该功能，请联系您的Adobe客户团队以开始载入流程。
-
-## 计费
-
-当月末使用其他发票时，使用您DSP帐户的计费货币和计费时区向您计费[!DNL ChatGPT Ads]（无论 [!DNL ChatGPT Ads] 帐户[&#128279;](#account-settings)使用的货币和时区如何）。 有关计费问题，请联系您的Adobe客户团队。
+在DSP[&#128279;](about.md)中创建和管理[!DNL ChatGPT Ads] 对话式广告帐户。”
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts]视图 {#accounts-view}
 
@@ -119,7 +99,7 @@ ht-degree: 0%
 
 ### 编辑[!DNL ChatGPT Ads]对话式广告帐户 {#account-edit}
 
-在创建帐户后，您可以编辑帐户的帐户名、合法企业名、品牌名、网站和图标。
+在创建帐户后，您可以编辑帐户的帐户名、合法业务名称、品牌名称、网站、收藏夹和跟踪设置。
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Conversational Ads Beta]**。
 
@@ -131,7 +111,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->更改合法的商业名称、品牌名称、网站或Favicon会重新启动[!DNL OpenAI]对帐户的审核。 在重新批准帐户之前，该帐户将不再提供广告。
+>更改合法的商业名称、品牌名称、网站或Favicon会重新启动[!DNL OpenAI]对帐户的审核。 在重新批准帐户之前，该帐户将不再提供广告。 仅更改跟踪设置不会重新启动帐户审查。
 
 ### 刷新帐户列表 {#account-refresh}
 
@@ -169,12 +149,17 @@ ht-degree: 0%
 
 要上传图标，请单击&#x200B;**[!UICONTROL Upload favicon]** （新帐户）或&#x200B;**[!UICONTROL Replace favicon]** （现有帐户），然后在您的设备或网络上查找并选择文件。
 
-**[!UICONTROL Enable Tracking]：**&#x200B;是否为新营销活动默认启用跟踪。 默认情况下，该设置处于关闭状态。 新营销活动均以此设置开头。
+**[!UICONTROL Enable Tracking]：**&#x200B;设置新营销活动的默认跟踪设置。 启用跟踪功能，可使用基于登陆页面后缀的跟踪功能捕获和衡量促销活动效果。 默认情况下，新帐户的跟踪处于禁用状态。 对于Adobe Analytics测量，首先[确认广告商的集成](about.md#analytics-tracking)；然后，启用帐户的跟踪，并选择一个或多个[!DNL Analytics]报表包用于跟踪和报告。
+
+无论帐户设置如何，您都可以在[营销活动设置](campaign-manage.md#campaign-settings)中启用或禁用单个营销活动的跟踪。
 
 基于像素的转化测量需要一个单独的[跟踪像素](conversion-pixel-create.md)和[转化事件](conversion-event-create.md)。
+
+**[!UICONTROL Adobe Analytics Report Suite]：**&#x200B;广告商的一个或多个可用[!DNL Analytics]报表包用于接收此[!DNL ChatGPT Ads]帐户的跟踪和报告数据。 此特定于帐户的选择不同于广告商的[!DNL Analytics]集成设置。
 
 **[!UICONTROL I agree to these terms and conditions.]：** （仅限新帐户）用于指示您同意法律条款的复选框。 Select用于创建帐户的复选框。
 
 >[!MORELIKETHIS]
 >
+>* DSP中的[关于 [!DNL ChatGPT Ads] &#x200B;](about.md)
 >* [管理对话式广告营销活动](campaign-manage.md)
