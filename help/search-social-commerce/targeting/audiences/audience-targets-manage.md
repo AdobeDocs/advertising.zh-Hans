@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '787'
 ht-degree: 0%
 ---
 # 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的受众目标
@@ -41,15 +41,11 @@ ht-degree: 0%
 
 [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets]视图在筛选视图中列出了选定广告商的受众目标。
 
-查看数据需要[!UICONTROL View Audiences]权限。 编辑、更改目标的状态以及删除目标需要[!UICONTROL Edit Audience Targets]权限。
+查看数据需要[!UICONTROL View Audiences]权限。 创建、编辑、更改目标的状态以及删除目标需要[!UICONTROL Edit Audience Targets]权限。
 
 ### 可用操作
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [配置受众目标](#audience-targets-create)
 
 * [编辑受众目标竞价调整和状态](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [将选定行中的所有数据复制到剪贴板](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## 配置受众目标 {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+创建目标需要[!UICONTROL Edit Audience Targets]权限。
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Targets]**&#x200B;选项卡。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. 单击&#x200B;**[!UICONTROL Create Target]**。
 
-1. Click **[!UICONTROL Create Target]**.
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，选择广告网络和帐户。
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. 从帐户中Select一个或多个受众。 您可以搜索列表。
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads]客户匹配受众仅适用于搜索和购物营销活动。
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Select至少要定位一个营销活动或广告组：
 
-1. Select the campaigns or ad groups to target:
+   * 要选择营销策划，请在&#x200B;**[!UICONTROL Campaigns]**&#x200B;列中单击其旁边的选择圆圈。
 
-   * Select each applicable campaign or ad group for inclusion.
+   * 要选择单个广告组，请单击营销策划旁边的箭头以显示&#x200B;**[!UICONTROL Adgroups]**&#x200B;列，然后单击每个适用广告组旁边的选择圆圈。
 
-   * To view a campaign's ad groups, expand the campaign.
+   * 要查找特定的促销活动或广告组，请单击适用列标题中的过滤器图标，然后输入搜索文本。
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   您的选择显示在&#x200B;**[!UICONTROL Selection]**&#x200B;区域的&#x200B;**[!UICONTROL Included]**&#x200B;下。 您可以单独选择营销活动及其广告组。
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. 单击&#x200B;**[!UICONTROL Review and Save]**。
 
-1. Click **[!UICONTROL Review and Save]**.
+1. 查看选择。 要进行更改，请单击适用部分中的&#x200B;**[!UICONTROL Edit]**。
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. 单击&#x200B;**[!UICONTROL Create]**。
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+要在创建目标后选择设置竞价调整，请[编辑目标](#audience-targets-edit)。
 
 ## 编辑受众目标竞价调整和状态 {#audience-targets-edit}
 
 您可以一次编辑一个或多个受众目标。 您的更改将应用于所有选定的目标。
+
+您还可以直接在数据表中编辑单个目标的竞价调整，方法是单击&#x200B;**[!UICONTROL Bid Adjustment]**&#x200B;列中的该目标的值。
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Edit]**。
 
-1. 编辑&#x200B;**[!UICONTROL Bid Modifier]**&#x200B;或&#x200B;**[!UICONTROL Status]**，或同时编辑两者。 查看[编辑设置](#audience-targets-edit-settings)。
+1. 编辑[受众目标设置](#audience-targets-edit-settings)。
 
    字段保持不变，以保留现有值。
 
-1. （可选）展开&#x200B;**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;并输入&#x200B;**[!UICONTROL Project Name]**&#x200B;和&#x200B;**[!UICONTROL Description]**。
-
 1. 单击&#x200B;**[!UICONTROL Save]**。
-
-您还可以直接在数据表中编辑单个目标的竞价调整，方法是单击&#x200B;**[!UICONTROL Bid Adjustment]**&#x200B;列中的该目标的值。
 
 ## 更改受众目标的状态或删除受众目标 {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Copy]**。
 
-## 受众目标编辑设置 {#audience-targets-edit-settings}
+## 受众目标设置 {#audience-targets-edit-settings}
+
+*现有受众目标*
 
 **[!UICONTROL Bid Modifier]：**&#x200B;如何更改受众竞价调整：
 
@@ -162,6 +154,12 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 对于设置的值，0%不调整竞价。 其他支持的值介于–90%到900%之间。 例如，如果关键词级别的竞价为1 USD，而受众竞价调整为50%，则该受众的竞价将增加到1.50 USD。
 
 **[!UICONTROL Status]：** Select **[!UICONTROL Active]**&#x200B;启用竞价，或&#x200B;**[!UICONTROL Paused]**&#x200B;禁用目标的竞价。
+
+编辑单个目标时，其当前状态为选中。 编辑多个目标时，该字段最初显示&#x200B;**[!UICONTROL No change]**。
+
+**[!UICONTROL Project Name]：**&#x200B;编辑作业的可选名称，在&#x200B;**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;中可用。 系统会自动生成一个名称，您可以更改该名称。
+
+**[!UICONTROL Description]：**&#x200B;编辑作业的可选说明，可在&#x200B;**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;中找到。
 
 >[!MORELIKETHIS]
 >

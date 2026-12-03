@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: 939c2d3f0d6f9230313d7f68423a05bb39512c08
 workflow-type: tm+mt
-source-wordcount: '928'
+source-wordcount: '2151'
 ht-degree: 0%
 ---
 # 管理受众
@@ -52,25 +52,21 @@ ht-degree: 0%
 
 * **[!UICONTROL View Audiences]：**&#x200B;查看受众数据。
 
-* **[!UICONTROL Edit Audience Library]：**&#x200B;创建受众、选择行并删除支持的受众。
+* **[!UICONTROL Edit Audience Library]：**&#x200B;创建和编辑支持的受众，选择行，并删除支持的受众。
 
 ### 可用操作
 
 * [从客户列表创建 [!DNL ChatGPT Ads] 自定义受众](#audience-chatgpt-create)
 
-<!--
-Restricted to internal beta users:
+* [从客户数据列表创建客户匹配受众](#audience-customer-list-create)
 
-* [Create a customer match audience from a customer data list](#audience-customer-list-create)
+* [从 [!DNL Adobe] 受众创建 [!DNL Google Ads] 受众](#audience-adobe-create)
 
-* [Create a Google Ads audience from Adobe audiences](#audience-adobe-create)
+* [创建Microsoft Advertising动态再营销受众](#audience-dynamic-create)
 
-* [Create a Microsoft Advertising dynamic remarketing audience](#audience-dynamic-create)
+* [使用客户数据列表更新客户匹配受众](#audience-customer-list-edit)
 
-* [Update a customer match audience using a customer data list](#audience-customer-list-edit)
-
-* [Edit a dynamic remarketing audience](#audience-dynamic-edit)
--->
+* [编辑动态二次营销受众](#audience-dynamic-edit)
 
 * [删除动态二次营销受众](#audience-delete)
 
@@ -152,181 +148,185 @@ Restricted to internal beta users:
 
 处理后，在[营销活动设置](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)的&#x200B;**[!UICONTROL Include audience]**&#x200B;或&#x200B;**[!UICONTROL Exclude audience]**&#x200B;中选择受众。 受众必须属于与营销活动相同的帐户，并符合包含或排除的资格要求。
 
-<!--
-Restricted to internal beta users: audience creation and library editing.
+## 从客户数据列表创建客户匹配受众 {#audience-customer-list-create}
 
-## Create a customer match audience from a customer data list {#audience-customer-list-create}
+符合客户资格的&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帐户仅匹配*
 
-*[!DNL Google Ads] and [!DNL Microsoft Advertising] accounts that are eligible for customer match only*
+对于[!DNL Microsoft Advertising]，该文件可以包含电子邮件地址。 对于[!DNL Google Ads]，该文件可包括电子邮件地址、邮寄地址、电话号码、用户ID或移动设备ID。
 
-For [!DNL Microsoft Advertising], the file can include email addresses. For [!DNL Google Ads], the file can include email addresses, mailing addresses, telephone numbers, user IDs, or mobile device IDs.
+1. 以所需格式准备一个大小不超过10 MB的客户数据的CSV文件。
 
-Creating and editing library audiences requires the [!UICONTROL Edit Audience Library] permission in addition to internal beta access.
+   名字、姓氏、电子邮件地址和电话号码必须使用SHA-256进行哈希处理。 对于所选的标识符类型，请遵循广告网络的格式要求。 请参阅[Google广告格式准则](https://support.google.com/google-ads/answer/7476159)或有关准备客户匹配列表的[Microsoft Advertising说明](https://help.ads.microsoft.com/#apex/ads/en/56921)。
 
-1. Prepare a CSV file with the customer data in the required format.
+1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Library]**&#x200B;选项卡。
 
-   First and last names, email addresses, and telephone numbers must be hashed using SHA-256. Follow the network's formatting requirements for the selected identifier type. See the [Google Ads formatting guidelines](https://support.google.com/google-ads/answer/7476159) or the [Microsoft Advertising instructions for preparing customer match lists](https://help.ads.microsoft.com/#apex/ads/en/56921).
+1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单访问Select **[!UICONTROL All Other Network]**。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 单击&#x200B;**[!UICONTROL Create Audience]**。
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，选择广告网络和帐户。
 
-1. Click **[!UICONTROL Create Audience]**.
+1. 在&#x200B;**[!UICONTROL Data Source]**&#x200B;中，选择客户列表选项。
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
-
-1. In **[!UICONTROL Data Source]**, select the customer-list option.
-
-1. Enter the **[!UICONTROL Audience Name]** and select the **[!UICONTROL Data Upload Type]**:
+1. 输入&#x200B;**[!UICONTROL Audience Name]**&#x200B;并选择&#x200B;**[!UICONTROL Data Upload Type]**：
 
    * ([!DNL Microsoft Advertising]) **[!UICONTROL Emails]**.
 
-   * ([!DNL Google Ads]) **[!UICONTROL Emails, Phones, and/or Mailing Addresses]**, **[!UICONTROL User IDs]**, or **[!UICONTROL Mobile Device IDs]**.
+   * ([!DNL Google Ads]) **[!UICONTROL Emails, Phones, and/or Mailing Addresses]**、**[!UICONTROL User IDs]**&#x200B;或&#x200B;**[!UICONTROL Mobile Device IDs]**。
 
-     User ID lists are available only to eligible [!DNL Google Ads] advertisers in the U.S. who are opted in for user ID segments.
+     仅当[!DNL Google Ads]帐户符合条件并选择加入用户ID段时，才使用用户ID列表。
 
-1. (Mobile device ID lists only) Select the **[!UICONTROL OS Type]** and enter the **[!UICONTROL App ID]**.
+1. （仅移动设备ID列表）Select **[!UICONTROL OS Type]**&#x200B;并输入&#x200B;**[!UICONTROL App ID]**。
 
-   For an Android app, use its package name in [!DNL Google Play], such as `com.example.game` from `https://play.google.com/store/apps/details?id=com.example.game`. For an iOS app, use its application ID from the [!DNL App Store], such as `id284882215`. Your development team can provide the ID.
+   对于Android应用，在[!DNL Google Play]中使用其包名称，例如`https://play.google.com/store/apps/details?id=com.example.game`中的`com.example.game`。 对于iOS应用程序，使用[!DNL App Store]中的应用程序ID，如`id284882215`。 您的开发团队可以提供ID。
 
-1. In **[!UICONTROL Select File]**, select the CSV file from your device or network.
+1. 在&#x200B;**[!UICONTROL Select File]**&#x200B;中，从设备或网络中选择CSV文件。
 
-1. Select the check box to indicate that you agree with the [!DNL Adobe] and ad network privacy policies.
+1. Select此复选框表示您同意[!DNL Adobe]和广告网络隐私政策。
 
-1. ([!DNL Google Ads]; optional) If you do business in the European Economic Area (EEA) or United Kingdom (UK) and have collected all required user consents, select the consent check box to send the consent status as **[!UICONTROL GRANTED]** for advertising and ad personalization.
+1. （[!DNL Google Ads]；可选）如果您在欧洲经济区(EEA)或英国(UK)开展业务并已收集到所有必需的用户同意，请选中“同意”复选框，以将同意状态发送为&#x200B;**[!UICONTROL GRANTED]**，以用于广告和广告个性化。
 
-   If you leave the check box unselected, the consent status is sent as **[!UICONTROL UNSPECIFIED]**. [!DNL Google Ads] ignores data for EEA and UK users with an unspecified consent status, which can cause data discrepancies and performance issues.
+   如果不选中该复选框，则同意状态将作为&#x200B;**[!UICONTROL UNSPECIFIED]**&#x200B;发送。 [!DNL Google Ads]会忽略同意状态未指定的EEA和英国用户的数据，这可能会导致数据不一致和性能问题。
 
-1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
+1. 单击&#x200B;**[!UICONTROL Upload File]**&#x200B;并等待上传完成。
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
+1. 配置任何剩余的受众设置，包括&#x200B;**[!UICONTROL Membership Days]**&#x200B;可用设置。
 
-   Membership days specify how long a user's cookie stays in the audience. Use the length of time for which you expect the ad to remain relevant. Customer lists don't expire unless you enter a value.
+   成员资格天数指定用户<!-- cookies -->在受众中停留的时间。 对于选定的帐户和受众类型，请遵循表单中显示的限制。
 
-1. Click **[!UICONTROL Review and Save]**.
+1. 单击&#x200B;**[!UICONTROL Review and Save]**。
 
-1. Review the settings. To change a setting, click **[!UICONTROL Edit]** in the applicable section.
+1. 查看设置。 要更改设置，请单击适用部分中的&#x200B;**[!UICONTROL Edit]**。
 
-1. Click **[!UICONTROL Create]**.
+1. 单击&#x200B;**[!UICONTROL Create]**。
 
-The ad network may take up to 24 hours to process the file. See the [Google Ads documentation on customer match and its limitations](https://support.google.com/displayvideo/answer/9539301).
+广告网络可能需要长达24小时来处理文件。 请参阅[Google广告文档，了解客户匹配及其限制](https://support.google.com/displayvideo/answer/9539301)。
 
-## Create Google Ads customer match audiences from Adobe audiences {#audience-adobe-create}
+## 从[!DNL Adobe]受众中创建[!DNL Google Ads]个客户匹配受众 {#audience-adobe-create}
 
-*Advertisers with an Adobe Advertising-Adobe Audience Manager or Adobe Advertising-Adobe Analytics integration only*
+*仅集成Adobe Advertising-Adobe Audience Manager或Adobe Advertising-Adobe Analytics的广告商*
 
-Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. Each new audience has the same name as the original [!DNL Adobe] audience.
+为每个选定的[!DNL Adobe]区段创建单独的[!DNL Google Ads]受众。 每个新受众与原始[!DNL Adobe]受众具有相同的名称。 无法在库中编辑这些受众。
 
-1. Complete the prerequisites:
+1. 完成以下先决条件：
 
-   1. Ask an [!DNL Adobe] administrator or account manager to enable customer match audiences for the advertiser.
+   1. 请咨询[!DNL Adobe]管理员或客户经理以启用广告商的客户匹配受众。
 
-   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=zh-Hans){target="_blank"} version 2.0 or higher.
+   1. 实施[Adobe Experience Platform Identity服务](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=zh-Hans){target="_blank"}版本2.0或更高版本。
 
-   1. Deploy the following tag as high as possible on the advertiser's webpages from which the audience should be tracked:
+   1. 在广告商的网页上尽可能高地部署以下标记，应从中跟踪受众：
 
       `<script src="//pixel.everesttech.net/rlsa/<Advertising_Cloud_UserID>" type="text/javascript"> </script>`
 
-      Replace `Advertising_Cloud_UserID` with the advertiser's unique numeric user ID.
+      将`Advertising_Cloud_UserID`替换为广告商的唯一数字用户ID。
 
-   1. Have an authorized user [configure synchronization with the advertiser's organization account in Adobe CX Enterprise](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md).
+   1. 让授权用户[在Adobe CX Enterprise](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)中配置与广告商组织帐户的同步。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Library]**&#x200B;选项卡。
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu, and then click **[!UICONTROL Create Audience]**.
+1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单中Select **[!UICONTROL All Other Network]**，然后单击&#x200B;**[!UICONTROL Create Audience]**。
 
-1. In **[!UICONTROL Basic Settings]**, select [!DNL Google Ads] and the account.
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，选择[!DNL Google Ads]和帐户。
 
-1. In **[!UICONTROL Data Source]**, select the Adobe audience option.
+1. 在&#x200B;**[!UICONTROL Data Source]**&#x200B;中，选择[!DNL Adobe]受众选项。
 
-1. In **[!UICONTROL Adobe Audience]**, select one or more available segments. You can search the list.
+   如果表单提示您联系Adobe客户经理，则不会为广告商启用该功能。 启用之前无法继续。
 
-   Segments already used for another [!DNL Google Ads] audience aren't available. If you select multiple segments, a separate audience is created for each segment.
+1. 在&#x200B;**[!UICONTROL Adobe Audience]**&#x200B;中，选择一个或多个可用区段。 您可以搜索列表。
 
-1. Select the available customer list user ID option in **[!UICONTROL Audience Type]**.
+1. 在&#x200B;**[!UICONTROL Audience Type]**&#x200B;中Select可用的客户列表用户ID选项。
 
-1. Select the check box to indicate that you agree with the [!DNL Adobe] and ad network privacy policies.
+1. Select此复选框表示您同意[!DNL Adobe]和广告网络隐私政策。
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
+1. 配置任何剩余的受众设置，包括&#x200B;**[!UICONTROL Membership Days]**&#x200B;可用设置。
 
-   Remarketing lists have a maximum duration of 540 days. Customer lists don't have a maximum duration; enter 10000 to indicate that the cookie never expires.
+   对于选定的帐户和受众类型，请遵循表单中显示的限制。
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
+1. 单击&#x200B;**[!UICONTROL Review and Save]**，查看设置，然后单击&#x200B;**[!UICONTROL Create]**。
 
-Search, Social, & Commerce automatically pushes a [!DNL Google] tracking URL back to each source segment so that [!DNL Google] can track the audience. [!DNL Google] may take up to 24 hours to process the audience.
+Search、Social和Commerce会自动将[!DNL Google]跟踪URL推送回每个源区段，以便[!DNL Google]可以跟踪受众。 [!DNL Google]可能需要24小时来处理受众。
 
 >[!TIP]
 >
->For real-time segmentation, use Audience Manager-created audiences. [!DNL Analytics] segments synced to Adobe CX Enterprise may have smaller populations because they're synced daily. Users who qualify for a segment may not be included until the next day.
+>对于实时分段，请使用Audience Manager创建的受众。 同步到Adobe CX Enterprise的[!DNL Analytics]区段可能具有较小的人口，因为它们每天都进行同步。 符合区段资格的用户可能直到第二天才会包括在内。
 
-## Create a Microsoft Advertising dynamic remarketing audience {#audience-dynamic-create}
+## 创建Microsoft Advertising动态再营销受众 {#audience-dynamic-create}
 
-You can create multiple dynamic remarketing audiences using the same tracking tag.
+您可以使用同一跟踪标记创建多个动态再营销受众。
 
-1. Implement the [Microsoft Advertising universal event tracking (UET) tag with the required product ID and page type parameters](https://help.ads.microsoft.com/#apex/ads/en/56910/1/#exp85) on the relevant webpages. Identify the tag's name.
+1. 在相关网页上使用所需的产品ID和页面类型参数[&#128279;](https://help.ads.microsoft.com/#apex/ads/en/56910/1/网站#exp85)实施Microsoft Advertising通用事件跟踪(UET)标记。 识别标记的名称。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Library]**&#x200B;选项卡。
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu, and then click **[!UICONTROL Create Audience]**.
+1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单中Select **[!UICONTROL All Other Network]**，然后单击&#x200B;**[!UICONTROL Create Audience]**。
 
-1. In **[!UICONTROL Basic Settings]**, select [!DNL Microsoft Advertising] and the account.
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，选择[!DNL Microsoft Advertising]和帐户。
 
-1. In **[!UICONTROL Data Source]**, select the dynamic remarketing list option.
+1. 在&#x200B;**[!UICONTROL Data Source]**&#x200B;中，选择动态再营销列表选项。
 
-1. Enter the **[!UICONTROL Audience Name]**.
+1. 输入&#x200B;**[!UICONTROL Audience Name]**。
 
-1. In **[!UICONTROL Tag Name]**, select the UET tag on the webpages whose users comprise the audience.
+1. 在&#x200B;**[!UICONTROL Tag Name]**&#x200B;中，在其用户构成受众的网页上选择UET标记。
 
-1. In **[!UICONTROL Whom to add to your audience]**, select **[!UICONTROL General Visitors]**, **[!UICONTROL Product Searchers]**, **[!UICONTROL Product Viewers]**, **[!UICONTROL Past Buyers]**, or **[!UICONTROL Shopping Cart Abandoners]**.
+1. 在&#x200B;**[!UICONTROL Whom to add to your audience]**&#x200B;中，选择&#x200B;**[!UICONTROL General Visitors]**、**[!UICONTROL Product Searchers]**、**[!UICONTROL Product Viewers]**、**[!UICONTROL Past Buyers]**&#x200B;或&#x200B;**[!UICONTROL Shopping Cart Abandoners]**。
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available. For dynamic remarketing audiences, membership can range from 1-180 days.
+1. 配置任何剩余的受众设置，包括&#x200B;**[!UICONTROL Membership Days]**&#x200B;可用设置。 请遵循表单中显示的限制。
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
+1. 单击&#x200B;**[!UICONTROL Review and Save]**，查看设置，然后单击&#x200B;**[!UICONTROL Create]**。
 
-Dynamic remarketing audiences are eligible for targeting once they include at least 300 users.
+一旦动态二次营销受众包含至少300个用户，则符合定位条件。
 
-## Update a customer match audience using a customer data list {#audience-customer-list-edit}
+## 使用客户数据列表更新客户匹配受众 {#audience-customer-list-edit}
 
-You can update customer match audiences created from data files, but not [!DNL Google Ads] audiences created from [!DNL Adobe] audiences. You can add or delete members, or replace all existing members. You can't edit multiple library audiences at once.
+仅&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帐户*
 
-1. Prepare a CSV file in the required format, using the same data type as the original list. For mobile device IDs, use the same app and operating system.
+您可以更新从数据文件创建的客户匹配受众，但不能更新从[!DNL Adobe]受众创建的[!DNL Google Ads]受众。 您可以添加或删除成员，或者替换所有现有成员。 您无法一次编辑多个库受众或更改&#x200B;**[!UICONTROL Audience Name]**、**[!UICONTROL Data Source]**&#x200B;或&#x200B;**[!UICONTROL Data Upload Type]**。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 使用与原始列表相同的数据类型，以所需格式准备最多10 MB的CSV文件。
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+   名字、姓氏、电子邮件地址和电话号码必须使用SHA-256进行哈希处理。 对于所选的标识符类型，请遵循广告网络的格式要求。 请参阅[Google广告格式准则](https://support.google.com/google-ads/answer/7476159)或有关准备客户匹配列表的[Microsoft Advertising说明](https://help.ads.microsoft.com/#apex/ads/en/56921)。
 
-1. Select the check box next to one audience, and then click **[!UICONTROL Edit]** in the bulk actions toolbar.
+1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Library]**&#x200B;选项卡。
 
-1. In **[!UICONTROL Select Action]**, select:
+1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单访问Select **[!UICONTROL All Other Network]**。
 
-   * **[!UICONTROL Add]:** Add members from the uploaded file who aren't already in the audience.
+1. Select一个受众旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Edit]**。
 
-   * **[!UICONTROL Delete]:** Remove members in the uploaded file from the audience.
+1. （仅限移动设备ID列表）使用与原始列表相同的应用程序和操作系统，Select **[!UICONTROL OS Type]**&#x200B;并再次输入&#x200B;**[!UICONTROL App ID]**。
 
-   * **[!UICONTROL Replace]:** Replace all existing audience members with the uploaded data.
+1. 在&#x200B;**[!UICONTROL Select Action]**&#x200B;中，选择：
 
-1. In **[!UICONTROL Select File]**, select the CSV file, accept the privacy policies, and configure the applicable consent setting.
+   * **[!UICONTROL Add]：**&#x200B;添加上传文件中不在此受众中的成员。
 
-1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
+   * **[!UICONTROL Delete]：**&#x200B;从受众中删除上传文件中的成员。
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
+   * **[!UICONTROL Replace]：**&#x200B;将所有现有受众成员替换为上载的数据。
 
-The ad network may take a while to process audience updates.
+1. 在&#x200B;**[!UICONTROL Select File]**&#x200B;中，选择CSV文件，接受隐私政策，并配置适用的同意设置。
 
-## Edit a dynamic remarketing audience {#audience-dynamic-edit}
+   每次更新受众时，都需要上传新的文件并接受隐私政策。
 
-You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's name, UET tag, and visitor type. You can't change its membership duration or edit multiple library audiences at once.
+1. 单击&#x200B;**[!UICONTROL Upload File]**&#x200B;并等待上传完成。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. 单击&#x200B;**[!UICONTROL Review and Save]**，查看设置，然后单击&#x200B;**[!UICONTROL Update]**。
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+广告网络可能需要一段时间来处理受众更新。
 
-1. Select the check box next to one dynamic remarketing audience, and then click **[!UICONTROL Edit]** in the bulk actions toolbar.
+## 编辑动态二次营销受众 {#audience-dynamic-edit}
 
-1. Edit the **[!UICONTROL Audience Name]**, **[!UICONTROL Tag Name]**, or **[!UICONTROL Whom to add to your audience]**.
+您可以更改[!DNL Microsoft Advertising]动态再营销受众的名称、UET标记和访客类型。 您无法一次编辑多个库受众。
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
--->
+1. 在主菜单中，单击&#x200B;**[!UICONTROL Targeting]>[!UICONTROL Audiences]**，然后单击&#x200B;**[!UICONTROL Library]**&#x200B;选项卡。
+
+1. 从&#x200B;**[!UICONTROL Network]**&#x200B;菜单访问Select **[!UICONTROL All Other Network]**。
+
+1. Select一个动态再营销受众旁边的复选框，然后单击批量操作工具栏中的&#x200B;**[!UICONTROL Edit]**。
+
+1. 编辑&#x200B;**[!UICONTROL Audience Name]**、**[!UICONTROL Tag Name]**&#x200B;或&#x200B;**[!UICONTROL Whom to add to your audience]**。
+
+1. 配置表单中可编辑的任何其他设置。
+
+1. 单击&#x200B;**[!UICONTROL Review and Save]**，查看设置，然后单击&#x200B;**[!UICONTROL Update]**。
 
 ## 删除动态二次营销受众 {#audience-delete}
 
