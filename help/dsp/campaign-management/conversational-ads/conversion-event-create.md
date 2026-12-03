@@ -39,7 +39,7 @@ ht-degree: 0%
 
    * **[!UICONTROL Data source]：** Select发送事件的像素。
 
-   * **[!UICONTROL Base event]：** Select要跟踪的操作，如&#x200B;*已创建订单*&#x200B;或已创建潜在客户&#x200B;**。 要指定自定义操作，请选择&#x200B;**[!UICONTROL Enter custom event]**，然后输入&#x200B;**[!UICONTROL Custom event name]**。 使用1-64个小写字母、数字、下划线(`_`)或连字符(`-`)。 自定义事件名称不能是内置事件名称或`custom`。
+   * **[!UICONTROL Base event]：** Select要跟踪的操作，如&#x200B;*已创建订单*&#x200B;或已创建潜在客户&#x200B;**。 要指定自定义操作，请选择&#x200B;**&#x200B;[!UICONTROL Enter custom event]&#x200B;**，然后输入&#x200B;**&#x200B;[!UICONTROL Custom event name]**。 使用1-64个小写字母、数字、下划线(`_`)或连字符(`-`)。 自定义事件名称不能是内置事件名称或`custom`。
 
    * **[!UICONTROL Attribution window]：** Select *7天*、*14天*&#x200B;或&#x200B;*30天*（默认值）。
 
@@ -47,6 +47,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* DSP中的[关于 [!DNL ChatGPT Ads] ](about.md)
+>* DSP中的[关于 [!DNL ChatGPT Ads] &#x200B;](about.md)
 >* [创建跟踪像素](conversion-pixel-create.md)
 >* [管理对话式广告营销活动](campaign-manage.md)

@@ -293,7 +293,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* DSP中的[关于 [!DNL ChatGPT Ads] ](about.md)
+>* DSP中的[关于 [!DNL ChatGPT Ads] &#x200B;](about.md)
 >* [管理对话式广告帐户](account-manage.md)
 >* [创建转化事件](conversion-event-create.md)
 >* [管理自定义受众](audience-manage.md)
