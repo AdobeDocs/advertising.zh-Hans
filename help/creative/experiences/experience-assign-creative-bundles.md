@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # 将创意捆绑包分配和取消分配给体验中的最终节点
@@ -68,7 +68,7 @@ ht-degree: 0%
 
    * （具有现有创意的节点）将光标悬停在目标节点下方的创意包框上，然后单击&#x200B;**[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**。
 
-1. 选中要分配给目标节点的每个束旁边的复选框，然后取消选中要取消分配的每个束旁边的复选框。
+1. Select要分配给目标节点的每个捆绑旁边的复选框，并取消选中要取消分配的每个捆绑旁边的复选框。
 
    仅列出体验（标准或动态）的相关捆绑类型的捆绑包。
 
@@ -86,6 +86,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [保存并分配根据推荐生成的广告](experience-performance-based-recommendations.md#save-targeted)
 >* [将目标节点添加到最终级别](experience-target-node-add-final.md)
 >* [在节点之间插入目标节点](experience-target-node-add-inner.md)
 >* [在节点之间添加同级目标节点](experience-target-node-add-sibling.md)

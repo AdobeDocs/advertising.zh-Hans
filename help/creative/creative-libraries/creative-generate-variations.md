@@ -14,14 +14,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '840'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # 生成灵活的HTML5创意内容变体
 
 使用[!UICONTROL Ad Variations Generator]创建现有灵活HTML5创意内容的新变体。 AI助手可生成和优化标题、CTA、图像、颜色等，并可在单个会话中创建新的大小变量。 将生成的变体另存为创意库中的新标准广告。
+
+此工作流从您的聊天请求生成变体。 要改为执行使用不同工作流的基于性能的广告元素推荐，请参阅[标准广告的基于性能的推荐](/help/creative/experiences/experience-performance-based-recommendations.md)*。
 
 >[!NOTE]
 >
@@ -82,7 +84,7 @@ ht-degree: 0%
 
 1. （可选）使用画布工具栏查看生成的广告：
 
-   * **[!UICONTROL Brand]：**&#x200B;选择或更改应用于会话的品牌配置文件。
+   * **[!UICONTROL Brand]：** Select或更改应用于会话的品牌配置文件。
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]：**&#x200B;调整画布缩放级别。
    * **[!UICONTROL Fit to screen]：**&#x200B;重置视图以显示所有大小。
    * **[!UICONTROL Replay animations]：**&#x200B;重播模板动画。
@@ -125,4 +127,4 @@ ht-degree: 0%
 >* [编辑标准创意](creative-edit-standard.md)
 >* [在Creative Studio中管理标准广告](/help/creative/creative-studio/creative-studio-manage-standard-ads.md)
 >* [在Advertising Creative中管理品牌配置文件](/help/creative/brands/brand-manage.md)
->* [!UICONTROL Creative Studio]&#x200B;[&#128279;](/help/creative/creative-studio/creative-studio-content-credentials.md)中的C2PA元数据
+>* [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)中的[C2PA元数据

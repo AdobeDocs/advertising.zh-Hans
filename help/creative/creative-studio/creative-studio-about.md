@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1683592f2645be8911a142b5696ad481393023c3
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '999'
+source-wordcount: '1074'
 ht-degree: 0%
 ---
 # 关于[!DNL Advertising Creative]中的[!UICONTROL Creative Studio]
@@ -27,7 +27,7 @@ ht-degree: 0%
 
 **[!UICONTROL Templates]** — 显示您的帐户可用的所有显示和视频广告模板，并按源（所有、系统模板、用户模板）、状态和广告格式进行筛选。 您可以预览、收藏、添加标签、下载和删除模板，或者直接从现有的显示广告模板启动广告生成会话。 请参阅“[在Creative Studio中管理模板](creative-studio-manage-templates.md)”。
 
-**[!UICONTROL Assets]** — 存储模板中使用的图像、视频和音频文件，这些文件可用于在广告生成会话期间附加到AI聊天消息。 您可以搜索、筛选、上传、下载和删除资源。 请参阅[在Creative Studio中管理资源](creative-studio-manage-assets.md)。
+**[!UICONTROL Assets]** — 存储模板中使用的图像、视频和音频文件，这些文件可用于在广告生成会话期间附加到AI聊天消息。 您可以搜索、筛选、上传、下载和删除资源。 请参阅“[在Creative Studio中管理资源](creative-studio-manage-assets.md)”。
 
 ## 主要功能
 
@@ -35,17 +35,19 @@ ht-degree: 0%
 
   * **使用AI从文本生成：** [从文本提示生成显示广告模板](creative-studio-manage-templates.md#template-generate-from-text)，可以选择包括品牌个人资料和图像。 查看多个结果，然后在编辑器中打开模板以自定义并保存新副本。
 
-  * **使用AI从图像生成：** [将现有的静态显示广告图像转换为可编辑的模板](creative-studio-manage-templates.md#template-generate-from-image)。 从Creative库中选择图像广告，查看生成的模板，并使用自然语言请求更改。 打开模板编辑器以进行手动更改并保存模板。
+  * **使用AI从图像生成：** [将现有的静态显示广告图像转换为可编辑的模板](creative-studio-manage-templates.md#template-generate-from-image)。 Select来自Creative库的图像广告，审查生成的模板，并使用自然语言请求更改。 打开模板编辑器以进行手动更改并保存模板。
 
-  * **创建显示广告和视频广告模板：**&#x200B;创建和管理显示广告模板和视频广告模板。 创建模板时，请选择&#x200B;**[!UICONTROL Display Ad Template]**&#x200B;或&#x200B;**[!UICONTROL Video Ad Template]**&#x200B;以匹配您的促销活动格式。
+  * **创建显示广告和视频广告模板：**&#x200B;创建和管理显示广告模板和视频广告模板。 创建模板时，请选择[!UICONTROL Display Ad Template]或[!UICONTROL Video Ad Template]以匹配您的促销活动格式。
 
-  * **导入HTML5模板：**&#x200B;通过将现有HTML5广告模板上传为ZIP文件来导入这些模板。 **[!UICONTROL Import Templates]**&#x200B;对话框允许您在导入之前分配广告商和模板名称。
+  * **导入HTML5模板：**&#x200B;通过将现有HTML5广告模板上传为ZIP文件来导入这些模板。 [!UICONTROL Import Templates]对话框允许您在导入之前分配广告商和模板名称。
 
   * **组织模板：**&#x200B;将模板标记为收藏，应用标签，并按状态、格式或源进行筛选，以使模板库保持井井有条。
 
 * **创建广告：**
 
-  * **使用人工智能生成标准广告内容：**&#x200B;使用&#x200B;**[!UICONTROL Ad Variations Generator]**&#x200B;通过自然语言聊天界面生成广告概念和变体。 AI助手可以生成标题、副标题、CTA、正文和背景图像变化，并可以在同一会话中创建新的大小模板。 每个会话最多可以有10个概念处于活动状态。
+  * **使用人工智能生成标准广告内容：**&#x200B;使用[!UICONTROL Ad Variations Generator]通过自然语言聊天界面生成广告概念和变体。 AI助手可以生成标题、副标题、CTA、正文和背景图像变化，并可以在同一会话中创建新的大小模板。 每个会话最多可以有10个概念处于活动状态。
+
+  * **执行基于性能的推荐：**&#x200B;对于具有性能推荐的体验，请打开[!UICONTROL Ad Variations Generator]到[根据建议的广告元素更改创建符合条件的灵活HTML5显示创意的变体](/help/creative/experiences/experience-performance-based-recommendations.md)。 此工作流的步骤与自由格式广告的生成不同。
 
   * **使用源生成动态创意：**&#x200B;对于动态广告营销活动，连接产品或内容目录以大规模生成广告，然后使用AI代理筛选、预览和质量检查目录生成的广告组合。
 
@@ -63,7 +65,8 @@ ht-degree: 0%
 
 | 工作流 | 使用时间 |
 | --- | --- |
-| [从模板生成标准广告](creative-studio-manage-standard-ads.md) | 选择显示或视频模板并使用[!UICONTROL Ad Variations Generator]创建AI生成的内容变体。 当模板已存在并且您需要AI辅助内容生成时的最佳选择。 |
+| [从模板生成标准广告](creative-studio-manage-standard-ads.md) | Select显示或视频模板，并使用[!UICONTROL Ad Variations Generator]创建人工智能生成的内容变体。 当模板已存在并且您需要AI辅助内容生成时的最佳选择。 |
+| [根据基于性能的推荐生成标准广告](/help/creative/experiences/experience-performance-based-recommendations.md) | 在[!UICONTROL Experiences]中，查看来自[!UICONTROL Recommendations]列的建议，然后生成符合条件的灵活HTML5显示创意的变体。 最适合您希望根据性能数据对建议的广告元素更改执行的情况。 |
 | [管理动态创意](creative-studio-manage-dynamic-ads.md) | 将产品或内容目录连接到模板，将目录字段映射到模板元素，然后使用AI代理预览和QA所有生成的广告组合。 最适合于以目录为导向的大规模营销活动。 |
 | [从文本生成模板](creative-studio-manage-templates.md#template-generate-from-text) | 描述显示广告模板，可以选择品牌个人资料和图像，并从AI生成的结果中进行选择。 最适合希望新模板不含现有广告设计。 |
 | [从图像生成模板](creative-studio-manage-templates.md#template-generate-from-image) | （Beta功能）将来自Creative库的现有静态显示广告图像转换为可编辑模板，使用自然语言请求更改，以及编辑并保存模板。 最适合希望使用现有图像广告作为起始设计。 |
@@ -85,4 +88,4 @@ ht-degree: 0%
 >* [在Creative Studio中管理模板](creative-studio-manage-templates.md)
 >* [在Creative Studio中管理资源](creative-studio-manage-assets.md)
 >* [在Advertising Creative中管理品牌配置文件](/help/creative/brands/brand-manage.md)
->* [!UICONTROL Creative Studio]&#x200B;[&#128279;](/help/creative/creative-studio/creative-studio-content-credentials.md)中的C2PA元数据
+>* [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)中的[C2PA元数据

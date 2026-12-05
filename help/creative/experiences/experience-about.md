@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: b9ba09022f2808d5e88bc5f0c62978866c48b7c0
 workflow-type: tm+mt
-source-wordcount: '1242'
+source-wordcount: '1313'
 ht-degree: 0%
 ---
 # 关于Advertising Creative 2.0中的体验
@@ -97,9 +97,17 @@ ht-degree: 0%
 
 * 要监控所有体验的表现，请创建[自定义创意报表](/help/creative/reports/report-manage.md)。
 
+## 基于性能的建议 {#recommendations}
+
+<!-- May need to add:  When the feature is enabled for your account, t -->
+
+**[!UICONTROL Experiences]**&#x200B;视图中的&#x200B;**[!UICONTROL Recommendations]**&#x200B;列打开了更改标准广告中单个元素的建议。 查看建议的更改及其对关键绩效指标的预计影响，下载推荐，或生成符合条件的灵活HTML5显示创作的变体。
+
+推荐不会自动更改您的广告或创意轮换设置。 保存生成的广告后，将新创意或捆绑包分配给体验。 查看[标准广告的基于性能的推荐](experience-performance-based-recommendations.md)。
+
 ## 警报指示器
 
-“[!UICONTROL Alerts]”列指示体验或其下的任何子创意内容何时出现问题。 工具栏右侧的[!UICONTROL Pulse Panel]图标指示该体验是否有任何警报，包括其任何子创意。 有关详细信息，请参阅&quot;[查看警报](/help/creative/reports/alerts-view.md)&quot;。
+[!UICONTROL Alerts]列指示某个体验或其下的任何子创意内容何时出现问题。 工具栏右侧的[!UICONTROL Pulse Panel]图标指示该体验是否有任何警报，包括其任何子创意。 有关详细信息，请参阅&quot;[查看警报](/help/creative/reports/alerts-view.md)&quot;。
 
 ## 体验状态 {#experience-statuses}
 
