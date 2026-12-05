@@ -20,7 +20,7 @@ ht-degree: 0%
 
 [!UICONTROL Creative Studio]中的&#x200B;**[!UICONTROL Creatives]**&#x200B;选项卡是从模板生成的标准显示广告库。 在此处，您可以使用[!UICONTROL Ad Variations Generator]创建广告、编辑保存的广告、从现有广告生成新变体、查看更改日志、复制、下载和删除。
 
-以下工作流使用您的聊天请求生成广告内容。 要基于使用不同工作流的基于性能的广告元素推荐生成变体，请参阅“基于性能的标准广告推荐](/help/creative/experiences/experience-performance-based-recommendations.md)”。[
+以下工作流使用您的聊天请求生成广告内容。 要基于使用不同工作流的基于性能的广告元素推荐生成变体，请参阅“基于性能的标准广告推荐[&#128279;](/help/creative/experiences/experience-performance-based-recommendations.md)”。
 
 ## 创建标准广告 {#create-standard-ads}
 
@@ -211,4 +211,4 @@ ht-degree: 0%
 >* [在Creative Studio中管理动态创意](creative-studio-manage-dynamic-ads.md)
 >* [在Creative Studio中管理模板](creative-studio-manage-templates.md)
 >* [在Advertising Creative中管理品牌配置文件](/help/creative/brands/brand-manage.md)
->* [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)中的[C2PA元数据
+>* [!UICONTROL Creative Studio]&#x200B;[&#128279;](/help/creative/creative-studio/creative-studio-content-credentials.md)中的C2PA元数据
