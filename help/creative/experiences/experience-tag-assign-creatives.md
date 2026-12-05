@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '272'
+source-wordcount: '279'
 ht-degree: 0%
 ---
 # 为无定位的体验将创意内容分配给广告标记
@@ -46,7 +46,7 @@ ht-degree: 0%
 
 1. 将光标悬停在适用的广告标记的行上并单击&#x200B;**[!UICONTROL + Add Creatives]**。<!-- Tag Manager has only a list view, but no card view, as of 2/2. -->
 
-1. 选中要添加的每个创意旁边的复选框。
+1. Select每个要添加创意内容的复选框。
 
    仅列出体验（标准或动态）的相关创意类型的创意。
 
@@ -57,6 +57,7 @@ ht-degree: 0%
 1. （可选） [自定义创意的创意优化和计划](experience-optimization-scheduling-no-targeting.md)。
 
 >[!MORELIKETHIS]
+>* [保存并分配根据推荐生成的广告](experience-performance-based-recommendations.md#save-nontargeted)
 >* [为适用的创意大小手动创建广告标签](experience-tag-create-manually.md)
 >* [自定义创意内容的跟踪URL](experience-tracking-urls-no-targeting.md)。
 >* [自定义创意的创意优化和计划](experience-optimization-scheduling-no-targeting.md)

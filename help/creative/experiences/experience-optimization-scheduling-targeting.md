@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # 通过决策树定位为体验自定义创意优化和计划
@@ -62,11 +62,11 @@ ht-degree: 0%
 
 1. 禁用&#x200B;**[!UICONTROL Schedule]**。
 
-1. 选择创意旋转类型并配置其设置：
+1. Select创意轮换类型并配置其设置：
 
    * **[!UICONTROL Weighted]：**&#x200B;输入每个包行的相对权重。 总重量必须为100。 若要平均分配权重，请单击&#x200B;**[!UICONTROL Apply equal weight]**。
 
-   * **[!UICONTROL Algorithmic]：**&#x200B;选择一个&#x200B;**[!UICONTROL Optimization goals]**&#x200B;选项。 如果选择自定义目标，请在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中选择现有[Advertising DSP自定义目标](/help/dsp/optimization/custom-goal.md)。
+   * **[!UICONTROL Algorithmic]：** Select和&#x200B;**[!UICONTROL Optimization goals]**&#x200B;选项。 如果选择自定义目标，请在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中选择现有[Advertising DSP自定义目标](/help/dsp/optimization/custom-goal.md)。
 
    * **[!UICONTROL Sequence]：**&#x200B;将捆绑包拖入所需的顺序，然后输入每个序列的展示次数。 启用&#x200B;**[!UICONTROL Keep in loop]**&#x200B;以重复该序列，或保持禁用状态以将最后一个包的展示次数设置为&#x200B;**[!UICONTROL Infinite]**。
 
@@ -90,7 +90,7 @@ ht-degree: 0%
 
 1. 禁用&#x200B;**[!UICONTROL Schedule]**。
 
-1. 为关联捆绑包中的广告变体选择创意轮换类型：
+1. Select关联捆绑包中广告变体的创意轮换类型：
 
    * *[!UICONTROL Weighted]：*&#x200B;以百分比形式输入每个包的权重。 若要对所有关联捆绑应用等权重，请单击（![应用等权重](/help/creative/assets/apply-equal-weight.png "应用等权重")）。 所有选定包的权重之和必须为100。
 
@@ -120,19 +120,19 @@ ht-degree: 0%
 
 1. 打开&#x200B;**[!UICONTROL Creative optimisation]**&#x200B;选项卡，并启用&#x200B;**[!UICONTROL Schedule]**。
 
-1. 为计划选择&#x200B;**[!UICONTROL Timezone]**。
+1. 为计划Select **[!UICONTROL Timezone]**。
 
 1. 对于第一个计划：
 
-   1. 选中要包含在左列中的每个束旁边的复选框。
+   1. Select每个要包含在左列中的捆绑包旁边的复选框。
 
    1. 指定开始和结束日期及时间。
 
-   1. 选择创意旋转类型并配置其设置：
+   1. Select创意轮换类型并配置其设置：
 
       * **[!UICONTROL Weighted]：**&#x200B;输入计划中每个包行的相对权重。 总重量必须为100。 若要平均分配权重，请单击&#x200B;**[!UICONTROL Apply equal weight]**。
 
-      * **[!UICONTROL Algorithmic]：**&#x200B;选择一个&#x200B;**[!UICONTROL Optimization goals]**&#x200B;选项。 如果选择自定义目标，请在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中选择现有[Advertising DSP自定义目标](/help/dsp/optimization/custom-goal.md)。
+      * **[!UICONTROL Algorithmic]：** Select和&#x200B;**[!UICONTROL Optimization goals]**&#x200B;选项。 如果选择自定义目标，请在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中选择现有[Advertising DSP自定义目标](/help/dsp/optimization/custom-goal.md)。
 
       * **[!UICONTROL Sequence]：**&#x200B;将捆绑包拖入所需的顺序，然后输入每个序列的展示次数。 启用&#x200B;**[!UICONTROL Keep in loop]**&#x200B;以重复该序列，或保持禁用状态以将最后一个包的展示次数设置为&#x200B;**[!UICONTROL Infinite]**。
 
@@ -166,7 +166,7 @@ ht-degree: 0%
 
    1. 指定计划的开始日期和开始时间以及结束日期和结束时间。
 
-   1. 选择创意旋转类型：
+   1. Select创意轮换类型：
 
       * *[!UICONTROL Weighted]：*&#x200B;以百分比形式输入每个包的权重。 要对计划中的所有捆绑应用相等权重，请单击（![应用相等权重](/help/creative/assets/apply-equal-weight.png "应用相等权重")）。 所有选定包的权重之和必须为100。
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
    1. 指定计划的开始日期和结束日期。
 
-   1. 选择创意旋转类型：
+   1. Select创意轮换类型：
 
       * *[!UICONTROL Weighted]：*&#x200B;以百分比形式输入每个包的权重。 所有选定包的权重之和必须为100。
 
@@ -212,6 +212,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [保存并分配根据推荐生成的广告](experience-performance-based-recommendations.md#save-targeted)
 >* [向体验中的最终节点分配和取消分配创意包](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [自定义创意内容的跟踪URL](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [查看体验的更改日志](/help/creative/experiences/experience-view-change-log.md)

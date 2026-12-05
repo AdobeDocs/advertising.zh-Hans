@@ -11,14 +11,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
 # 在[!UICONTROL Creative Studio]中管理标准广告
 
 [!UICONTROL Creative Studio]中的&#x200B;**[!UICONTROL Creatives]**&#x200B;选项卡是从模板生成的标准显示广告库。 在此处，您可以使用[!UICONTROL Ad Variations Generator]创建广告、编辑保存的广告、从现有广告生成新变体、查看更改日志、复制、下载和删除。
+
+以下工作流使用您的聊天请求生成广告内容。 要基于使用不同工作流的基于性能的广告元素推荐生成变体，请参阅“基于性能的标准广告推荐[&#128279;](/help/creative/experiences/experience-performance-based-recommendations.md)”。
 
 ## 创建标准广告 {#create-standard-ads}
 
@@ -88,7 +90,7 @@ ht-degree: 0%
 
 1. （可选）使用画布工具栏查看生成的广告：
 
-   * **[!UICONTROL Brand]：**&#x200B;选择或更改应用于会话的品牌配置文件。
+   * **[!UICONTROL Brand]：** Select或更改应用于会话的品牌配置文件。
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]：**&#x200B;调整画布缩放级别。
    * **[!UICONTROL Fit to screen]：**&#x200B;重置视图以显示所有大小。
    * **[!UICONTROL Replay animations]：**&#x200B;重播模板动画。
@@ -138,7 +140,7 @@ ht-degree: 0%
    * **[!UICONTROL Language]：**（必需）广告内容的语言。
    * **[!UICONTROL Creative Size]：**（只读）广告维度。
    * **点击标记：**&#x200B;如果模板定义了点击标记，则每个点击标记都将显示为标记为标记名称的必填字段。 输入每个标记的点进目标URL。
-   * 用于组织创意的&#x200B;**[!UICONTROL Label]：**（可选）标签。 选择现有标签，或输入新标签并单击&#x200B;**[!UICONTROL Add tag].**
+   * 用于组织创意的&#x200B;**[!UICONTROL Label]：**（可选）标签。 Select现有标签，或输入新标签并单击&#x200B;**[!UICONTROL Add tag].**
 
    **[!UICONTROL Attributes]**&#x200B;选项卡：
 
