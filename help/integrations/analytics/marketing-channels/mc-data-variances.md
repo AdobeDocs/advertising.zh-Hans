@@ -27,16 +27,16 @@ topic_v2:
     internal-label: Data and analytics
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 56eaf612b54359ef000577c2e0744d5a94d96345
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 # 为什么渠道数据在Adobe Advertising和[!DNL Marketing Channels]之间可能不同
 
 *仅集成Adobe Advertising-Adobe Analytics的广告商*
 
-用户了解Adobe Advertising与[!DNL Marketing Channels]数据集集成的常见问题是“什么原因导致AMO ID与[!DNL Marketing Channels]之间的数据差异？” 或者，有时候，“为什么数据会中断？ 我需要所有指标在报表中保持一致。” 幸运的是，差异并不表明数据“失灵”，而是可以预期，甚至可以预期。 让我们看一下为什么该集成是按这种方式设计的。
+数据集之间的差异是预期行为，并不一定表明存在数据问题。
 
 这两个数据集的主要用例不同：
 
