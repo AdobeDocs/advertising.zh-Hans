@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: aadb992d932eb9229dc4f8bc6974413a4dfa8ff2
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 0%
@@ -67,7 +67,7 @@ ht-degree: 0%
 
 * [来自转化馈送文件的广告商跟踪量度](/help/search-social-commerce/tracking/conversion-tracking-about.md)。<!-- Search only, or might DSP-only clients also have these? -->
 
-* （具有[!DNL Adobe Analytics for Advertising]的广告商） [转化和网站参与度量度已从Adobe Analytics](/help/integrations/analytics/overview.md)同步。
+* （具有[!DNL Adobe Analytics for Advertising]的广告商） [转化和网站参与度量度已从Adobe Analytics](/help/integrations/analytics/analytics-data-in-advertising.md)同步。
 
   在Search、Social和Commerce中，以下[网站参与量度](/help/integrations/analytics/analytics-data-in-advertising.md)会自动计入项目组合竞价算法： `timespent_secs_1stvisit`、`timespent_secs_total`、`pageviews_1stvisit`、`pageviews_total`和`bounces`。
 
