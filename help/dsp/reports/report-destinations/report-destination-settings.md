@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -32,16 +32,6 @@ ht-degree: 0%
 >[!NOTE]
 >
 > 您还可以将自定义报表发送给不需要保存报表目标的电子邮件收件人。 您可以在报表设置中指定电子邮件收件人，而不是保存的目标。
-
-## [!UICONTROL S3]
-
-**[!UICONTROL Name]：**&#x200B;帮助您识别目标的名称。
-
-**[!UICONTROL S3 Bucket URL]：**&#x200B;报告上传到的[!DNL Amazon Simple Storage Service] (S3)存储段上的文件夹的完整路径。 示例： `s3://dsp_account/reports`
-
-**[!UICONTROL Access Key ID]：** ([!DNL Amazon S3])存储段的访问密钥ID （由[!DNL Amazon]提供）。
-
-**[!UICONTROL Secret Access Key]：** ([!DNL Amazon S3])存储段的访问密钥（由[!DNL Amazon]提供）。
 
 ## [!UICONTROL FTP]
 
@@ -57,7 +47,7 @@ ht-degree: 0%
 
 **[!UICONTROL Path (Optional)]：**&#x200B;文件上载到的服务器路径。
 
-## [!UICONTROL SFTP]
+## [!UICONTROL FTP SSL]
 
 **[!UICONTROL Name]：**&#x200B;帮助您识别目标的名称。
 
@@ -71,7 +61,17 @@ ht-degree: 0%
 
 **[!UICONTROL Path (Optional)]：**&#x200B;文件上载到的服务器路径。
 
-## [!UICONTROL FTP SSL]
+## [!UICONTROL S3]
+
+**[!UICONTROL Name]：**&#x200B;帮助您识别目标的名称。
+
+**[!UICONTROL S3 Bucket URL]：**&#x200B;报告上传到的[!DNL Amazon Simple Storage Service] (S3)存储段上的文件夹的完整路径。 示例： `s3://dsp_account/reports`
+
+**[!UICONTROL Access Key ID]：** ([!DNL Amazon S3])存储段的访问密钥ID （由[!DNL Amazon]提供）。
+
+**[!UICONTROL Secret Access Key]：** ([!DNL Amazon S3])存储段的访问密钥（由[!DNL Amazon]提供）。
+
+## [!UICONTROL SFTP]
 
 **[!UICONTROL Name]：**&#x200B;帮助您识别目标的名称。
 
