@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b792aa75283898f7cc82d69d43559af628b99883
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1709'
 ht-degree: 0%
 ---
 # 自定义报表设置
@@ -89,7 +89,7 @@ ht-degree: 0%
 
 要应用一个或多个筛选器，请执行以下操作：
 
-* 选择一个维度，选择运算符（*等于*&#x200B;或&#x200B;*不等于*），然后选择适用的值。 例如，要仅返回前置广告的数据，请指定“[!UICONTROL Ad Type equals Preroll]”。
+* Select为维度，请选择运算符（*等于*&#x200B;或&#x200B;*不等于*），然后选择适用的值。 例如，要仅返回前置广告的数据，请指定“[!UICONTROL Ad Type equals Preroll]”。
 * （可选）向过滤器添加其他标准。
 * （可选）添加其他过滤器，每个过滤器具有一个或多个标准。
 
@@ -97,9 +97,9 @@ ht-degree: 0%
 
 **[!UICONTROL Include data from Adobe Advertising SSC]：** （仅限[!UICONTROL Path to Conversion]、[!UICONTROL Path Length]和[!UICONTROL Time to Conversion]报表）包含指定Advertising Search、Social和Commerce促销活动中的搜索广告点击数据。 选择此选项时：
 
-1. 使用&#x200B;**筛选依据[!UICONTROL SSC Account]**&#x200B;筛选器选择“搜索”、“社交”和“Commerce”帐户。
+1. 使用&#x200B;**按[!UICONTROL SSC Account]**&#x200B;筛选条件Select搜索、社交和Commerce帐户。
 
-1. 使用&#x200B;**筛选依据[!UICONTROL SSC Campaign]**&#x200B;筛选器选择营销活动。
+1. 使用&#x200B;**筛选器[!UICONTROL SSC Campaign]**&#x200B;筛选器Select营销活动。
 
    要选择多个营销活动，请单击第二个和后续营销活动的&#x200B;**[!UICONTROL Add Criteria]**。
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Add Report Destinations]节
 
-**[!UICONTROL Destination Type]：**&#x200B;完成报告和错误通知的传送位置。 保存报表后，就无法更改目标类型。
+**[!UICONTROL Destination Type]：**&#x200B;完成报表数据的交付位置。 电子邮件目标也会收到错误通知。 保存报表后，就无法更改目标类型。
 
 >[!NOTE]
 >
@@ -196,15 +196,17 @@ ht-degree: 0%
 
 * *[!UICONTROL None]：*&#x200B;不提交任何报告或通知。
 
-* *[!UICONTROL S3]：*&#x200B;若要将已完成的报告发送到一个或多个[!DNL Amazon Simple Storage Service] ([!DNL Amazon S3])位置，您必须在&#x200B;**[!UICONTROL Destination Name]**&#x200B;字段中选择该位置。
-
-* *[!UICONTROL sFTP]：*&#x200B;若要将已完成的报告发送到一个或多个SFTP位置，您必须在&#x200B;**[!UICONTROL Destination Name]**&#x200B;字段中选择这些位置。
+* *[!UICONTROL Email]：*&#x200B;若要指定电子邮件地址，在报告因错误而被取消时，将已完成的报告或通知发送到这些地址。
 
 * *[!UICONTROL FTP]：*&#x200B;若要将已完成的报告发送到一个或多个FTP位置，您必须在&#x200B;**[!UICONTROL Destination Name]**&#x200B;字段中选择这些位置。
 
 * *[!UICONTROL FTP SSL]（当前在Beta中）：*&#x200B;要将已完成的报告发送到一个或多个FTP SSL位置，您必须在&#x200B;**[!UICONTROL Destination Name]**&#x200B;字段中选择该位置。
 
-* *[!UICONTROL Email]：*&#x200B;若要指定电子邮件地址，在报告因错误而被取消时，将已完成的报告或通知发送到这些地址。
+* *[!UICONTROL Google Sheets]：*&#x200B;在[!DNL Google Sheets]中将报表数据传送到指定的电子表格和工作表。 [!UICONTROL Household Conversions]报表不支持此选项。 请参阅下面的[[!UICONTROL Google Sheets]投放设置](#google-sheets-delivery)。
+
+* *[!UICONTROL S3]：*&#x200B;若要将已完成的报告发送到一个或多个[!DNL Amazon Simple Storage Service] ([!DNL Amazon S3])位置，您必须在&#x200B;**[!UICONTROL Destination Name]**&#x200B;字段中选择该位置。
+
+* *[!UICONTROL sFTP]：*&#x200B;若要将已完成的报告发送到一个或多个SFTP位置，您必须在&#x200B;**[!UICONTROL Destination Name]**&#x200B;字段中选择这些位置。
 
 **[!UICONTROL Email]：** （仅限电子邮件目标类型）对于每个地址，请输入地址并单击&#x200B;**+**。
 
@@ -221,6 +223,16 @@ ht-degree: 0%
   1. 返回报表设置，单击&#x200B;**刷新目标名称。**
 
      现在，可以从现有目标的列表中找到新目标，并且您可以选择将其添加到报表中。
+
+**[!UICONTROL GCP Key]：** （仅限[!UICONTROL Google Sheets]目标类型）包含服务帐户JSON凭据的已保存[!DNL Google Sheets]报告目标的名称。 目标必须属于与报表相同的DSP帐户。
+
+* 要使用现有目标，请从&#x200B;**[!UICONTROL GCP Key]**&#x200B;中选择其名称。
+* 如果未列出保存的目标，请单击&#x200B;**[!UICONTROL Refresh GCP Keys]**。
+* 要创建目标，请单击&#x200B;**[!UICONTROL Add New GCP Key]**&#x200B;在新的浏览器选项卡中打开目标表单。 按照“[创建报告目标](/help/dsp/reports/report-destinations/report-destination-create.md)”中的过程操作。 完成后，返回报表并单击&#x200B;**[!UICONTROL Refresh GCP Keys]**&#x200B;以使目标可用。
+
+**[!UICONTROL Spreadsheet ID]：** （仅限[!UICONTROL Google Sheets]目标类型）目标电子表格的ID，该值在其[!DNL Google Sheets] URL中介于`/d/`和`/edit`之间。 仅输入ID，而不是完整URL或工作表的`gid`值。 ID可包含1-128个字母、数字、连字符或下划线。
+
+**[!UICONTROL Sheet Name]：** （仅限[!UICONTROL Google Sheets]目标类型）要更新的现有工作表选项卡的确切名称。 名称为必填项，最多可包含100个字符。
 
 >[!MORELIKETHIS]
 >

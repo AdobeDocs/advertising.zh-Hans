@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Measurement
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: e5b13eece252d5f0a86d86e0449dd13483c3665f
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1745'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # 关于自定义报表
@@ -45,11 +45,12 @@ ht-degree: 0%
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
 * FTP SSL <!-- (in beta) -->
+* [!DNL Google Sheets]
 * SFTP
 
 >[!NOTE]
 >
->您还可以在相关促销活动管理视图[&#128279;](/help/dsp/campaign-management/reports/campaign-reports-about.md)中查看促销活动的所有级别（促销活动、包、投放位置或广告）的按需数据。
+>您还可以在相关促销活动管理视图](/help/dsp/campaign-management/reports/campaign-reports-about.md)中查看促销活动[的所有级别（促销活动、包、投放位置或广告）的按需数据。
 
 ## 可用报表类型
 
@@ -94,7 +95,7 @@ ht-degree: 0%
 
   * **[!UICONTROL Geo]**：使用此预填充模板按地理维度查看关键量度。
 
-  * **[!UICONTROL Household Conversions]：**&#x200B;使用此报表可查看基于IP地址的家庭级别（而非设备/Cookie级别）的浏览转化情况。 使用见解衡量和优化促销活动效果。 有关详细信息，请参阅[关于自定义报告的常见问题解答](/help/dsp/reports/faq-reports.md)。 数据不可用于以通用ID为目标的投放位置。
+  * **[!UICONTROL Household Conversions]：**&#x200B;使用此报表可查看基于IP地址的家庭级别（而非设备/Cookie级别）的浏览转化情况。 使用见解衡量和优化促销活动效果。 有关详细信息，请参阅[关于自定义报告的常见问题解答](/help/dsp/reports/faq-reports.md)。 数据不可用于以通用ID为目标的投放位置。 此报表类型不支持[!DNL Google Sheets]目标。
 
   * **[!UICONTROL Household Reach & Frequency]：**&#x200B;使用此报表可根据IP地址而不是设备/Cookie级别，在家庭级别查看跨广告格式的单个维度的展示次数、覆盖范围和频率。 利用这些见解优化您的媒体组合、提高性能并发现增量访问的机会。 有关详细信息，请参阅[关于自定义报告的常见问题解答](/help/dsp/reports/faq-reports.md)。 数据不可用于以通用ID为目标的投放位置。
 
@@ -167,3 +168,4 @@ ht-degree: 0%
 >* [促销活动管理视图中的性能报告类型](/help/dsp/campaign-management/reports/campaign-reports-about.md)
 >* [可用的报表列](/help/dsp/reports/report-columns.md)
 >* [关于报告目标](/help/dsp/reports/report-destinations/report-destination-about.md)
+>* [在Google Data Studio中使用自定义报表数据](/help/dsp/reports/report-google-data-studio.md)
