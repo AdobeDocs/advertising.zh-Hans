@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
+source-git-commit: d5a6146a6904947286f570f9acf0566b21d5b909
 workflow-type: tm+mt
-source-wordcount: '268'
+source-wordcount: '486'
 ht-degree: 0%
 ---
 # 报表目标设置
@@ -60,6 +60,24 @@ ht-degree: 0%
 **[!UICONTROL Password]：**&#x200B;用于登录到服务器的密码。
 
 **[!UICONTROL Path (Optional)]：**&#x200B;文件上载到的服务器路径。
+
+## [!UICONTROL Google Sheets] {#google-sheets}
+
+**[!UICONTROL Name]：**&#x200B;帮助您识别目标的名称。
+
+**[!UICONTROL GCP Key (JSON content)]：**&#x200B;用于报表交付的[!DNL Google Cloud]服务帐户的完整JSON密钥内容，不是文件名或路径。 密钥必须是[!DNL Google]接受的有效服务帐户密钥。 在保存目标时，DSP将使用[!DNL Google]验证该键，但不检查对报表目标电子表格或工作表的访问权限。
+
+展开&#x200B;**[!UICONTROL How to create a GCP key]**&#x200B;以获取有关启用[!DNL Google Sheets API]、创建服务帐户、下载其JSON密钥以及将电子表格作为&#x200B;*[!UICONTROL Editor]*&#x200B;与服务帐户共享的说明。
+
+使用服务帐户电子邮件地址（JSON键中的`client_email`值）共享每个目标电子表格，并授予对其进行编辑的权限。 如果您使用其他服务帐户的凭据替换密钥，则向新服务帐户授予对链接报表使用的所有电子表格的访问权限。
+
+如果密钥被拒绝，请检查JSON内容是否完整，并询问您的[!DNL Google Cloud]管理员密钥是否已禁用、删除或撤销。 如果[!DNL Google]验证超时或不可用，请重新尝试保存。
+
+>[!IMPORTANT]
+>
+>JSON密钥包含专用凭据。 请勿将其包含在报表、电子表格或屏幕截图中。
+
+目标仅存储凭据。 在[报表设置](/help/dsp/reports/report-settings.md#google-sheets-delivery)中指定目标电子表格和工作表。 有关在[!DNL Google Data Studio]功能板中使用交付数据的完整工作流程，请参阅“在Google Data Studio中使用自定义报表数据[”。](/help/dsp/reports/report-google-data-studio.md)
 
 ## [!UICONTROL S3]
 

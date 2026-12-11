@@ -21,14 +21,26 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4042ccc2ff85513d35eb56cd514b8bac6ebf65e
+source-git-commit: 1a2f941788dd063406ba3e8d02a995be21b319b4
 workflow-type: tm+mt
-source-wordcount: 1336
+source-wordcount: '1443'
 ht-degree: 0%
-
 ---
-
 # 关于自定义报表的常见问题解答
+
+## [!DNL Google Sheets]目标已连接到[!DNL Google Data Studio]
+
+### DSP是否直接连接到[!DNL Google Data Studio]？
+
+不适用。 DSP使用[!DNL Google Sheets]目标向[!DNL Google Sheets]交付自定义报表数据。 您可以使用电子表格的原生[!DNL Google Sheets]连接器将其连接到[!DNL Google Data Studio]。 请参阅“[在Google Data Studio中使用自定义报表数据](report-google-data-studio.md)”。
+
+### 新的DSP报表是否会立即刷新我的仪表板？
+
+DSP报表交付和[!DNL Google Data Studio]数据新鲜度是分开的。 检查电子表格中的最新数据和[!DNL Google Data Studio]中数据源的刷新设置。
+
+### 能否使用其他来源的数据扩充报表数据？
+
+是的。 使用专用工作表进行DSP交付，并将扩充数据和公式保留在单独的工作表中。 请勿将不同的报表配置为写入同一交货工作表。
 
 ## 转化报表
 

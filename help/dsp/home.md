@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 471cf4e87f800c0fbaf5cc9c3ad1d25560b42f9b
+source-git-commit: 01833c3eb7dca74e88a721356bf9653630280087
 workflow-type: tm+mt
-source-wordcount: '8639'
+source-wordcount: '8685'
 ht-degree: 0%
 ---
 # DSP的新增功能
@@ -50,6 +50,7 @@ ht-degree: 0%
 
 | 日期 | 功能 | 描述 | 了解更多信息 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026年12月10 | [!UICONTROL Custom Reports], [!UICONTROL Reports Destinations] | 您现在可以在[!DNL Google Sheets]中将自定义报表数据传送到指定的电子表格和工作表。 使用传送的数据通过其本机[!DNL Google Sheets]连接器在[!DNL Google Data Studio]中构建仪表板。 [!UICONTROL Household Conversions]报表不支持[!DNL Google Sheets]目标。 | 请参阅“[在 [!DNL Google Data Studio]](/help/dsp/reports/report-google-data-studio.md)中使用自定义报表数据”。 |
 | 2026年12月2日 | [!DNL ChatGPT Ads]与[!DNL Adobe Analytics]集成 | 在Adobe Analytics中，集成了[!DNL Adobe Analytics for Advertising]的广告商可以测量与[!DNL ChatGPT Ads]营销活动关联的网站活动。 在[!DNL ChatGPT Ads]帐户和营销活动设置中配置跟踪。 | 查看 [!DNL ChatGPT Ads]&#x200B;[&#128279;](/help/dsp/campaign-management/conversational-ads/about.md#analytics-tracking)的[!DNL Adobe Analytics] 跟踪以及[!DNL ChatGPT Ads] [帐户](/help/dsp/campaign-management/conversational-ads/account-manage.md#account-settings)和[营销活动](/help/dsp/campaign-management/conversational-ads/campaign-manage.md#campaign-settings)的设置。 |
 | 2026年11月18日 | [!DNL ChatGPT Ads] | 对话式广告包括以下更新：<ul><li>**转化测量：**&#x200B;创建跟踪像素和转化事件。</li><li>**自定义受众：**&#x200B;创建受众，并在营销活动级别包含或排除这些受众。</li><li>**更改历史记录：**&#x200B;查看对促销活动、广告组和广告的记录更改。</li><li>**营销活动设置：**&#x200B;新选项包括[!UICONTROL Conversions]目标、转化营销活动的点击或印象计费、位置排除和平台定位。</li><li>**广告组竞价：**&#x200B;点击和转化营销活动的广告组支持[!UICONTROL Autobid]和[!UICONTROL Target CPC]或[!UICONTROL Target CPA]竞价。</li><li>**帐户设置：**&#x200B;请指定单独的帐户、法律业务名称和品牌名称，并替换Favicon。</li><li>**资格：**&#x200B;受限类别中的广告商可以创建帐户，但需要额外的[!DNL OpenAI]审核；帐户创建不保证广告投放。</li></ul> | 查看有关管理[帐户](/help/dsp/campaign-management/conversational-ads/account-manage.md)和[营销活动](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)、创建[跟踪像素](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)和[转化事件](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)、管理[自定义受众](/help/dsp/campaign-management/conversational-ads/audience-manage.md)以及查看[更改历史记录](/help/dsp/campaign-management/conversational-ads/change-history-view.md)的说明。 |
 | 2026年11月11 | [!UICONTROL Reports] | （10月发布）以下报表具有区段数据时提供了更改：<ul><li>**[!UICONTROL Segment]报告：**&#x200B;现有报告中的“[!UICONTROL Segment Membership] *”列现在称为“[!UICONTROL Segment] *”。<br><br>使用此报告按受众区段评估性能。 如果展示与多个区段匹配，则展示及其所有标准、支出和绩效指标都将被归因到每个匹配区段。 组合区段行的量度可能高于促销活动总计。</li><li>**[!UICONTROL Billing]报表：**&#x200B;包含已归因的区段数据以评估跨受众区段的支出。 每次展示都归因于一个区段，因此支出会合计到您的实际总支出中。 可用的报表列包括[!UICONTROL Attributed Segment Name]、[!UICONTROL Attributed Segment Key]、[!UICONTROL Attributed Segment Description]和[!UICONTROL Attributed Segment Provider Name]。 这些列以前名为“[!UICONTROL Billable Segment] *”。</li></ul> | 请参阅“[关于自定义报告](/help/dsp/reports/report-about.md)”和“[可用的报告列](/help/dsp/reports/report-columns.md)”。 |

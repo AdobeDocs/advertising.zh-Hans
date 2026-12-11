@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP 指南
 user-guide-description: 了解使用 Advertising DSP 管理、优化和汇报展示广告策略所需的主要功能、任务、设置和其他资源。
 breadcrumb-title: DSP 指南
 index: true
-source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 3%
 ---
 
@@ -216,6 +216,7 @@ ht-degree: 3%
   + [自定义报表设置](/help/dsp/reports/report-settings.md)
   + [可用报表列](/help/dsp/reports/report-columns.md)
   + [关于自定义报表的常见问题解答](/help/dsp/reports/faq-reports.md)
+  + [在Google Data Studio中使用自定义报表数据](/help/dsp/reports/report-google-data-studio.md)
   + 报表目标 {#report-destinations}
     + [关于报表目标](/help/dsp/reports/report-destinations/report-destination-about.md)
     + [创建报表目标](/help/dsp/reports/report-destinations/report-destination-create.md)

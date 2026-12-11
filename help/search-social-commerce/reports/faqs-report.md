@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # 关于自定义报表的常见问题解答
@@ -73,7 +73,7 @@ ht-degree: 0%
 +++
 
 +++由于季节性或市场变化，我的报表会显示非典型数据。 一旦条件发生更改，这是否会影响竞价？
-优化功能每天为每个竞价单位构建收入模型，以确保它识别并立即响应趋势，并且模型包含长期历史数据以帮助预测季节性表现。 项目组合的收入模型半衰期设置<!-- add link to glossary? -->还确定最近收入数据的加权程度。 最佳实践是在非典型绩效期间降低半衰期，但在调整收入模型后提高半衰期。 如果您对是否需要调整半衰期存有疑问，请联系您的Adobe客户团队。
+优化功能每天为每个竞价单位构建收入模型，以确保它识别并立即响应趋势，并且模型包含长期历史数据以帮助预测季节性表现。 项目组合的[收入模型半衰期](/help/search-social-commerce/glossary.md#q-r)设置还决定了近期收入数据的权重程度。 最佳实践是在非典型绩效期间降低半衰期，但在调整收入模型后提高半衰期。 如果您对是否需要调整半衰期存有疑问，请联系您的Adobe客户团队。
 
 如果您根本不希望该期间的数据影响将来的竞价，则可以选择从模型中排除这些日期。 请联系您的Adobe客户团队以排除日期。
 +++
@@ -140,7 +140,7 @@ ht-degree: 0%
 以下是缺少点击数据的常见原因。
 
 | 原因 | 检测/分析 | 解决方法 |
-|---|---|---|
+| --- | --- | --- |
 | 从广告帐户检索点击数据的进程失败。 | 没有系统化的方法可以检测到此问题，但您可能会注意到即使广告帐户花费了资金，营销活动仍不会显示成本或点击信息。 | 请联系您的Adobe客户团队。<br><br>如果数据缺失超过24小时，则从成本预测中排除这些日期，直到检索到数据为止。 您的Adobe客户团队可以排除这些日期。 |
 | 广告商和广告网络之间的计费问题导致广告帐户无法支出。 | 没有系统化的方法可以检测到此问题，但您可能会注意到营销活动未显示任何成本或点击信息。 | 如果您知道广告帐户由于开单问题而无法支出，则从成本预测中排除这些日期。 您的Adobe客户团队可以排除这些日期。 |
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
 *可能的解决方案或解决方法：*
 
-1. 验证报表或数据视图中是否包含正确的列。 如果无法添加正确的列，则您或您的Adobe帐户团队必须[使转化指标可用于报表](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)。
+1. 验证报表或数据视图中是否包含正确的列。 如果无法添加正确的列，则您或您的Adobe帐户团队必须[使转化指标可用于报表](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)。
 
 1. 验证是否在所有适用的网页上实施了正确的转化跟踪标记。 如有必要，请让您的Adobe客户团队为每个适用的转化跟踪标记创建一个测试交易，并从Cookie中捕获交易的详细信息（如`transactionid`和详细信息，如`trackingid`、`clickid`等）。
 
@@ -216,7 +216,7 @@ ht-degree: 0%
 
 *可能的解决方案或解决方法：*
 
-1. 验证报表或数据视图中是否包含正确的列。 如果无法添加正确的列，则您或您的Adobe帐户团队必须[使转化指标可用于报表](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)。
+1. 验证报表或数据视图中是否包含正确的列。 如果无法添加正确的列，则您或您的Adobe帐户团队必须[使转化指标可用于报表](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)。
 
 1. 运行[!UICONTROL Portfolio Report]。 如果为空，则运行[!UICONTROL Campaign Report]和[!UICONTROL Search Engine Report]以查看收入是否出现在这些报表中。 如果是这样，则营销策划可能没有分配到相应的项目组合。
 
@@ -313,7 +313,7 @@ ht-degree: 0%
 +++
 
 +++收入数据与Adobe Analytics中的数据不同
-请参阅[https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=zh-Hans](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=zh-Hans).<!-- change link URL to relative link -->
+请参阅“[&#x200B; [!DNL Analytics] 和Adobe Advertising](/help/integrations/analytics/data-variances.md)之间的预期数据差异”。
 +++
 
 ## 特定报告
@@ -347,17 +347,17 @@ ht-degree: 0%
 +++报表输出包含日期范围的组合。
 如果信息源使用“[!UICONTROL Daily]”以外的任何数据聚合级别聚合数据，则您可能会看到不同的日期范围。
 
-要解决此问题，请更新电子表格馈送以包含每天汇总的数据。 此任务包括更新报告模板、使用该模板生成报告、使用该报告创建自定义[!DNL Microsoft Excel]模板，然后更新馈送设置以包括新的Excel模板。 有关详细信息，请参阅“[编辑电子表格报表源设置](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)”。
+要解决此问题，请更新电子表格馈送以包含每天汇总的数据。 此任务包括更新报告模板、使用该模板生成报告、使用该报告创建自定义[!DNL Microsoft Excel]模板，然后更新馈送设置以包括新的Excel模板。 有关详细信息，请参阅“[管理电子表格报表源](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)”。
 +++
 
 +++电子表格馈送会导致内部错误。
 如果您更改报告模板中的列，但未相应地更新[!DNL Microsoft Excel]模板，则可能会发生此错误。
 
-要解决此问题，请更新电子表格馈送以包含新列。 此任务包括更新报告模板、使用该模板生成报告、使用该报告创建自定义[!DNL Excel]模板，然后更新馈送设置以包括新的Excel模板。 有关详细信息，请参阅“[编辑电子表格报表源设置](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)”。
+要解决此问题，请更新电子表格馈送以包含新列。 此任务包括更新报告模板、使用该模板生成报告、使用该报告创建自定义[!DNL Excel]模板，然后更新馈送设置以包括新的Excel模板。 有关详细信息，请参阅“[管理电子表格报表源](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)”。
 +++
 
 +++当我尝试在[!DNL Excel]中打开电子表格馈送时，[!DNL Excel]报告“无法读取的内容”错误，并从恢复的内容中删除数据。
 当[!DNL Microsoft Excel]模板不按开始日期升序对数据排序时，电子表格馈送可能包含空白行。 特别是，[!DNL Excel]报告错误“Excel在“&lt;*报告名称*>.xlsx”中发现不可读的内容。 是否要恢复工作簿的内容？ 如果您信任此工作簿的来源，请单击“是”。 如果单击“是”，您将收到以下消息：“删除的记录：来自/xl/worksheets/sheet1.xml部件的单元格信息”，并且电子表格馈送包含空白行。
 
-要解决此问题，请编辑与馈送关联的[!DNL Excel]模板以按[!DNL Start date in Ascending (Oldest to Newest) order]对数据排序，然后通过电子表格馈送设置上传更新的模板。 有关详细信息，请参阅“[编辑电子表格报表源](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)”。
+要解决此问题，请编辑与馈送关联的[!DNL Excel]模板以按[!DNL Start date in Ascending (Oldest to Newest) order]对数据排序，然后通过电子表格馈送设置上传更新的模板。 有关详细信息，请参阅“[管理电子表格报表源](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)”。
 +++

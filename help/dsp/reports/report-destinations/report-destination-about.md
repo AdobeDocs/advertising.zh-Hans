@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # 关于报表目标
@@ -31,8 +31,9 @@ ht-degree: 3%
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * FTP SSL（测试版）
+* [!DNL Google Sheets]：保存的目标包含服务帐户凭据。 每个报表分别指定其目标电子表格和工作表，并且报表表单接受一个活动目标。 若要在[!DNL Google Data Studio]功能板中使用传送的数据，请参阅“在Google Data Studio中使用自定义报表数据[”。](/help/dsp/reports/report-google-data-studio.md)
+* SFTP
 
 >[!NOTE]
 >
