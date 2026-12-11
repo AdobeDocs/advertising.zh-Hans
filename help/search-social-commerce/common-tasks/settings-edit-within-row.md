@@ -36,7 +36,7 @@ ht-degree: 0%
 
 ## （旧版UI）编辑行中的设置
 
-另请参阅“使用复制并粘贴功能批量创建和编辑营销活动数据[](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)”。
+另请参阅“使用复制并粘贴功能批量创建和编辑营销活动数据[&#128279;](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)”。
 
 1. 单击单元格内部可使其处于活动状态。
 
