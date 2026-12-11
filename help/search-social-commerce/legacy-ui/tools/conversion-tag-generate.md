@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->新转化标记中的每个量度都会自动列在[!UICONTROL Admin] > [!UICONTROL Conversions]中，即使它未实施或它所处的网页未收到任何点击也是如此。 此行为不同于手动或其他位置创建的标记中的量度行为，这些标记不会在[!UICONTROL Admin] > [!UICONTROL Conversions]中列出，直到其所在的某个网页收到点击为止。 但是，在所有情况下，每个量度最初都从项目组合目标、报表和视图中排除，直到您明确提供它们。 在将量度添加到项目组合目标之前，请考虑先使量度可用，并将它们添加到报表以验证何时收到点击量。
+>新转化标记中的每个量度都会自动列在[!UICONTROL Goals] > [!UICONTROL Conversions]中，即使它未实施或它所处的网页未收到任何点击也是如此。 此行为不同于手动或其他位置创建的标记中的量度行为，这些标记不会在[!UICONTROL Admin] > [!UICONTROL Conversions]中列出，直到其所在的某个网页收到点击为止。 但是，在所有情况下，每个量度最初都从项目组合目标、报表和视图中排除，直到您明确提供它们。 在将量度添加到项目组合目标之前，请考虑先使量度可用，并将它们添加到报表以验证何时收到点击量。
 
 ### Adobe Advertising转换标记设置 {#conversion-tag-settings}
 
@@ -136,13 +136,13 @@ ht-degree: 0%
 
 您可以使用Adobe Experience Platform中的标记为“搜索”、“社交”和“Commerce”设置转化跟踪。 Adobe CX Enterprise客户可以使用标记作为随附的增值功能来获取这些标记。
 
-从Experience Platform用户界面或Experience Platform数据收集用户界面为Search、Social和Commerce配置转化跟踪标记时，需要执行以下任务。 有关配置标记的完整信息和说明，请参阅Experience Platform标记指南，从“[标记概述](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/home)”和“[快速入门指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/get-started/quick-start)”开始。
+从Experience Platform用户界面或Experience Platform数据收集用户界面为Search、Social和Commerce配置转化跟踪标记时，需要执行以下任务。 有关配置标记的完整信息和说明，请参阅Experience Platform标记指南，从“[标记概述](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)”和“[快速入门指南](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start)”开始。
 
 >[!PREREQUISITES]
 >
 >要安装所需的标记扩展，请让您的组织管理员访问UI中的数据收集功能，包括`manage_properties`权限。
 
-1. 从[数据收集UI](https://experience.adobe.com/#/data-collection/)，安装Adobe Advertising [扩展](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/ui/extensions/overview)：
+1. 从[数据收集UI](https://experience.adobe.com/#/data-collection/)，安装Adobe Advertising [扩展](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview)：
 
    1. 从适用的属性中，打开扩展目录并选择&#x200B;**Adobe Advertising**。
 
@@ -158,7 +158,7 @@ ht-degree: 0%
 
    1. 在Event Configuration部分：
 
-      1. 选择以下值：
+      1. Select的以下值：
 
          **扩展名：**`Core`
 
@@ -190,7 +190,7 @@ ht-degree: 0%
 
          **转换属性名称：**&#x200B;转换属性的名称（例如，`form_completes`）。
 
-         **值：**&#x200B;转换属性的数值（例如`1`跟踪form_completes），或选择现有的[数据元素](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/ui/data-elements)。
+         **值：**&#x200B;转换属性的数值（例如`1`跟踪form_completes），或选择现有的[数据元素](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements)。
 
       1. 单击&#x200B;**保留更改**。
 
