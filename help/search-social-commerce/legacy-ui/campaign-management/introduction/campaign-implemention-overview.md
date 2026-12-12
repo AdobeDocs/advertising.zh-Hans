@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -61,7 +61,7 @@ Adobe与每个广告商合作，建立其广告网络帐户和营销活动。 �
 
       * （仅限百度、Google Ads、[!DNL LY Ads]、Microsoft Advertising和Yandex帐户）将各个组件的数据直接输入到界面中。 对于大多数促销活动和广告类型，您可以在促销活动级别、广告组级别以及单个关键字、投放位置和广告级别创建数据。
 
-      但是，某些营销活动和广告类型需要独特的工作流。 查看有关设置[[!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)、[[!DNL Google Ads] 动态搜索广告](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)、[[!DNL Google Ads] 效果最佳营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)和[[!DNL Google Ads] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)的说明。
+      但是，某些营销活动和广告类型需要独特的工作流。 查看有关设置[[!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)、[[!DNL Google Ads] 动态搜索广告](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)、[[!DNL Google Ads] 效果最佳营销活动](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)和[[!DNL Google Ads] 购物营销活动](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)的说明。
 
    1. （仅限[!DNL Naver]个仅跟踪帐户）上传包含数据的[批量工作表文件](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)，以复制Search、Social和Commerce中的现有促销活动、广告组和关键字，而无需将它们发布到[!DNL Naver]。
 
@@ -75,13 +75,13 @@ Adobe与每个广告商合作，建立其广告网络帐户和营销活动。 �
 
    1. 设置转化跟踪。 根据实施，这可能涉及将转化跟踪标记添加到广告商的网页，和/或为广告商单独收集的转化数据设置每日馈送拖放。
 
-      如果使用Adobe Advertising转化跟踪服务，则可在Search、Social和Commerce中[生成转化跟踪标记](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)，也可使用Adobe Experience Platform[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html?lang=zh-Hans)（以前称为Adobe Experience Platform Launch）中的标记生成该标记。
+      如果使用Adobe Advertising转化跟踪服务，则可在Search、Social和Commerce中[生成转化跟踪标记](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)，也可使用Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html)（以前称为Adobe Experience Platform Launch）中的[标记生成该标记。
 
    1. 验证跟踪的数据。
 
    有关设置跟踪的更多详细信息，请参阅“跟踪”一章。
 
-1. （使用Adobe Analytics的广告商） [集成Adobe Advertising和Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=zh-Hans)，以便他们能够交换数据。
+1. （使用Adobe Analytics的广告商） [集成Adobe Advertising和Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html)，以便他们能够交换数据。
 
 1. （允许Search、Social和Commerce优化竞价、促销活动预算和/或促销活动竞价策略目标；仅[支持的促销活动类型](/help/search-social-commerce/introduction/supported-inventory.md)）[将促销活动分配给项目组合](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)。
 

@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -38,7 +38,7 @@ ht-degree: 2%
 
 当同一产品包含在多个促销活动中时，广告网络首先使用促销活动优先级来确定哪个促销活动（及相关竞价）适用于广告拍卖。 如果所有促销活动具有相同的优先级，则具有最高竞价的促销活动符合条件。
 
-有关[!DNL Google]购物营销活动和广告的更多信息，请参阅[实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)和[Google广告文档](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)。 有关[!DNL Microsoft]购物营销活动的详细信息，请参阅[实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)和[[!DNL Microsoft Advertising] 文档](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)。
+有关[!DNL Google]购物营销活动和广告的更多信息，请参阅[实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)和[Google广告文档](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)。 有关[!DNL Microsoft]购物营销活动的详细信息，请参阅[实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)和[[!DNL Microsoft Advertising] 文档](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)。
 
 >[!NOTE]
 >
@@ -105,13 +105,13 @@ ht-degree: 2%
 
 >[!TIP]
 >
->若要同时创建多个帐户组件，请使用[营销活动批量处理工作表](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)。
+>若要同时创建多个帐户组件，请使用[营销活动批量处理工作表](/help/search-social-commerce/set-up/bulksheets/about.md)。
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
 1. 在数据表上方的工具栏中，单击&#x200B;**[!UICONTROL Create Product Group]**。
 
-1. 选择广告网络、帐户、营销活动和广告组，然后单击&#x200B;**[!UICONTROL Continue]**。
+1. Select广告网络、帐户、营销活动和广告组，然后单击&#x200B;**[!UICONTROL Continue]**。
 
 1. 指定[Google广告产品组设置](#google-ads-product-group-settings)或[Microsoft Advertising产品组设置](#microsoft-advertising-product-group-settings)。
 
@@ -189,11 +189,11 @@ ht-degree: 2%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 选中要为其分配单个约束的每个产品组旁边的复选框。
+1. Select将为其分配单个限制条件的每个产品组旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**。
 
-1. 选择约束。
+1. Select约束。
 
 1. 单击&#x200B;**[!UICONTROL Assign Now]**。
 
@@ -201,7 +201,7 @@ ht-degree: 2%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 选中要从中取消分配约束的每个产品组旁边的复选框。
+1. Select每个产品组旁边的复选框，您将从中取消分配约束。
 
 1. 在批量操作工具栏中，单击&#x200B;**-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**。
 
@@ -215,9 +215,9 @@ ht-degree: 2%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 选中要为其分配标签值的每个产品组旁边的复选框。
+1. Select将为其分配标签值的每个产品组旁边的复选框。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在批量操作工具栏中，单击&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**。
 
@@ -247,13 +247,13 @@ ht-degree: 2%
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 选中将从中删除标签值的每个产品组旁边的复选框。
+1. Select每个产品组旁边的复选框，您将从中删除标签值。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**。
 
-1. 选中要从所选实体中移除的每个分类值旁边的复选框。
+1. Select每个分类值旁边的复选框，以从所选实体中移除。
 
    要选择所有分配的值，请单击&#x200B;**[!UICONTROL Select All]**。 要取消选择所有分配的值，请单击&#x200B;**[!UICONTROL Deselect All]**。
 
@@ -351,6 +351,6 @@ ht-degree: 2%
 
 >[!MORELIKETHIS]
 >
->* [实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [该[!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

@@ -13,7 +13,7 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 0%
@@ -80,7 +80,7 @@ ht-degree: 0%
 
 `Parameters:TimeZone=insert_timezone`
 
-在此位置或在每行的“[!UICONTROL Conversion Time]”列中输入帐户的时区。 使用a\)（仅限[!DNL [!DNL Google Ads]]） [支持的时区ID格式](https://developers.google.com/google-ads/api/data/codes-formats#timezone_ids)或b\)GMT偏移量，如+或 — 和4位数的时间差（例如，纽约为–0500，柏林为+0100，格林尼治标准时间为+000）。
+在此位置或在每行的“[!UICONTROL Conversion Time]”列中输入帐户的时区。 使用a\)（仅限[！DNL [!DNL Google Ads]]） [支持的时区ID格式](https://developers.google.com/google-ads/api/data/codes-formats#timezone_ids)或b\)GMT偏移量，如+或 — 和4位数的时间差（例如，纽约为–0500，柏林为+0100，格林尼治标准时间为+000）。
 
 ### [!DNL Google Ads]的表列和值
 
@@ -110,7 +110,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [为潜在客户实施 [!DNL Google Ads] 增强的转化](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [实施 [!DNL Microsoft Advertising] 增强的脱机转换](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [为潜在客户实施 [!DNL Google Ads] 增强的转化](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [实施 [!DNL Microsoft Advertising] 增强的脱机转换](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [为潜在客户的 [!DNL Google Ads] 增强型转化创建转化操作](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [将搜索、社交和Commerce跟踪的转化量度上传到 [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

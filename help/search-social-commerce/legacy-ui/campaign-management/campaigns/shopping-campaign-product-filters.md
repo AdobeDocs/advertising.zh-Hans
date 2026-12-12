@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '231'
 ht-degree: 22%
@@ -35,13 +35,13 @@ ht-degree: 22%
 
 >[!MORELIKETHIS]
 >
->* [实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [关于购物产品组](product-group-about.md)
 >* [管理购物产品组](product-group-manage.md)
 >* [[!DNL Google Ads] 产品组设置](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/product-group-settings-google.md)
 >* [[!DNL Microsoft Advertising] 产品组设置](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/product-group-settings-microsoft.md)
 >* [[!DNL Google Ads] 库存馈送的购物广告模板设置](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-google-shopping.md)
 >* [[!DNL Microsoft Advertising] 库存馈送的购物广告模板设置](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-microsoft-shopping.md)
->* [&#x200B; [!DNL Google Ads] 批量处理工作表](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)的必需数据
->* [&#x200B; [!DNL Microsoft Advertising] 批量处理工作表](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)的必需数据
+>* [ [!DNL Google Ads] 批量处理工作表](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)的必需数据
+>* [ [!DNL Microsoft Advertising] 批量处理工作表](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)的必需数据
