@@ -40,7 +40,7 @@ ht-degree: 0%
       >
       >您的域必须按[!DNL Google Ads]有机搜索索引编制索引才能定位。 此外，如果域包含多种语言的页面，并且您希望定位所有语言，则请为每个语言创建单独的营销活动。
 
-      如果您不使用网站域来定位广告，则请为每个广告组创建动态搜索目标（请参阅步骤4）。 您可以单独创建目标[](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)或使用[批量工作表](/help/search-social-commerce/set-up/bulksheets/about.md)。
+      如果您不使用网站域来定位广告，则请为每个广告组创建动态搜索目标（请参阅步骤4）。 您可以单独创建目标[&#128279;](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)或使用[批量工作表](/help/search-social-commerce/set-up/bulksheets/about.md)。
 
    1. 在[!UICONTROL Basic Settings]选项卡上，将&#x200B;**[!UICONTROL Campaign Type]**&#x200B;设置为&#x200B;**[!UICONTROL Search Network Only]**（不是显示网络）。
 
@@ -48,7 +48,7 @@ ht-degree: 0%
 
    1. （可选）在[!UICONTROL URL Options]选项卡上配置营销活动级别&#x200B;**[!UICONTROL Tracking Template]**，该级别将覆盖帐户级别跟踪模板，但可以在较低级别覆盖。
 
-      （使用Adobe Analytics但不包含服务器端跟踪的广告商）要包含对Search、Social和Commerce中指向[!DNL Analytics]的数据馈送的跟踪，请将AMO ID跟踪代码添加到帐户级别[!UICONTROL Landing Page Suffix]，从而将该代码附加到最终URL中。 较低级别的后缀将覆盖帐户级别的后缀，因此请将AMO ID包含在任何覆盖的后缀中。 查看 [!DNL Analytics]](/help/integrations/analytics/ids.md)使用的[Adobe Advertising ID。
+      （使用Adobe Analytics但不包含服务器端跟踪的广告商）要包含对Search、Social和Commerce中指向[!DNL Analytics]的数据馈送的跟踪，请将AMO ID跟踪代码添加到帐户级别[!UICONTROL Landing Page Suffix]，从而将该代码附加到最终URL中。 较低级别的后缀将覆盖帐户级别的后缀，因此请将AMO ID包含在任何覆盖的后缀中。 查看 [!DNL Analytics]&#x200B;[&#128279;](/help/integrations/analytics/ids.md)使用的Adobe Advertising ID。
 
 1. [在营销活动中创建一个广告组](/help/search-social-commerce/manage/ad-groups/ad-group-manage.md#ad-group-create)，包括以下步骤：
 

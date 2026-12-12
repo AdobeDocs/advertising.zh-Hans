@@ -49,7 +49,7 @@ ht-degree: 0%
 
    1. （可选） [创建子产品组](/help/search-social-commerce/manage/product-groups-manage.md#product-group-create-child)。
 
-   1. （可选）创建包含[促销行的[产品广告](/help/search-social-commerce/manage/ads/ad-manage.md#ad-create)，以使其可能包含在广告组中的每个购物广告](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md)中。
+   1. （可选）创建包含[&#128279;](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md)促销行的[产品广告](/help/search-social-commerce/manage/ads/ad-manage.md#ad-create)，以使其可能包含在广告组中的每个购物广告中。
 
       Microsoft Advertising会为每个广告动态生成广告副本和登陆页面URL。
 
