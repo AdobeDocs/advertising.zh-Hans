@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
-source-wordcount: '1327'
+source-wordcount: '1307'
 ht-degree: 0%
 ---
 # 用户界面的组织方式
@@ -119,7 +119,7 @@ ht-degree: 0%
 
   * **[!UICONTROL Extensions]**&#x200B;列出并管理您的标注扩展、站点链接扩展以及广告扩展和帐户实体之间的关联。
 
-  * **[!UICONTROL Products]**&#x200B;打开现有商家中心帐户和产品的只读视图。 要添加商家中心帐户，请使用旧版[!UICONTROL Campaigns] > [!UICONTROL Products]视图。 通过单击[[!UICONTROL Switch to Old UI]按钮](/help/search-social-commerce/getting-started/ui-switch.md)返回到旧版用户界面。
+  * **[!UICONTROL Products]**&#x200B;查看产品数据。 在[!UICONTROL Accounts]选项卡上，[创建和管理商家中心帐户](/help/search-social-commerce/library/merchant-account-manage.md)。
 
 <!--
  What's happening to these?

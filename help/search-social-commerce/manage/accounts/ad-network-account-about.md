@@ -9,7 +9,7 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -50,4 +50,4 @@ ht-degree: 0%
 >* [管理用于数据上载的广告网络帐户](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
 >* [仅管理 [!DNL Naver] 帐户以进行跟踪](/help/search-social-commerce/manage/accounts/template-account-manage.md)
 >* [实施 [!DNL Naver] 仅跟踪帐户](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
->* [管理商家中心帐户](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
+>* [管理商家中心帐户](/help/search-social-commerce/library/merchant-account-manage.md)

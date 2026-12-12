@@ -39,7 +39,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 01833c3eb7dca74e88a721356bf9653630280087
+source-git-commit: eadada710eba50c01d89543fbda44dcc1de6295a
 workflow-type: tm+mt
 source-wordcount: '8685'
 ht-degree: 0%
@@ -73,7 +73,7 @@ ht-degree: 0%
 | 2026年4月29日 | [!UICONTROL Conversions] | 您现在可以在DSP中管理Adobe Advertising为贵组织跟踪的所有转化指标。 这些量度仍可以在Advertising Search、Social和Commerce中使用，以便在该处的报表和优化中使用。 | 请参阅&quot;[管理转化](/help/dsp/admin/conversion-metrics-manage.md)&quot;。 |
 | | [!UICONTROL Custom Objectives] | 您现在可以在DSP中创建和管理用于自定义目标的目标。 | 请参阅&quot;[管理自定义目标](/help/dsp/admin/custom-objectives-manage.md)&quot;。 |
 | 2026年4月8日 | [!UICONTROL Insights] | 已重命名[!UICONTROL Audience Analysis]选项卡上[!UICONTROL Audience Funnel Analysis]insight的指标。 | 请参阅“[关于见解](/help/dsp/campaign-management/insights/insights-about.md)”。 |
-| 2026年4月7日 | 人工智能辅助的文档搜索 | 使用新的AI聊天界面在[Advertising DSP指南](/help/dsp/home.md)和（使用Advertising Creative的广告商）[Advertising Creative指南](/help/creative/home.md)中搜索概念和操作方法内容。 响应包括引文以及其他提示和跟进问题，可帮助您优化查询并查找更多信息。 | 请参阅“[使用AI辅助聊天搜索产品文档](/help/dsp/agent-chat.md)”。 |
+| 2026年4月7日 | 人工智能辅助的文档搜索 | 使用新的AI聊天界面在[Advertising DSP指南](/help/dsp/home.md)和（使用Advertising Creative的广告商）[Advertising Creative指南](/help/creative/home.md)中搜索概念和操作方法内容。 响应包括引文以及其他提示和跟进问题，可帮助您优化查询并查找更多信息。 | 请参阅“[使用AI辅助聊天搜索产品文档](/help/dsp/ai-assistant/documentation-search.md)”。 |
 | 2026年3月25日 | [!UICONTROL Insights] | 新的[!UICONTROL Audience Analysis]见解在投放位置级别显示受众区段定向的有效性：区段大小随时间变化的趋势以及每日竞价funnel细分。 | 请参阅“[关于见解](/help/dsp/campaign-management/insights/insights-about.md)”。 |
 | 2026年3月16日 | 第一方受众源、通用ID | 除了经过哈希处理的电子邮件地址之外，您现在还可以使用与[the [!DNL Adobe Real-Time CDP]](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=zh-Hans)（属于Adobe Experience Platform的一部分）的DSP集成，将您的Cookie和移动广告ID转换为通用的ID，以用于定向广告。 以前，只能转换经过哈希处理的电子邮件地址。<br><br>要使用此新功能，请在Experience Platform中使用新的“[Adobe Advertising DSP连接](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/catalog/advertising/adobe-advertising-cloud-connection)”。 旧版连接（仅支持经过哈希处理的电子邮件地址）已重命名为“[旧版Adobe Advertising Cloud DSP连接](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/catalog/advertising/adobe-advertising-cloud-connection-legacy)”。<br><br>如果您当前使用的是旧版连接，则无需立即进行任何更改。 但是，旧版连接最终将被删除。 | 请参阅“[将用户ID从 [!DNL Adobe Real-Time CDP] 转换为通用ID](/help/dsp/audiences/sources/source-adobe-rtcdp.md)”、“[关于第一方受众源](/help/dsp/audiences/sources/source-about.md)”和“[管理受众源以激活通用ID受众](/help/dsp/audiences/sources/source-manage.md)”。 |
 | 2026年1月21日 | Adobe GenStudio for Performance Marketing | （使用Advertising Creative的广告商）使用[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/zh-hans/docs/genstudio-for-performance-marketing/user-guide/home)的广告商现在可以将GenStudio中的展示广告体验导入您的创意库。 您可以将导入的创意包含在Advertising Creative体验中，然后将[!DNL Creative]体验作为投放位置导出到DSP。 | 请参阅Advertising Creative帮助： &quot;[关于您的创意库](/help/creative/creative-libraries/creative-libraries-about.md)&quot;和&quot;[将标准创意添加到创意库](/help/creative/creative-libraries/creative-add-standard.md)&quot;。 |

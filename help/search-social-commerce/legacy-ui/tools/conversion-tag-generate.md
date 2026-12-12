@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->新转化标记中的每个量度都会自动列在[!UICONTROL Admin] > [!UICONTROL Conversions]中，即使它未实施或它所处的网页未收到任何点击也是如此。 此行为不同于手动或其他位置创建的标记中的量度行为，这些标记不会在[!UICONTROL Admin] > [!UICONTROL Conversions]中列出，直到其所在的某个网页收到点击为止。 但是，在所有情况下，每个量度最初都从项目组合目标、报表和视图中排除，直到您明确提供它们。 在将量度添加到项目组合目标之前，请考虑先使量度可用，并将它们添加到报表以验证何时收到点击量。
+>新转化标记中的每个量度都会自动列在[!UICONTROL Goals] > [!UICONTROL Conversions]中，即使它未实施或它所处的网页未收到任何点击也是如此。 此行为不同于手动或其他位置创建的标记中的量度行为，这些标记不会在[!UICONTROL Admin] > [!UICONTROL Conversions]中列出，直到其所在的某个网页收到点击为止。 但是，在所有情况下，每个量度最初都从项目组合目标、报表和视图中排除，直到您明确提供它们。 在将量度添加到项目组合目标之前，请考虑先使量度可用，并将它们添加到报表以验证何时收到点击量。
 
 ### Adobe Advertising转换标记设置 {#conversion-tag-settings}
 
@@ -158,7 +158,7 @@ ht-degree: 0%
 
    1. 在Event Configuration部分：
 
-      1. 选择以下值：
+      1. Select的以下值：
 
          **扩展名：**`Core`
 

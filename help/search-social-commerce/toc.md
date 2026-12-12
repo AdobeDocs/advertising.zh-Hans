@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '2449'
+source-wordcount: '2398'
 ht-degree: 2%
 ---
 # Advertising 搜索、社交和 Commerce 指南 {#search-social-commerce}
@@ -147,6 +147,13 @@ ht-degree: 2%
       + [[!DNL Microsoft Advertising]关键字设置](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex]关键字设置](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [管理购物产品组](/help/search-social-commerce/manage/product-groups-manage.md)
+  + 使用独特工作流实施营销活动、广告和转化 {#special-workflows}
+    + [为潜在客户实施 [!DNL Google Ads] 增强型转化](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [实施 [!DNL Google Ads] 动态搜索广告](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [实施 [!DNL Google Ads] 效果最佳的营销活动](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [为离线转换实施 [!DNL Microsoft Advertising] 增强型转换](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + 报告 {#reports}
   + [Advertising insights](/help/search-social-commerce/reports/insights.md)
   + 计划报表 {#scheduled}
@@ -216,8 +223,8 @@ ht-degree: 2%
         + [模型精度报表设置](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [管理报表模板](/help/search-social-commerce/reports/report-templates-manage.md)
     + [通过FTP访问报表](/help/search-social-commerce/reports/ftp-reports.md)
-    + [归因规则的计算方式](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [关于自定义报表的常见问题解答](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [归因规则的计算方式](/help/search-social-commerce/reports/attribution-rules.md)
+    + [关于自定义报表的常见问题解答](/help/search-social-commerce/reports/faqs-report.md)
   + [管理电子表格报表源](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [查看更改历史记录日志](/help/search-social-commerce/reports/history-logs.md)
 + 计划 {#plan}
@@ -276,6 +283,7 @@ ht-degree: 2%
     + [管理共享站点链接扩展](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [管理 [!DNL Google Ads] 共享的标注扩展](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [管理广告扩展关联](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [管理商户中心帐户](/help/search-social-commerce/library/merchant-account-manage.md)
 + 跟踪 {#tracking}
   + [关于跟踪](/help/search-social-commerce/tracking/tracking-about.md)
   + 点击跟踪 {#click-tracking}
@@ -300,7 +308,6 @@ ht-degree: 2%
     + [搜索、社交和Commerce中的[!DNL Microsoft Advertising]转化数据](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertising转化跟踪 {#advertising-conversion-tracking}
       + [关于Adobe Advertising转化跟踪标记](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [生成和实施Adobe Advertising转换标记](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [JavaScript转化跟踪标记版本3](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [JavaScript转化跟踪标记版本2的格式](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [图像转换跟踪标记的格式](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -448,13 +455,6 @@ ht-degree: 2%
           + [从馈送生成的将营销活动数据发布到广告网络](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [停止库存馈送数据的发布作业](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [从馈送生成的数据的状态](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + 使用独特工作流实施营销活动、广告和转化{#special-workflows}
-        + [为潜在客户实施 [!DNL Google Ads] 增强型转化](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [实施 [!DNL Google Ads] 动态搜索广告](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [实施 [!DNL Google Ads] 效果最佳的营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [实施 [!DNL Google Ads] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [为离线转换实施 [!DNL Microsoft Advertising] 增强型转换](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [实施 [!DNL Microsoft Advertising] 购物营销活动](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [手动同步广告网络数据](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [将营销活动分配给项目组合](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [从项目组合中删除营销活动](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -563,8 +563,6 @@ ht-degree: 2%
           + [删除电子表格报表源](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [电子表格报表馈送设置](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [通过FTP访问报表](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [归因规则的计算方式](/help/search-social-commerce/reports/attribution-rules.md)
-      + [关于自定义报表的常见问题解答](/help/search-social-commerce/reports/faqs-report.md)
     + 通知 {#notifications}
       + [关于通知](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [查看您的通知](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)

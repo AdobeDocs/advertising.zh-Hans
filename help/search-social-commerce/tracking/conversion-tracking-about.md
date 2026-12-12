@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # 搜索、社交和Commerce的转化跟踪选项
 
 搜索、社交和Commerce可以使用转化数据，并通过以下方式进行跟踪：
 
-* **Adobe Advertising跟踪的转化：**&#x200B;广告商在每个转化页面上插入一个Adobe Advertising转化跟踪标记。 标记将转化数据发送到跟踪服务器。 您可以使用旧版第三方像素或更新的第一方像素。 请参阅“[每个转化跟踪方法的比较](#conversion-tracking-comparison)”。
+* **Adobe Advertising跟踪的转化：**&#x200B;广告商在每个转化页面上插入一个Adobe Advertising转化跟踪标记。 标记将转化数据发送到跟踪服务器。 您可以使用旧版第三方像素或更新的第一方像素。 请参阅“[每个转化跟踪方法的比较](#conversion-tracking-comparison)”和“[生成并实施Adobe Advertising转化跟踪标记](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)”。
 
 * **Adobe Analytics转化：**&#x200B;广告商对所有转化都使用Adobe Analytics跟踪。 此选项需要Adobe Advertising-Adobe Analytics集成。 有关详细信息，请参阅&quot;[Adobe Analytics转化跟踪](conversion-tracking-analytics.md)&quot;。
 

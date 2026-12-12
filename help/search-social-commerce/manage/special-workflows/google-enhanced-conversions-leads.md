@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 # 为潜在客户实施[!DNL Google Ads]增强型转化
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 在Search、Social和Commerce中，您可以：
 
-* 查看潜在客户的现有增强型转化。<!-- Where is this? -->
+* [在[!UICONTROL Other Networks]选项卡上的[!UICONTROL Goals] > [!UICONTROL Conversions]中查看潜在客户](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)的现有增强型转化。
 
   搜索、社交和Commerce每天在广告商所在时区的05:00同步您现有的潜在客户增强转化。
 
@@ -52,19 +52,19 @@ ht-degree: 0%
 
    1. 打开帐户的转换设置。
 
-   1. 选择潜在客户的增强转化选项，并接受服务条款。
+   1. Select为潜在客户提供了增强的转化选项，并接受服务条款。
 
-   1. 选择使用[!DNL Google]标记还是[!DNL Google Tag Manager]创建转化标记。
+   1. Select是使用[!DNL Google]标记还是[!DNL Google Tag Manager]创建转化标记。
 
 1. 配置并实施标记以跟踪转化操作。
 
    有关说明，请参阅[!DNL Google Ads]帮助以使用 [!DNL Google] 标记[&#128279;](https://support.google.com/google-ads/answer/11021502)为潜在客户[创建增强型转化标记，或使用 [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11347292)为创建标记。
 
-1. 为[搜索、社交和Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)或[Google广告](https://support.google.com/google-ads/answer/12216226)中的潜在客户创建增强型转化操作。
+1. 为[搜索、社交和Commerce](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)或[Google广告](https://support.google.com/google-ads/answer/12216226)中的潜在客户创建增强型转化操作。
 
-   如果您在Search、Social和Commerce中创建转换操作，请将&#x200B;**转换类型**&#x200B;指定为&#x200B;*导入转换*&#x200B;或&#x200B;*导入。*
+   如果您在Search、Social和Commerce中创建转换操作，请选择&#x200B;**[!UICONTROL Create Conversion]**&#x200B;作为&#x200B;**[!UICONTROL Setup Method]**，选择&#x200B;**[!UICONTROL Import conversion]**&#x200B;作为&#x200B;**[!UICONTROL Type of conversions]**。 您可以为单个[!DNL Google Ads]帐户创建转换操作，而不是为经理帐户级别创建转换操作。
 
-1. 根据需要，经常上传第一方数据（包括经过哈希处理的电子邮件地址或电话号码）以归因于指定帐户的转化。 您可以从[搜索、社交和Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)中或使用[!DNL Google Data Manager]完成此步骤。
+1. 根据需要，经常上传第一方数据（包括经过哈希处理的电子邮件地址或电话号码）以归因于指定帐户的转化。 您可以从[搜索、社交和Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)中或使用[!DNL Google Data Manager]完成此步骤。
 
    * 在Search、Social和Commerce中，您可以下载[!DNL Microsoft Excel]格式的模板，输入转化数据并将文件保存在本地，然后上传编辑后的文件。 该模板包含列，用于指示是否征得用户同意将数据上传到[!DNL Google]以用于广告和广告个性化。
 
@@ -74,5 +74,5 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [为潜在客户的 [!DNL Google Ads] 增强型转化创建转化操作](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
->* [上载离线转化数据以进行增强型转化](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [为潜在客户的 [!DNL Google Ads] 增强型转化创建转化操作](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+>* [上载离线转化数据以进行增强型转化](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
