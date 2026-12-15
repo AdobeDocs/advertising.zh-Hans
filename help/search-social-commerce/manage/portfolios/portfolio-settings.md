@@ -20,14 +20,16 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 18a22fe3c29c3c318a18956dab68dd26514cf0e8
 workflow-type: tm+mt
-source-wordcount: '48'
+source-wordcount: '61'
 ht-degree: 0%
 ---
 # （新UI） Portfolio设置
 
 *Beta功能*
+
+有关竞价策略对项目组合类型的描述和优化的支持，请参阅“[关于项目组合](portfolio-about.md#optimization-by-bid-strategy)”。
 
 有关项目组合设置的更多信息，请参阅可在搜索、社交和Commerce中找到的“优化指南” 。
 

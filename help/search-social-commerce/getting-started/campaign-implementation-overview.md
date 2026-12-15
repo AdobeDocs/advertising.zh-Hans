@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # 设置广告网络帐户和营销活动
@@ -81,7 +81,7 @@ ht-degree: 0%
 
    确认成本、点击和转化数据可用于每个营销活动。 将转化数据与相应的源进行比较，包括在适用的情况下[!DNL Google Ads]和[!DNL Microsoft Advertising]。 在比较报表时，请使用一致的日期范围和归因设置。
 
-   对于新的项目组合，[激活它](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集和建模数据。 在启用优化之前验证数据和项目组合设置。
+   对于新的项目组合，[激活它](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集和建模数据。 在启用优化之前验证数据和项目组合设置。 请参阅“[建立项目组合绩效基准](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)”。
 
 1. **（可选）启动项组合优化。**
 

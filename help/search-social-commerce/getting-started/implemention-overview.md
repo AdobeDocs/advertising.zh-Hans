@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -95,7 +95,7 @@ ht-degree: 0%
       >
       >搜索、Social和Commerce仍会跟踪和报告未分配到项目组合的活动数据，但不会为他们提供优化。
 
-   1. 在有足够的数据可用于创建基线后，团队可以[将项目组合状态更改为已优化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 允许Search、Social和Commerce根据项目组合类型和营销活动竞价策略优化项目组合的竞价、预算和/或竞价策略目标。
+   1. 在有足够的数据可用以[建立基线](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)后，团队可以[将项目组合状态更改为已优化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 允许Search、Social和Commerce根据项目组合类型和营销活动竞价策略优化项目组合的竞价、预算和/或竞价策略目标。
 
    有关优化支持和项目组合状态，请参阅&quot;[关于项目组合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;。
 

@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Insights
   - id: ebef6e6f-6552-40b6-b842-0c5256698a4e
     internal-label: Predictive modeling
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '776'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # 关于Adobe Advertising Search、Social和Commerce
@@ -45,7 +45,7 @@ ht-degree: 0%
 
 根据您的职责，您可以查看项目组合绩效模拟（使用预测建模来标识最佳支出点）和详细的预测准确度报表。 所有用户都可以使用支出推荐工具来识别项目组合间的最佳预算分配。
 
-有关更多信息，请参阅优化指南中的项目组合一章，该指南可在Search、Social和Commerce中使用。
+有关详细信息，请参阅“[关于项目组合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)”和“[启动和管理项目组合概述](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)”。
 
 ## 广告管理界面
 

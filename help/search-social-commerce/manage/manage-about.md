@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '789'
 ht-degree: 0%
 ---
 # 关于管理营销活动和项目组合
@@ -61,6 +61,8 @@ Portfolio分配是可选的。 您可以跟踪和报告营销活动，而无需�
 
 有关详细的设置顺序，请参阅“[设置广告网络帐户和营销活动](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)”。
 
+有关项目组合设置和启动，请参阅“[启动和管理项目组合概述](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)”。
+
 ## 监测营销活动和项目组合绩效 {#monitor-performance}
 
 客户团队、代理或广告商负责根据服务协议条款监控绩效并进行调整。 常规：
@@ -76,6 +78,8 @@ Portfolio分配是可选的。 您可以跟踪和报告营销活动，而无需�
 * 使用[模拟](/help/search-social-commerce/plan/simulations/simulation-about.md)（如果可用）来评估不同支出级别的预测效果。
 
 * 调查报告的转化与源数据之间的差异。 请参阅相关链接中[!DNL Google Ads]和[!DNL Microsoft Advertising]转化数据的指南。
+
+有关特定于项目组合的监控和调整指导，请参阅“[监控和管理项目组合性能](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)”。
 
 ## 调整营销活动和项目组合
 

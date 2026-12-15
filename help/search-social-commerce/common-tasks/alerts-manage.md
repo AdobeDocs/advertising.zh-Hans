@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
+source-git-commit: 6254e9c53aecc39b28ce288927d3647655f84f1a
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1867'
 ht-degree: 0%
 ---
 # （新UI）管理自定义警报
@@ -26,6 +26,33 @@ ht-degree: 0%
 * 警报列在[!UICONTROL Custom Alert Templates]面板的[!UICONTROL Triggered Alerts]选项卡中。<!-- Not available as of 5/22 for alerts triggered the day before:  A downloadable report is available for ten days after the alert is triggered. -->
 
 <!-- This doesn't seem to be true as of 5/22 -- check on this behavior:    * The alert is listed in the [!UICONTROL Notifications] center in the applicable entity view, which is available from the right toolbar. Notifications remain in the [!UICONTROL Notifications] center unless you delete them or mark them as read. -->
+
+## 示例用例
+
+使用以下示例确定性能问题和帐户配置差距。 将示例阈值替换为适用于您的业务的值，然后选择表示目标的转化量度。
+
+[!UICONTROL Alert me when]下可用的列取决于广告商和[!UICONTROL What entity to monitor?]下选择的实体。 仅使用该实体可用的列和运算符。 对于CPA、ROI或跟踪率等计算量度，请选择现有量度，或者先[创建自定义量度](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md)，并确认该量度显示在条件列表中。 不能直接在警报条件中输入公式。
+
+使用AND连接警报中的所有条件。 要在满足多个条件中的任何一个时触发警报，请为每个条件创建单独的警报模板。
+
+在下面的表达式中，*X*&#x200B;表示您的阈值，*转化*&#x200B;表示您选择的转化量度。 表达式汇总了要在UI中选择的条件；它们不是要输入的公式。
+
+| 用例 | 要监视的实体 | 示例条件和数据窗口 | 用途 |
+|---|---|---|---|
+| 高CPA或低ROI | [!UICONTROL Campaign]或[!UICONTROL Ad Group] | CPA `>` *X*<br>&#x200B;单独的警报： ROI `<` *X*<br>&#x200B;窗口： [!UICONTROL Last 7 Days]或具有足够转化率的其他范围。 将每个阈值与所选量度的定义和单位进行匹配。 | 识别未达到效率目标的促销活动或广告组。 对于没有转换的支出，请使用“没有转换的高成本”示例，而不是使用零分母的CPA比率。 |
+| 无需转换的高成本 | [!UICONTROL Campaign]或[!UICONTROL Ad Group] | [!UICONTROL Cost] `>` *X*&#x200B;和&#x200B;*转化* `= 0`<br>窗口： [!UICONTROL Last 7 Days]。 | 识别未产生所需转化的支出。 |
+| 品牌流量的CPC较高 | [!UICONTROL Campaign]、[!UICONTROL Ad Group]或[!UICONTROL Keyword] | [!UICONTROL CPC] `>` *X*&#x200B;和名称`contains "brand"`<br>窗口： [!UICONTROL Last 7 Days]。 将名称条件替换为品牌命名约定或可用的标签分类条件。 | 识别品牌流量不断上升的点击成本。 使用能可靠区分品牌流量的命名约定或标签。 |
+| 不进行转换的关键字点击次数 | [!UICONTROL Keyword] | [!UICONTROL Clicks] `>` *X*&#x200B;和&#x200B;*转化* `= 0`<br>窗口： [!UICONTROL Last 7 Days]。 | 识别吸引点击而不产生所需转化次数的关键字。 |
+| 无点击的关键字展示 | [!UICONTROL Keyword] | [!UICONTROL Impressions] `>` *X*&#x200B;和[!UICONTROL Clicks] `= 0`<br>窗口： [!UICONTROL Last 7 Days]。 | 识别具有曝光但没有点进活动的关键字。 |
+| 无成本的广告展示次数 | [!UICONTROL Ad] | [!UICONTROL Impressions] `>` *X*&#x200B;和[!UICONTROL Cost] `= 0`<br>窗口： [!UICONTROL Last 7 Days]。 | 识别具有展示次数但没有记录成本的广告。 查看点击量和点进率以评估参与。 |
+| 无花费的活动营销活动 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active`和[!UICONTROL Cost] `= 0`<br>窗口： [!UICONTROL Yesterday]。 | 识别意外的非活动状态。 根据情况调查投放、批准、预算、计费和数据同步。 |
+| 不进行转换的活动营销活动 | [!UICONTROL Campaign] | 对于转化量较低的营销活动，[!UICONTROL Status] `= active`和&#x200B;*转化* `= 0`<br>窗口： [!UICONTROL Yesterday]或[!UICONTROL Last 7 Days]。 | 确定可能的投放、网站或跟踪问题。 在得出结论之前，请查看流量和正常转化量。 |
+| Adobe Analytics实例数与点击数之比较低 | [!UICONTROL Campaign] | 实例点击率`< 0.5`和[!UICONTROL Clicks] `> 0`<br>窗口： [!UICONTROL Yesterday]。 首先使用可用的[!DNL Analytics]实例度量为`instances / clicks`创建自定义数值度量。 | 标记低于50%的比率以进行调查。 使用实际导入的量度名称，并确认自定义量度可用作警报条件。 |
+| 无Adobe Analytics页面查看 | [!UICONTROL Campaign] | 页面查看次数`= 0`<br>窗口： [!UICONTROL Yesterday]。 需要作为警报条件可用的导入的[!DNL Analytics]页面查看量度。 | 识别没有记录页面查看次数的营销活动。 审查流量和数据可用性，以区分非活动状态与可能的网站或跟踪问题。 |
+| 没有项目组合的活动营销活动 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active`和[!UICONTROL Portfolio] `=` [!UICONTROL unassigned]。 | 确定可能需要分配给项目组合的营销活动。 审查缺少分配是否是故意的。 |
+| 无标签的活动营销活动 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active`和标签分类`=` [!UICONTROL unassigned]。 要求分类列和运算符可用。 | 识别可能导致报表分段不完整的缺失标签。 为您需要单独检查的每个分类创建单独的模板。 |
+
+对于使用转化或[!DNL Analytics]量度的示例，在选择数据窗口和通知时间时，允许正常报告和归因延迟。 警报标识匹配条件；它不会确定问题的原因。
 
 ## [!UICONTROL Custom Alerts]视图
 

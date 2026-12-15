@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '1020'
 ht-degree: 0%
@@ -41,7 +41,7 @@ ht-degree: 0%
 
 * 两个圆环图，显示支出和预期收入，或按投资组合显示点击分布： 1\)当前支出目标和2\)提议支出目标。
 
-* 每个项目组合的条形图，其中显示所有选定项目组合或建议的总支出目标的当前总每日支出目标时，显示建议的每日支出（成本）和预测的收入分配或点击分配。 您可以选择将推荐的支出目标应用于所选项目组合，这会对下一个竞价执行周期的竞价产生影响。
+* 每个项目组合的条形图，其中显示所有选定项目组合或建议的总支出目标的当前总每日支出目标时，显示建议的每日支出（成本）和预测的收入分配或点击分配。 您可以选择将推荐的支出目标应用于所选项目组合，这会影响[下一个竞价执行周期](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)中的竞价。
 
 ## 可用操作
 
@@ -59,11 +59,11 @@ ht-degree: 0%
 
    1. 单击&#x200B;**[!UICONTROL Select Objective]**。
 
-   1. 选择项目组合目标。
+   1. Select组合目标。
 
-   1. 选择货币。
+   1. Select是货币。
 
-   1. （可选）选择组合支出策略以进一步筛选组合列表。
+   1. （可选）Select组合支出策略以进一步筛选组合列表。
 
    1. Select每个要包含的项目组合旁边的复选框。
 
@@ -87,11 +87,11 @@ ht-degree: 0%
 
 1. 使用选定项目组合的当前组合预算查看数据：
 
-   1. 选择项目组合目标。
+   1. Select组合目标。
 
-   1. 选择货币。
+   1. Select是货币。
 
-   1. （可选）选择组合支出策略以进一步筛选组合列表。
+   1. （可选）Select组合支出策略以进一步筛选组合列表。
 
    1. Select每个要包含的项目组合旁边的复选框。 要选择所有项目组合，请选中[!UICONTROL Portfolios]旁边的复选框。
 
@@ -116,7 +116,7 @@ ht-degree: 0%
 
 1. [为具有每日预算的一个或多个项目组合生成支出推荐报告](#spend-recommendations-generate)。
 
-1. 选中要应用建议支出目标的每个项目组合旁边的复选框。 要选择所有项目组合，请选中&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁边的复选框。
+1. Select要应用建议支出目标的每个项目组合旁边的复选框。 要选择所有项目组合，请选中&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁边的复选框。
 
 1. 单击&#x200B;**[!UICONTROL Apply Selected Recommendations]**。
 
@@ -133,7 +133,7 @@ ht-degree: 0%
 
 1. [为具有每日预算的一个或多个项目组合生成支出推荐报告](#spend-recommendations-generate-legacy)。
 
-1. 选中要应用建议支出目标的每个项目组合旁边的复选框。 要选择所有项目组合，请选中&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁边的复选框。
+1. Select要应用建议支出目标的每个项目组合旁边的复选框。 要选择所有项目组合，请选中&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁边的复选框。
 
 1. 单击&#x200B;**[!UICONTROL Apply Selected Recommendations]**。
 

@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2398'
+source-wordcount: '2420'
 ht-degree: 2%
 ---
 # Advertising 搜索、社交和 Commerce 指南 {#search-social-commerce}
@@ -80,14 +80,18 @@ ht-degree: 2%
   + [关于管理营销活动和项目组合](/help/search-social-commerce/manage/manage-about.md)
   + 项目组合 {#portfolios}
     + [关于项目组合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)
-    + [管理项目组合组](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
+    + [启动和管理项目组合概述](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)
     + [创建项目组合](/help/search-social-commerce/manage/portfolios/portfolio-create.md)
     + [复制项目组合](/help/search-social-commerce/manage/portfolios/portfolio-duplicate.md)
     + [编辑项目组合详细信息](/help/search-social-commerce/manage/portfolios/portfolio-edit.md)
     + [使用批量工作表文件批量编辑项目组合设置](/help/search-social-commerce/manage/portfolios/portfolio-bulksheets.md)
     + [重命名项目组合](/help/search-social-commerce/manage/portfolios/portfolio-rename.md)
-    + [更改项目组合的状态](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
     + [Portfolio设置](/help/search-social-commerce/manage/portfolios/portfolio-settings.md)
+    + [建立项目组合绩效基准](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)
+    + [更改项目组合的状态](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
+    + [监控和管理产品组合性能](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)
+    + [项目组合的自动竞价周期](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)
+    + [管理项目组合组](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
     + [从[!UICONTROL Portfolios]视图运行并下载模拟](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
     + [在[!UICONTROL Portfolios]视图中查看性能图](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
     + [查看项目组合绩效详细信息](/help/search-social-commerce/manage/portfolios/portfolio-details.md)

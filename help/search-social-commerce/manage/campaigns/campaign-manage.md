@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2401'
+source-wordcount: '2392'
 ht-degree: 0%
 ---
 # 管理营销活动
@@ -110,7 +110,7 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
    * 将光标悬停在实体名称上并单击&#x200B;**[!UICONTROL ...]>[!UICONTROL Edit]**。
 
-   * 选中营销活动旁边的复选框。 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Edit]**。
+   * Select营销活动旁边的复选框。 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Edit]**。
 
 1. 编辑[百度](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md)、[ChatGPT广告](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)、[Google广告](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)、[LY广告](/help/search-social-commerce/manage/campaigns/campaign-settings-ly.md)、<!-- [Meta Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-meta.md), --> [Microsoft Advertising](/help/search-social-commerce/manage/campaigns/campaign-settings-microsoft.md)或[Yandex](/help/search-social-commerce/manage/campaigns/campaign-settings-yandex.md)营销活动设置。
 
@@ -150,7 +150,7 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
    * 将光标悬停在促销活动行上并单击&#x200B;**[!UICONTROL ...]>[!UICONTROL Delete]**。
 
-   * 将光标悬停在促销活动行上，然后单击[!UICONTROL Status]列旁边的![编辑](/help/search-social-commerce/assets/edit.png "编辑")。 选择&#x200B;**[!UICONTROL Deleted]**。
+   * 将光标悬停在促销活动行上，然后单击[!UICONTROL Status]列旁边的![编辑](/help/search-social-commerce/assets/edit.png "编辑")。 Select **[!UICONTROL Deleted]**。
 
 ## 将营销活动分配给项目组合 {#campaign-portfolio}
 
@@ -166,11 +166,11 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中要分配给单个项目组合的每个营销活动旁边的复选框。
+1. Select每个营销活动旁边的复选框，以分配给单个项目组合。
 
 1. 在批量操作工具栏中，单击&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Existing Portfolio]**。
 
-1. 选择项目组合。
+1. Select项目组合。
 
 1. 单击&#x200B;**[!UICONTROL Assign Now]**。
 
@@ -178,7 +178,7 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中要为其创建新项目组合的每个营销活动旁边的复选框。
+1. Select要为其创建新项目组合的每个营销活动旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL New Portfolio]**。
 
@@ -196,11 +196,11 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 该操作将记录在该项目组合的更改历史记录中。
 
-有关优化的更多信息，请参阅优化指南，该指南可从搜索、社交和Commerce中获取。
+有关优化的详细信息，请参阅“[关于项目组合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)”。
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Portfolios]**。
 
-1. 选中项目组合旁边的复选框。
+1. Select组合旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Edit]**。
 
@@ -230,11 +230,11 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中要为其分配单个限制条件的每个营销活动旁边的复选框。
+1. Select将为其分配单个限制条件的每个营销活动旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**。
 
-1. 选择约束。
+1. Select约束。
 
 1. 单击&#x200B;**[!UICONTROL Assign Now]**。
 
@@ -242,13 +242,13 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在&#x200B;**[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**&#x200B;中，选择帐户组件视图。
 
-1. 选中每个相关行旁边的复选框。
+1. Select每个相关行旁边的复选框。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在数据表上方的工具栏中，单击&#x200B;**[!UICONTROL More]**，然后单击&#x200B;**[!UICONTROL Assign]** > **[!UICONTROL Constraint]**。
 
-1. 选择适用的约束。
+1. Select适用的限制。
 
 1. （可选）输入其他详细信息：
 
@@ -262,7 +262,7 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中要从中取消分配约束的每个营销活动旁边的复选框。
+1. Select每个营销活动旁边的复选框，您将从中取消分配约束。
 
 1. 在批量操作工具栏中，单击&#x200B;**-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**。
 
@@ -276,9 +276,9 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在&#x200B;**[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**&#x200B;中，选择帐户组件视图。
 
-1. 选中要从中移除约束的每个元件旁边的复选框。
+1. Select要从中移除约束的每个组件旁边的复选框。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在数据表上方的工具栏中，单击&#x200B;**[!UICONTROL More]**，然后单击&#x200B;**[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**。
 
@@ -294,11 +294,11 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中要为其分配单个目标限制条件的每个营销活动旁边的复选框。
+1. Select将为其分配单个目标限制条件的每个营销活动旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Target Constraint]**。
 
-1. 选择约束。
+1. Select约束。
 
 1. 单击&#x200B;**[!UICONTROL Assign Now]**。
 
@@ -306,7 +306,7 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中每个营销活动旁边的复选框，您将从中取消分配目标限制。
+1. Select每个营销活动旁边的复选框，您将从中取消分配Target限制。
 
 1. 在批量操作工具栏中，单击&#x200B;**-[!UICONTROL Unassign]** > **[!UICONTROL Target Constraint]**。
 
@@ -322,9 +322,9 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中要为其分配标签值的每个营销活动旁边的复选框。
+1. Select选中要为其分配标签值的每个营销活动旁边的复选框。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在批量操作工具栏中，单击&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**。
 
@@ -354,13 +354,13 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]>[!UICONTROL Campaigns]**。
 
-1. 选中每个营销活动旁边的复选框，您将从中删除标签值。
+1. Select每个促销活动旁边的复选框，您将从中删除标签值。
 
-   有关选择多行的提示，请参阅“[选择多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)”。
+   有关选择多行的提示，请参阅&quot;[Select多行](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**。
 
-1. 选中要从所选实体中移除的每个分类值旁边的复选框。
+1. Select每个分类值旁边的复选框，以从所选实体中移除。
 
    要选择所有分配的值，请单击&#x200B;**[!UICONTROL Select All]**。 要取消选择所有分配的值，请单击&#x200B;**[!UICONTROL Deselect All]**。
 
@@ -444,7 +444,7 @@ Search、Social和Commerce每小时从同步的[!DNL Google Ads]和[!DNL Microso
 
 1. 在主菜单中，单击&#x200B;**[!UICONTROL Manage]** > **[!UICONTROL Campaigns]**。
 
-1. 选中要同步的每个营销活动名称旁边的复选框。
+1. Select中每个要同步的营销活动名称旁边的复选框。
 
 1. 在批量操作工具栏中，单击&#x200B;**[!UICONTROL ... More Actions]** > **[!UICONTROL Sync]**。
 
