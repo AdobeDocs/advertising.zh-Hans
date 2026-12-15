@@ -57,7 +57,7 @@ ht-degree: 0%
 
 * 围绕通用主题组织每个资源组，例如产品类别或服务类型。 您可以组合同一组中的资产以创建广告，从而确保它们一起工作。 提供各种高质量文本、图像和视频资产，以支持更多广告格式和库存。 请参阅[!DNL Google Ads]帮助&quot;[资产组的工作方式](https://support.google.com/google-ads/answer/10724748?hl=en)&quot;。
 
-* 运行新的营销活动至少六周，以便给[!DNL Google Ads]个机器学习时间来收集数据并优化性能，然后再评估结果。 避免在此初始学习期间频繁更改预算、竞价策略或营销活动状态。 查看[!DNL Google Ads]帮助“针对所有业务类型](https://support.google.com/google-ads/answer/11385582?hl=en)的Performance Max促销活动的[优化提示”。
+* 运行新的营销活动至少六周，以便给[!DNL Google Ads]个机器学习时间来收集数据并优化性能，然后再评估结果。 避免在此初始学习期间频繁更改预算、竞价策略或营销活动状态。 查看[!DNL Google Ads]帮助“针对所有业务类型[&#128279;](https://support.google.com/google-ads/answer/11385582?hl=en)的Performance Max促销活动的优化提示”。
 
 ## 与搜索营销活动的交互
 
