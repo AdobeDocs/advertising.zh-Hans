@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # 关于自定义报表的常见问题解答
@@ -75,7 +75,7 @@ ht-degree: 0%
 +++由于季节性或市场变化，我的报表会显示非典型数据。 一旦条件发生更改，这是否会影响竞价？
 优化功能每天为每个竞价单位构建收入模型，以确保它识别并立即响应趋势，并且模型包含长期历史数据以帮助预测季节性表现。 项目组合的[收入模型半衰期](/help/search-social-commerce/glossary.md#q-r)设置还决定了近期收入数据的权重程度。 最佳实践是在非典型绩效期间降低半衰期，但在调整收入模型后提高半衰期。 如果您对是否需要调整半衰期存有疑问，请联系您的Adobe客户团队。
 
-如果您根本不希望该期间的数据影响将来的竞价，则可以选择从模型中排除这些日期。 请联系您的Adobe客户团队以排除日期。
+如果您不希望该期间的数据影响未来的竞价，则可以[从模型中排除这些日期](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates)。
 +++
 
 +++我能否创建有关特定帐户属性指标（如[!UICONTROL Device]或[!UICONTROL Objective Name]）的报告？
@@ -313,7 +313,7 @@ ht-degree: 0%
 +++
 
 +++收入数据与Adobe Analytics中的数据不同
-请参阅“[&#x200B; [!DNL Analytics] 和Adobe Advertising](/help/integrations/analytics/data-variances.md)之间的预期数据差异”。
+请参阅“[ [!DNL Analytics] 和Adobe Advertising](/help/integrations/analytics/data-variances.md)之间的预期数据差异”。
 +++
 
 ## 特定报告

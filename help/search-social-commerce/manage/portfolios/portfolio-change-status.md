@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -43,7 +43,7 @@ ht-degree: 0%
 
    * 要优化（启动）活动项目组合，请执行以下操作：
 
-     1. 选择&#x200B;**[!UICONTROL Optimized]**。
+     1. Select **[!UICONTROL Optimized]**。
 
      1. 在确认消息中，单击&#x200B;**[!UICONTROL Update]**。
 
@@ -52,7 +52,7 @@ ht-degree: 0%
      >[!NOTE]
      >
      >* 仅当项目组合已处于活动状态并包含至少一个活动营销活动（其中至少包含一个活动广告和关键词/投放位置）时，您才可以将状态更改为已优化。
-     >* 在将状态更改为已优化之前，必须在广告商的网页中实施转化跟踪标记。 此外，最佳实践是执行基线分析。
+     >* 在将状态更改为已优化之前，必须在广告商的网页中实施转化跟踪标记。 此外，最佳实践是[执行基线分析](portfolio-establish-baseline.md)。
      >* 启动新项目组合时，请确保开始日期为当天或之后。
      >* 即使在性能波动的情况下，也不要在优化后的第一周更改产品组合。
      >* 搜索、Social和Commerce开始优化产品组合后，请让它管理所有未来的营销活动预算和（适用时）竞价更改（适用时）。 搜索、社交和Commerce将覆盖您在广告网络内所做的任何更改。
@@ -74,7 +74,7 @@ ht-degree: 0%
 
    * 要删除一个或多个不活动的项目组合，请执行以下操作：
 
-     1. 选中要删除的每个非活动项目组合旁边的复选框。
+     1. Select要删除的每个非活动项目组合旁边的复选框。
 
      1. 在批量操作工具栏中，单击![删除](/help/search-social-commerce/assets/delete-new.png "删除")。
 

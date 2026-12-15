@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # 设置广告网络帐户和营销活动
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 [!DNL Adobe]和您的代理机构与您合作，共同连接您的广告网络帐户、准备营销活动、配置跟踪和验证性能数据。 如果您希望Search、Social和Commerce优化符合条件的促销活动，则该工作流还包括项目组合设置。
 
-此核对清单为更广泛的[实施工作流](implemention-overview.md)提供帐户和营销活动详细信息。 您可以执行的任务取决于您的权限以及每个广告网络和促销活动类型[&#128279;](/help/search-social-commerce/introduction/supported-inventory.md)支持的功能。
+此核对清单为更广泛的[实施工作流](implemention-overview.md)提供帐户和营销活动详细信息。 您可以执行的任务取决于您的权限以及每个广告网络和促销活动类型](/help/search-social-commerce/introduction/supported-inventory.md)支持的[功能。
 
 ## 设置工作流
 
@@ -81,7 +81,7 @@ ht-degree: 0%
 
    确认成本、点击和转化数据可用于每个营销活动。 将转化数据与相应的源进行比较，包括在适用的情况下[!DNL Google Ads]和[!DNL Microsoft Advertising]。 在比较报表时，请使用一致的日期范围和归因设置。
 
-   对于新的项目组合，[激活它](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集和建模数据。 在启用优化之前验证数据和项目组合设置。
+   对于新的项目组合，[激活它](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集和建模数据。 在启用优化之前验证数据和项目组合设置。 请参阅“[建立项目组合绩效基准](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)”。
 
 1. **（可选）启动项组合优化。**
 

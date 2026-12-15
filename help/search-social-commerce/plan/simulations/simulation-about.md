@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '1241'
+source-wordcount: '1245'
 ht-degree: 0%
 ---
 # 关于模拟
@@ -50,7 +50,7 @@ When the portfolio has a daily budget, you can optionally change the portfolio's
 
 Search、Social和Commerce每周都会使用当前项目组合设置自动运行模拟报表。 每周自动模拟仅适用于项目组合为[已优化或处于活动状态](/help/search-social-commerce/manage/portfolios/portfolio-about.md)的期间。
 
-您可以从[!UICONTROL Portfolios]视图[&#128279;](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md#download-simulations)中[下载所选运行日期内最多100个项目组合的每周模拟，或者从[!UICONTROL Simulations]视图](simulation-download.md)中下载单个模拟。
+您可以从[!UICONTROL Portfolios]视图](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md#download-simulations)中[下载所选运行日期内最多100个项目组合的每周模拟，或者从[!UICONTROL Simulations]视图](simulation-download.md)中[下载单个模拟。
 
 #### 每周下载的模拟
 
@@ -136,7 +136,7 @@ Search、Social和Commerce每周都会使用当前项目组合设置自动运行
 
 在以下情况下监控模拟报告：
 
-* 在启动项目组合以使用相应的项目组合设置估计可预期的性能之前；至少使用两周的数据。 如果仿真结果显示性能低于您根据所包含营销活动的历史数据所预期的性能，请在启动项目组合之前调查并解决这些问题。
+* 在启动项目组合之前，[建立性能基线](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)以使用相应的项目组合设置估计可以预期的性能；至少使用两周的数据。 如果仿真结果显示性能低于您根据所包含营销活动的历史数据所预期的性能，请在启动项目组合之前调查并解决这些问题。
 
 * 在对项目组合进行任何重大更改后，例如添加营销策划或更改目标。 如果您更改了项目组合的建模开始日期、转化指标的权重或目标的单击值，则等到第二天17:00 PST之后再运行模拟，此时更新的成本和收入模型可用。
 

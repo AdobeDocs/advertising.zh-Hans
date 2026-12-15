@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -89,13 +89,13 @@ ht-degree: 0%
 
    1. 在[!UICONTROL Goals] > [!UICONTROL Conversions]中，[查看转化量度并使所需量度可见](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md#conversion-metrics-change-available)。 在[!UICONTROL Goals] > [!UICONTROL Objectives]中，[创建或选择目标](/help/search-social-commerce/goals/objectives/objective-about.md)以进行优化。
 
-   1. 在[!UICONTROL Manage] > [!UICONTROL Portfolios]中，[&#128279;](/help/search-social-commerce/manage/portfolios/portfolio-create.md)通过适当的[合格营销活动](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-portfolio)创建配置为满足您的目标和业务目标的项目组合。 [激活项目组合](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集和建模数据。 然后，实施团队会收集并验证至少14天的点击和收入数据，并验证项目组合设置。
+   1. 在[!UICONTROL Manage] > [!UICONTROL Portfolios]中，[通过适当的[合格营销活动](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-portfolio)创建配置为满足您的目标和业务目标的项目组合](/help/search-social-commerce/manage/portfolios/portfolio-create.md)。 [激活项目组合](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集和建模数据。 然后，实施团队会收集并验证至少14天的点击和收入数据，并验证项目组合设置。
 
       >[!NOTE]
       >
       >搜索、Social和Commerce仍会跟踪和报告未分配到项目组合的活动数据，但不会为他们提供优化。
 
-   1. 在有足够的数据可用于创建基线后，团队可以[将项目组合状态更改为已优化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 允许Search、Social和Commerce根据项目组合类型和营销活动竞价策略优化项目组合的竞价、预算和/或竞价策略目标。
+   1. 在有足够的数据可用以[建立基线](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)后，团队可以[将项目组合状态更改为已优化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 允许Search、Social和Commerce根据项目组合类型和营销活动竞价策略优化项目组合的竞价、预算和/或竞价策略目标。
 
    有关优化支持和项目组合状态，请参阅&quot;[关于项目组合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;。
 

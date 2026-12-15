@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # 分析报告以优化您的关键词和促销活动设置
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 * 将网站从营销活动中排除时要保守，因为内容和市场变化可能会迅速改变网站流量的值。
 
-有关调整关键词和营销活动设置的更多信息，请参阅“优化指南”的“项目组合”部分中的“调整项目组合策略”，该部分可在Search、Social和Commerce中找到。<!-- verify convention for referencing Optimization Guide here -->
+有关调整您的关键字和促销活动设置的详细信息，请参阅[监控和管理项目组合性能](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)。
 
 >[!TIP]
 >
