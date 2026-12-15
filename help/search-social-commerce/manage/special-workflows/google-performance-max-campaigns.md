@@ -25,7 +25,7 @@ ht-degree: 0%
 
 在[!DNL Google Ads]个效果最佳的营销活动中，您无需设置广告组、广告或关键字。 相反，您可以在促销活动设置中指定一个或多个资产组，包括标题、说明以及上传的图像、徽标和[!DNL YouTube videos]。 [!DNL Google Ads]自动组合资源以根据渠道（如[!DNL YouTube]、[!DNL Gmail]或[!DNL Search]）提供广告。
 
-您可以在[!UICONTROL Manage] > [!UICONTROL Campaigns]视图中查看效果最佳的现有营销活动，以及采用表格和趋势图格式的效果数据。 报告和Adobe Analytics中也提供了营销活动级别的效果数据（适用于具有[Analytics集成](/help/integrations/analytics/overview.md)的广告商）。 资产组性能数据在“[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)”中可用。 要在[!DNL Analytics]中查看效果最佳的营销活动的效果数据，该营销活动必须使用[升级的AMO ID跟踪代码](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/dimensions/amo-id#dimension-items)（用于跟踪营销活动ID和广告组ID）。
+您可以在[!UICONTROL Manage] > [!UICONTROL Campaigns]视图中查看效果最佳的现有营销活动，以及采用表格和趋势图格式的效果数据。 报告和Adobe Analytics中也提供了营销活动级别的效果数据（适用于具有[Analytics集成](/help/integrations/analytics/overview.md)的广告商）。 资产组性能数据在“[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)”中可用。 要在[!DNL Analytics]中查看效果最佳的营销活动的效果数据，该营销活动必须使用[升级的AMO ID跟踪代码](https://experienceleague.adobe.com/en/docs/analytics/components/dimensions/amo-id#dimension-items)（用于跟踪营销活动ID和广告组ID）。
 
 >[!NOTE]
 >
@@ -57,7 +57,7 @@ ht-degree: 0%
 
 * 围绕通用主题组织每个资源组，例如产品类别或服务类型。 您可以组合同一组中的资产以创建广告，从而确保它们一起工作。 提供各种高质量文本、图像和视频资产，以支持更多广告格式和库存。 请参阅[!DNL Google Ads]帮助&quot;[资产组的工作方式](https://support.google.com/google-ads/answer/10724748?hl=en)&quot;。
 
-* 运行新的营销活动至少六周，以便给[!DNL Google Ads]个机器学习时间来收集数据并优化性能，然后再评估结果。 避免在此初始学习期间频繁更改预算、竞价策略或营销活动状态。 查看[!DNL Google Ads]帮助“针对所有业务类型[&#128279;](https://support.google.com/google-ads/answer/11385582?hl=en)的Performance Max促销活动的优化提示”。
+* 运行新的营销活动至少六周，以便给[!DNL Google Ads]个机器学习时间来收集数据并优化性能，然后再评估结果。 避免在此初始学习期间频繁更改预算、竞价策略或营销活动状态。 查看[!DNL Google Ads]帮助“针对所有业务类型](https://support.google.com/google-ads/answer/11385582?hl=en)的Performance Max促销活动的[优化提示”。
 
 ## 与搜索营销活动的交互
 
