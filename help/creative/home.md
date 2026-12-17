@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # [!DNL Creative] 2.0的新增功能
@@ -35,6 +35,7 @@ ht-degree: 0%
 
 | 日期 | 功能 | 描述 | 了解更多信息 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026年11月19日 | 基于性能的标准广告推荐 | （Beta功能）查看[!UICONTROL Experiences]中[!UICONTROL Recommendations]列中的标准广告基于性能的建议。 下载推荐或使用[!UICONTROL Ad Variations Generator]创建符合条件的灵活HTML5展示创作的变体，然后保存并将新广告分配给体验。<br><br>要使用该功能，请联系您的Adobe客户团队。 | 请参阅“[基于性能的标准广告推荐](/help/creative/experiences/experience-performance-based-recommendations.md)”。 |
 | 2026年11月6日 | 新建[!DNL Creative Library]用户界面 | 您现在可以使用流量表导入第三方广告服务器上托管的一个或多个创意的广告标记。 旧版用户界面仍支持为单个第三方创意内容输入广告标记。 | 请参阅“[关于您的创意库](/help/creative/creative-libraries/creative-libraries-about.md)”和“[将标准创意添加到创意库](/help/creative/creative-libraries/creative-add-standard.md)”。 |
 | 2026年11月4日 | [!DNL Creative Studio] | （不再处于测试版）使用AI从现有的静态显示广告图像或文本提示生成显示广告模板。 | 请参阅“[在[!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md)中管理广告模板”。 |
 | 2026年10月28日 | AI驱动的决策树编辑器 | （Beta功能）现在，您可以使用人工智能驱动的编辑器，通过决策树定位创建和编辑体验。 在自然语言对话中描述所需的定位结构或更改，并查看生成的决策树。 您还可以直接编辑画布以管理目标节点、分配创意捆绑包以及配置创意优化、计划和跟踪URL。 默认情况下，会打开AI驱动编辑器；手动编辑器仍然可用。 | 请参阅“[决策树布局](/help/creative/experiences/experience-decision-tree.md)”、“[创建具有定位的体验](/help/creative/experiences/experience-create-targeting.md)”和“[编辑具有定位的体验](/help/creative/experiences/experience-edit-targeting.md)”。 |
