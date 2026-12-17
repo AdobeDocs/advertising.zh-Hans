@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # 基于性能的标准广告推荐
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 ## 可用性 {#availability}
 
-必须为您的帐户启用&#x200B;**[!UICONTROL Recommendations]**&#x200B;功能。 **[!UICONTROL Recommendations]**&#x200B;列在&#x200B;**[!UICONTROL Experiences]**&#x200B;的卡片视图和表视图中均可供具有功能访问权限的用户使用，无论是否启用了&#x200B;**[!UICONTROL Metrics]**。
+请联系您的Adobe客户团队以选择启用&#x200B;**[!UICONTROL Recommendations]**&#x200B;功能。
 
 基于推荐的广告生成可用于灵活的HTML5显示创意。 对于具有决策树定位的体验，选定的捆绑包必须至少包含一个灵活的创意内容。 对于没有决策树定位的体验，选定的创意内容必须灵活。
 
